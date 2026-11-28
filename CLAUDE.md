@@ -161,8 +161,9 @@ and confirm what changed on the site (not which files moved).
   `lib/i18n/ui/wallet|receipt|corridor/<code>.ts`; `lib/combo.ts` `sliceParts` and `lib/swipe.ts` line `vars` and
   `noteParts` give facts that each language words; the corridor finder's bank rail fee notes are translated in
   data/i18n like other sheet text). The receipt picture (`/receipt/image`) stays English: its font has no Arabic or
-  Chinese letters. The submit form's words are in `lib/i18n/ui/submit/<code>.ts`; the email it prepares stays English
-  (it goes to G2M). The whole site is now in every language. Translated pages use the English header and footer
+  Chinese letters. The submit form's words are in `lib/i18n/ui/submit/<code>.ts`. Every submission is saved
+  (`/api/submit`, D1 table `submission`, `lib/submissions.ts`, 10 a day per sender) and listed on `/stats` under "Card
+  submissions"; the sender also gets the message as an English email they can send or copy. The whole site is now in every language. Translated pages use the English header and footer
   (`components/Header.tsx`, `Footer.tsx` with `words`; filled in `components/IntlFrame.tsx` from `lib/i18n/chrome.ts`): same
   links in the same order, so a new header or footer link needs its word in chrome.ts too. Header link names are
   kept short so each language fits one row at 1,200 px like English. Arabic pages switch off letter spacing in page

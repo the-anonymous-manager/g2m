@@ -728,6 +728,13 @@ Not posting about a card is not a reason to leave it out; the directory aims to 
   157 (every HTML page checked has a canonical; likely non-HTML addresses such as /updates/feed.xml or images), 404
   10, Google chose another canonical 1. Fixed: missing pages inherited the home page's canonical; not-found pages
   now name none (noindex).
+- Card submissions saved (28 Nov 2026, Akash: "where is the details when a team submit for a card"). The "Add a card
+  or fix one" form (/submit, every language) used to only prepare an email the sender had to send, so unsent ones were
+  lost. Now it posts to `/api/submit`, which saves it in the D1 table `submission` (`lib/submissions.ts`; bot trap field,
+  bots by user agent dropped, 10 a day per sender) and `/stats` lists the latest 50 under "Card submissions" (type, card,
+  website, reply-to, details, language). The sender sees "Sent to G2M ✓" and can still email or copy the message; if
+  saving fails, the old email flow is the fallback. New words `sending`, `sent`, `sentText`, `copyTo` in all nine
+  `lib/i18n/ui/submit` packs; the button now reads "Send to G2M".
 - Script clicks removed from /stats (26 Nov 2026, Akash: "don't you think the data is wrong?"; 30 days showed 3,266 clicks
   from 3,218 people for 377 visitors). His event export showed a script fetching "Get the card" links from 21 Nov: one
   click per home internet address, almost all "computer", no page view, 1,972 on 26 Nov alone. New rule in

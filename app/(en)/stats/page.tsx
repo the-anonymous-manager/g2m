@@ -6,6 +6,7 @@ import { IGNORE_COOKIE, STATS_COOKIE, isStatsUser, readyDb } from '@/lib/stats/s
 import { RANGES, rangeDays, report, type Report } from '@/lib/stats/report';
 import { login, logout, setCounted } from './actions';
 import { SPOT_LABEL, listBookings, type Booking } from '@/lib/bookings';
+import { listSubmissions, type Submission } from '@/lib/submissions';
 import { getCard, getCards } from '@/lib/cards';
 
 // The private stats page: G2M's own analytics (lib/stats). Locked with STATS_PASSWORD (a Cloudflare Worker secret).
@@ -336,6 +337,49 @@ function Dashboard({ data, days, counted }: { data: Report; days: number; counte
   );
 }
 
+/** Submissions from the "Add a card or fix one" form (/submit), newest first. */
+function Submissions({ rows }: { rows: Submission[] }) {
+  return (
+    <Section
+      title="Card submissions"
+      note="From the Add a card or fix one form (/submit). Check each against the issuer's own terms before changing anything in the sheet; reply to the contact if one was given."
+    >
+      {rows.length ? (
+        <div className="table-wrap">
+          <table className="table st-table">
+            <thead>
+              <tr>
+                {['Received', 'Type', 'Card', 'Website', 'Reply to', 'Details'].map((h) => (
+                  <th key={h} scope="col">
+                    {h}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((x) => (
+                <tr key={x.id}>
+                  <td className="num">{new Date(x.ts).toISOString().slice(0, 16).replace('T', ' ')}</td>
+                  <td>
+                    {x.kind === 'fix' ? 'Correction' : 'New card'}
+                    {x.lang !== 'en' ? <span className="faint"> · /{x.lang}</span> : null}
+                  </td>
+                  <td>{x.kind === 'fix' ? <Link href={`/cards/${x.card}`}>{getCard(x.card)?.name ?? x.card}</Link> : x.card}</td>
+                  <td>{x.site ? <a href={x.site} rel="nofollow noopener noreferrer">{x.site.replace(/^https?:\/\//, '')}</a> : '—'}</td>
+                  <td>{x.reply ? (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x.reply) ? <a href={`mailto:${x.reply}`}>{x.reply}</a> : x.reply) : '—'}</td>
+                  <td style={{ whiteSpace: 'pre-wrap', minWidth: 260 }}>{x.details}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <p className="faint" style={{ fontSize: 14 }}>No submissions yet.</p>
+      )}
+    </Section>
+  );
+}
+
 /** Spot booking requests from the form under Our picks on the home page, newest first. */
 function Bookings({ rows }: { rows: Booking[] }) {
   return (
@@ -426,6 +470,7 @@ export default async function StatsPage({ searchParams }: { searchParams: Promis
   const db = await readyDb().catch(() => null);
   const data = db ? await report(db, days).catch((e) => (console.error('stats: report failed', e), null)) : null;
   const bookings = db ? await listBookings(db).catch((e) => (console.error('stats: bookings failed', e), [])) : [];
+  const submissions = db ? await listSubmissions(db).catch((e) => (console.error('stats: submissions failed', e), [])) : [];
 
   return (
     <div className="wrap section stack" style={{ gap: 32 }}>
@@ -459,6 +504,7 @@ export default async function StatsPage({ searchParams }: { searchParams: Promis
         {data ? <p className="faint" style={{ fontSize: 14 }}>From {data.from} to today (dates in UTC).</p> : null}
       </div>
       {db ? <Bookings rows={bookings} /> : null}
+      {db ? <Submissions rows={submissions} /> : null}
       {data ? (
         <Dashboard data={data} days={days} counted={counted} />
       ) : (
