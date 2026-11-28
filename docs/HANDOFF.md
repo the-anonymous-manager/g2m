@@ -1064,6 +1064,15 @@ each card). Not confirmed: Coinbase One (help pages blocked), Ethena Pay (IBAN c
 published). Most cash-out fees and non-resident rules are not published yet: fill them during step B research
 (next: #2 Nomad / Expat mode with "KYC eligibility rule" and "Restricted passports").
 
+## Wallet builder: per month or per year (28 Nov 2026)
+
+Akash asked for the wallet builder's money in a month as well as a year. A "Per year / Per month" switch sits above
+the result (`components/WalletBuilder.tsx`, words `showAs`, `perYearOpt`, `perMonthOpt`, `keepsMonth`, `monthAmt`,
+`monthNote` in `lib/i18n/ui/wallet/<code>.ts`). Per year is the default; "Per month" divides every "you keep" amount
+by 12 (the year still counts yearly card fees in full, so they are spread over the 12 months) and adds a footnote
+saying so. Tier prices ("Luxe · $199/yr") stay yearly. The choice is kept in the address (`?per=month`), so copied
+links open the same view. Monthly figures are rounded separately, so the two cards can add up $1 off the total.
+
 ## Wallet builder and receipt pages (24 Oct 2026)
 
 Akash: the receipt needs its own page with an automatic share picture (G2M's X handle on one side, the site on the
