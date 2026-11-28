@@ -41,7 +41,7 @@ export default async function WalletPage({ searchParams }: Props) {
           spending, a second for what it handles better: small purchases, US dollars, travel, lounges, yield or a bank account.
         </p>
       </div>
-      <WalletBuilder rows={rows} initial={initial} initialNeed={need} initialCountry={country} hadCountry={Boolean(country)} />
+      <WalletBuilder rows={rows} initial={initial} initialNeed={need} initialCountry={country} hadCountry={Boolean(country)} initialMonthly={one(p.per) === 'month'} />
     </div>
   );
 }

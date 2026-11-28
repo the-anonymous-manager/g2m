@@ -25,6 +25,8 @@ type Props = {
   initialNeed: FeatureKey[];
   initialCountry: string;
   hadCountry: boolean;
+  /** Show the money kept per month instead of per year (address ?per=month). */
+  initialMonthly?: boolean;
   /** Another language (English when left out): its words, language tag, address prefix (/de) and country names. */
   ui?: Ui;
   tag?: string;
@@ -64,7 +66,8 @@ function Side({
   need,
   w,
   L,
-  prefix
+  prefix,
+  per
 }: {
   side: ComboSide | { card: CardRow; result: ComboSide['result']; spendYear?: number; features: Set<FeatureKey> };
   role: string;
@@ -73,6 +76,8 @@ function Side({
   w: W;
   L: CalcText;
   prefix: string;
+  /** The money kept, worded for the chosen period ("$1,046/yr" or "$87/mo"). */
+  per: (yearUsd: number) => string;
 }) {
   const feats = FEATURES.filter((f) => side.features.has(f.key));
   return (
@@ -115,20 +120,25 @@ function Side({
         ) : null}
         <div>
           <dt>{w.keep}</dt>
-          <dd style={{ color: keepColor(side.result.net) }}>{fillText(w.perYr, { x: L.money(side.result.net) })}</dd>
+          <dd style={{ color: keepColor(side.result.net) }}>{per(side.result.net)}</dd>
         </div>
       </dl>
     </div>
   );
 }
 
-export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadCountry, ui, tag, prefix = '', countryNames }: Props) {
+export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadCountry, initialMonthly = false, ui, tag, prefix = '', countryNames }: Props) {
   const english = !ui || !tag;
   const w: W = english ? walletEn : ui.wallet;
   const L = useMemo(() => (english ? calcText() : calcText(ui, tag, countryNames)), [english, ui, tag, countryNames]);
   const signed = (n: number) => `${n >= 0 ? '+' : '−'}${L.money(Math.abs(n))}`;
   const dollars = (x: number) => (english ? `$${x}` : L.money(x));
   const commaList = (xs: string[]) => (english ? xs.join(', ') : L.and(xs));
+  // Money kept: worked out for a year (fees counted in full), shown per year or as a twelfth of it per month.
+  const [monthly, setMonthly] = useState(initialMonthly);
+  const amt = (yearUsd: number) => (monthly ? yearUsd / 12 : yearUsd);
+  const perShort = (yearUsd: number) => fillText(monthly ? w.perMo : w.perYr, { x: L.money(amt(yearUsd)) });
+  const perLong = (yearUsd: number) => fillText(monthly ? w.monthAmt : w.aYear, { x: L.money(amt(yearUsd)) });
 
   const [spendText, setSpendText] = useState(String(initial.spend));
   const [usdText, setUsdText] = useState(String(initial.usd));
@@ -166,10 +176,11 @@ export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadC
     }
     const p = calcParams({ ...input, mode: 'best' }, country);
     if (need.length) p.set('need', need.join(','));
+    if (monthly) p.set('per', 'month');
     window.history.replaceState(window.history.state, '', `${window.location.pathname}?${p.toString()}`);
     const t = setTimeout(() => track('Wallet', { spend: spendBand(input.spend), country: country || 'ALL', need: need.join(',') || 'none' }), 800);
     return () => clearTimeout(t);
-  }, [input, country, need]);
+  }, [input, country, need, monthly]);
 
   const toggle = (k: FeatureKey) => setNeed((n) => (n.includes(k) ? n.filter((x) => x !== k) : FEATURE_KEYS.filter((x) => x === k || n.includes(x))));
 
@@ -285,6 +296,14 @@ export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadC
           {country ? fillText(w.cardsIn, { place: L.country(country) }) : ''}
           {need.length ? fillText(w.mustHave, { list: needText }) : ''}
         </p>
+        <div className="chip-row" role="group" aria-label={w.showAs}>
+          <button type="button" className="chip" aria-pressed={!monthly} onClick={() => setMonthly(false)}>
+            {w.perYearOpt}
+          </button>
+          <button type="button" className="chip" aria-pressed={monthly} onClick={() => setMonthly(true)}>
+            {w.perMonthOpt}
+          </button>
+        </div>
         <ShareBar text={fillText(w.share, { spend: L.money(input.spend) })} words={english ? undefined : ui.common} />
       </div>
 
@@ -303,14 +322,14 @@ export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadC
           <p className="combo-headline" style={{ margin: 0 }}>
             {base
               ? fillNodes(w.keepsMore, {
-                  x: <b style={{ color: keepColor(top.total - base.result.net) }}>{fillText(w.keepsYear, { x: signed(top.total - base.result.net) })}</b>,
+                  x: <b style={{ color: keepColor(top.total - base.result.net) }}>{fillText(monthly ? w.keepsMonth : w.keepsYear, { x: signed(amt(top.total - base.result.net)) })}</b>,
                   with: need.length ? w.withMust : '',
                   name: base.card.name
                 })
               : fillText(w.noSingle, { list: needText })}
           </p>
           <div className="combo-grid">
-            <Side side={top.primary} role={w.card1} uses={w.everythingElse} need={need} w={w} L={L} prefix={prefix} />
+            <Side side={top.primary} role={w.card1} uses={w.everythingElse} need={need} w={w} L={L} prefix={prefix} per={perShort} />
             <Side
               side={top.second}
               role={w.card2}
@@ -322,23 +341,24 @@ export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadC
               w={w}
               L={L}
               prefix={prefix}
+              per={perShort}
             />
           </div>
           <dl className="combo-compare">
             <div>
               <dt>{w.together}</dt>
-              <dd style={{ color: keepColor(top.total) }}>{fillText(w.aYear, { x: L.money(top.total) })}</dd>
+              <dd style={{ color: keepColor(top.total) }}>{perLong(top.total)}</dd>
             </div>
             {base ? (
               <div>
                 <dt>{fillText(w.alone, { name: base.card.name })}</dt>
-                <dd>{fillText(w.aYear, { x: L.money(base.result.net) })}</dd>
+                <dd>{perLong(base.result.net)}</dd>
               </div>
             ) : null}
             {need.length && plan.single && plan.single.card.slug !== base?.card.slug ? (
               <div>
                 <dt>{fillText(w.moneyOnly, { name: plan.single.card.name })}</dt>
-                <dd>{fillText(w.aYear, { x: L.money(plan.single.result.net) })}</dd>
+                <dd>{perLong(plan.single.result.net)}</dd>
               </div>
             ) : null}
           </dl>
@@ -353,7 +373,7 @@ export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadC
             {fillText(w.noSecond, { spend: L.money(input.spend), must: need.length ? w.noSecondMust : '' })}
           </p>
           <div className="combo-grid">
-            <Side side={base} role={w.yourCard} need={need} w={w} L={L} prefix={prefix} />
+            <Side side={base} role={w.yourCard} need={need} w={w} L={L} prefix={prefix} per={perShort} />
           </div>
         </section>
       ) : null}
@@ -373,8 +393,8 @@ export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadC
                     <span className="faint">{fillText(w.card2For, { list: slices(c.toSecond).join(', ') })}</span>
                   </span>
                   <span className="wallet-alt-num">
-                    <b style={{ color: keepColor(c.total) }}>{fillText(w.perYr, { x: L.money(c.total) })}</b>
-                    {vs != null ? <span className="faint"> ({signed(vs)})</span> : null}
+                    <b style={{ color: keepColor(c.total) }}>{perShort(c.total)}</b>
+                    {vs != null ? <span className="faint"> ({signed(amt(vs))})</span> : null}
                   </span>
                 </li>
               );
@@ -389,6 +409,7 @@ export function WalletBuilder({ rows, initial, initialNeed, initialCountry, hadC
         {w.footB}
         <Link href={english ? '/methodology#calculator' : `${prefix}/methodology`}>{w.howWorks}</Link>
         {w.footC}
+        {monthly ? ` ${w.monthNote}` : ''}
       </p>
     </div>
   );

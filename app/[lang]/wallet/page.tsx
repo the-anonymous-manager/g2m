@@ -57,6 +57,7 @@ export default async function IntlWalletPage({ params, searchParams }: Props) {
         initialNeed={need}
         initialCountry={country}
         hadCountry={Boolean(country)}
+        initialMonthly={one(p.per) === 'month'}
         ui={ui}
         tag={locale.tag}
         prefix={`/${locale.code}`}
