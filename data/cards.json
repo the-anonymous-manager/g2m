@@ -1423,14 +1423,13 @@
     "ecosystem": { "iban": "named", "payoutCorridors": null, "ramps": "both", "credit": true, "yield": true },
     "kycRule": "residency_id",
     "restrictedPassports": [],
-    "signupBonus": "$10 in card credit after you spend $150 at 3 or more shops (at least $10 at each) in your first 30 days, and $50 more after you spend $5,000 in your first 90 days",
-    "referralCode": "GEK07",
+    "signupBonus": "50% off your first year of Prime ($99.50) or Ultra ($499.50), or half the FUSE lock; free SEPA deposits for your first month; $10 card credit after you spend $150 in your first 30 days",
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["USDC", "USDT"],
     "perks": ["Visa Platinum benefits: purchase and price protection, extended warranty", "Yield on savings, and borrowing against them"],
     "pros": ["3% cashback in USDC with no card fees", "No fee on US-dollar purchases", "Non-custodial: your funds stay in your own wallet"],
     "cons": ["Cashback capped at $50 a month on the free tier", "1.5% on non-USD purchases on the free tier", "Rain-issued cards close on 20 Nov 2026: some countries switch to a Wirex card, others lose the card", "Virtual only; not available in India"],
-    "links": { "official": "https://www.solid.xyz/", "affiliate": "https://www.solid.xyz/refer?ref=GEK07" },
+    "links": { "official": "https://www.solid.xyz/", "affiliate": "https://app.solid.xyz/invite/0AKASH0X" },
     "sources": [
       { "label": "Solid: fees and limits overview", "url": "https://support.solid.xyz/en/articles/13885984-understanding-solid-s-fees", "verified": "2026-10-29" },
       { "label": "Solid: what is the Solid Card", "url": "https://support.solid.xyz/en/articles/13185531-what-is-the-solid-card", "verified": "2026-10-29" },
@@ -1449,9 +1448,11 @@
       { "label": "Refer a friend: new program from 17 Nov 2026 ($10 and $50 card credit)", "url": "https://support.solid.xyz/articles/refer-a-friend-earn-up-to-2000-per-friend", "verified": "2026-11-20" },
       { "label": "Solid team, reply to G2M (20 Nov 2026): FX on non-USD purchases 1.5% on Core, 0.75% on Prime, 0% on Ultra, taking effect soon; the help page still lists 1.5% on every tier", "url": "https://support.solid.xyz/articles/solid-fees-and-limits-the-complete-overview", "verified": "2026-11-20" },
       { "label": "Solid Help: Fees and limits, the complete overview (tier FX fees live)", "url": "https://support.solid.xyz/articles/solid-fees-and-limits-the-complete-overview", "verified": "2026-11-27" },
-      { "label": "Solid Help: Black Friday 2026 offer terms (Ultra usually $999 a year)", "url": "https://support.solid.xyz/articles/black-friday-2026-offer-terms-and-details", "verified": "2026-11-27" }
+      { "label": "Solid Help: Black Friday 2026 offer terms (Ultra usually $999 a year)", "url": "https://support.solid.xyz/articles/black-friday-2026-offer-terms-and-details", "verified": "2026-11-27" },
+      { "label": "Solid creator program email to G2M (28 Nov 2026): personal link app.solid.xyz/invite/0AKASH0X with 50% off the first year of Prime or Ultra (or half the FUSE lock), free SEPA deposits and a $10 card bonus", "url": "https://app.solid.xyz/invite/0AKASH0X", "verified": "2026-11-28" },
+      { "label": "Solid Help: Black Friday 2026 terms, partner links (50% off the first year, free SEPA deposits for the first month, $10 card bonus)", "url": "https://support.solid.xyz/articles/black-friday-2026-offer-terms-and-details", "verified": "2026-11-28" }
     ],
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-28",
     "addedOn": "2026-10-29",
     "metal": "champagne",
     "image": { "source": "https://g2m.life/card-originals/solid-visa-right.webp", "file": "/card-images/solid-c044aef0.webp" }

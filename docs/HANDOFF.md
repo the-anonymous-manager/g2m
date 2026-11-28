@@ -43,8 +43,11 @@ Kolo ambassador dashboard). Everything from the cloud chat is in this file, `CLA
   Creator Syndicate link? If yes (check ambassadors.kolo.xyz in his Chrome), add Kolo's "Ambassador Boosted Cashback"
   as the sign-up bonus through G2M's link (terms: kolo.xyz/blog/ambassador-boosted-cashback-offer-terms-for-users;
   5% after $500 spent in a month, up to $10 a purchase and $50 a month, first 3 months, sign-ups from 30 Nov 2026).
-- Solid: Akash's link is a Solid partner link (he confirmed), but he asked to leave the partner-link Black Friday
-  offer (50% off the first year) off the site for now. Only the public Black Friday sale is posted.
+- Solid (28 Nov 2026): Akash's new creator link `https://app.solid.xyz/invite/0AKASH0X` (from Solid's creator team email)
+  is the referral link. Sign-up bonus through G2M's link: 50% off the first year of Prime ($99.50) or Ultra ($499.50), or
+  half the FUSE lock; free SEPA deposits for the first month; $10 card credit after $150 in 30 days. Referral code left
+  empty (the old code GEK07 may not give the 50%; ask Akash if the invite name works as a code). A featured Updates post
+  (28 Nov, Type Bonus) explains the deal and why Solid, with comparisons from G2M's own data.
 - MiniPay (added 26 Nov): no referral link yet; card picture is the one Akash sent (ask if it came from MiniPay).
 - Later from Akash: Bing rescan result; a Search Console Performance screenshot 2 to 4 weeks after 26 Nov.
 
