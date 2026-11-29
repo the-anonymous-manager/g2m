@@ -45,8 +45,8 @@ Kolo ambassador dashboard). Everything from the cloud chat is in this file, `CLA
   5% after $500 spent in a month, up to $10 a purchase and $50 a month, first 3 months, sign-ups from 30 Nov 2026).
 - Solid (28 Nov 2026): Akash's new creator link `https://app.solid.xyz/invite/0AKASH0X` (from Solid's creator team email)
   is the referral link. Sign-up bonus through G2M's link: 50% off the first year of Prime ($99.50) or Ultra ($499.50), or
-  half the FUSE lock; free SEPA deposits for the first month; $10 card credit after $150 in 30 days. Referral code left
-  empty (the old code GEK07 may not give the 50%; ask Akash if the invite name works as a code). A featured Updates post
+  half the FUSE lock; free SEPA deposits for the first month; $10 card credit after $150 in 30 days. Referral code
+  `0AKASH0X` (Akash, 29 Nov 2026: the code gives the same 50% off; the old code GEK07 is gone). A featured Updates post
   (28 Nov, Type Bonus) explains the deal and why Solid, with comparisons from G2M's own data.
 - MiniPay (added 26 Nov): no referral link yet; card picture is the one Akash sent (ask if it came from MiniPay).
 - Later from Akash: Bing rescan result; a Search Console Performance screenshot 2 to 4 weeks after 26 Nov.
