@@ -39,10 +39,11 @@ Kolo ambassador dashboard). Everything from the cloud chat is in this file, `CLA
   Solid and Kolo Black Friday posts is merged). After a pull
   request merges, bring `main` into the work branch (`git fetch origin main && git merge origin/main`) and open a new
   pull request for the next change; never force-push.
-- Kolo: Akash's referral link `https://get.kolo.xyz/p742079` is in the sheet. Open question: is it an approved Kolo
-  Creator Syndicate link? If yes (check ambassadors.kolo.xyz in his Chrome), add Kolo's "Ambassador Boosted Cashback"
-  as the sign-up bonus through G2M's link (terms: kolo.xyz/blog/ambassador-boosted-cashback-offer-terms-for-users;
-  5% after $500 spent in a month, up to $10 a purchase and $50 a month, first 3 months, sign-ups from 30 Nov 2026).
+- Kolo (30 Nov 2026): Akash's link `https://get.kolo.xyz/p742079` is an approved Kolo Creator Syndicate link (checked on
+  ambassadors.kolo.xyz in his Chrome). Kolo's "Exclusive Cashback" for sign-ups through it is live as the
+  "Limited-time bonus" (ends 2027-03-10) plus a Bonus post in Updates (pull request #122; terms:
+  kolo.xyz/blog/ambassador-boosted-cashback-offer-terms-for-users). Kolo's rules for creator posts: show the offer's
+  conditions and end date; never promise profit, yield, "no fees" or "the best rate", call Kolo a bank or say "no KYC".
 - Solid (28 Nov 2026): Akash's new creator link `https://app.solid.xyz/invite/0AKASH0X` (from Solid's creator team email)
   is the referral link. Sign-up bonus through G2M's link: 50% off the first year of Prime ($99.50) or Ultra ($499.50), or
   half the FUSE lock; free SEPA deposits for the first month; $10 card credit after $150 in 30 days. Referral code
