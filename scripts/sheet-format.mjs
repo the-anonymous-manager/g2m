@@ -202,7 +202,8 @@ const CARD_COLUMNS = [
   ['Referral code', (c) => c.referralCode ?? ''],
   ['Limited-time bonus', (c) => c.limitedBonus?.text ?? ''],
   ['Limited-time bonus ends', (c) => c.limitedBonus?.ends ?? ''],
-  ['Closed on', (c) => c.closed ?? '']
+  ['Closed on', (c) => c.closed ?? ''],
+  ['Exchange-rate spread % (measured)', (c) => showNum(c.fees.fxSpreadPct)]
 ];
 
 const TIER_COLUMNS = [
@@ -431,6 +432,7 @@ export function tablesToCards(tables, previous = null, today = null) {
         txPct: n('Fee on every purchase %') || undefined,
         txFlatUsd: n('Fee on every purchase $') || undefined,
         txMinUsd: n('Minimum fee per purchase $') || undefined,
+        fxSpreadPct: n('Exchange-rate spread % (measured)') || undefined,
         smallPurchase:
           smallFee != null || smallUnder != null
             ? {
@@ -632,7 +634,7 @@ const FIELD_COLUMNS = {
   'fees.smallPurchase.freePerMonth': 'Free small purchases a month',
   'fees.annualUsd': 'Annual fee $', 'fees.cardFeeUsd': 'Card activation fee $',
   'fees.physicalCardFeeUsd': 'Physical card cost $ (issuance + shipping)', 'fees.fxPct': 'FX fee %', 'fees.fxByCurrency': 'No-FX currencies', 'fees.topUpPct': 'Top-up fee %',
-  'fees.txPct': 'Fee on every purchase %', 'fees.txFlatUsd': 'Fee on every purchase $', 'fees.txMinUsd': 'Minimum fee per purchase $',
+  'fees.txPct': 'Fee on every purchase %', 'fees.txFlatUsd': 'Fee on every purchase $', 'fees.txMinUsd': 'Minimum fee per purchase $', 'fees.fxSpreadPct': 'Exchange-rate spread % (measured)',
   'fees.smallPurchase.feeUsd': 'Small-purchase fee $', 'fees.smallPurchase.underUsd': 'Small purchase = under $',
   'coverage.countries': 'Number of countries', 'coverage.scope': 'Where it works',
   'coverage.markets.IN': 'India', 'coverage.markets.AE': 'UAE', 'coverage.markets.US': 'US', 'coverage.markets.GB': 'UK',

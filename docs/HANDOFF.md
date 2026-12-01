@@ -44,6 +44,15 @@ Kolo ambassador dashboard). Everything from the cloud chat is in this file, `CLA
   "Limited-time bonus" (ends 2027-03-10) plus a Bonus post in Updates (pull request #122; terms:
   kolo.xyz/blog/ambassador-boosted-cashback-offer-terms-for-users). Kolo's rules for creator posts: show the offer's
   conditions and end date; never promise profit, yield, "no fees" or "the best rate", call Kolo a bank or say "no KYC".
+- Exchange-rate spread on the swipe receipt (1 Dec 2026, Akash: receipts were a few cents under his Solid app on INR
+  purchases). Cards pay foreign purchases at the card network's or issuer's own rate, which sits above the mid-market rate
+  G2M uses: Solid ₹436.64 → $4.80 and ₹439.54 → $4.83 in the app, against $4.77 and $4.80 from market rate + 1.5% fee,
+  so about 0.6% more. New Cards column "Exchange-rate spread % (measured)" (`fees.fxSpreadPct`, Solid 0.6 with a source
+  row); `lib/swipe.ts` adds a line "Exchange-rate spread (x%, measured by G2M)" between the price and the FX fee, and
+  when the user matches their app's amount it works the spread out as "(x%, from your app)" instead of hiding it in the
+  price. Words in all nine receipt packs (`lSpread`, `spreadApp`, `spreadG2M`, `nSpreadNP`). Scores untouched (Akash's
+  call); the calculator does not use it yet. Matching compares with today's market rate, so it is exact on the day of
+  the purchase.
 - Solid (28 Nov 2026): Akash's new creator link `https://app.solid.xyz/invite/0AKASH0X` (from Solid's creator team email)
   is the referral link. Sign-up bonus through G2M's link: 50% off the first year of Prime ($99.50) or Ultra ($499.50), or
   half the FUSE lock; free SEPA deposits for the first month; $10 card credit after $150 in 30 days. Referral code

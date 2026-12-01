@@ -15,7 +15,7 @@ export type SwipeLine = {
   vars?: Record<string, string | number | boolean | null>;
 };
 /** A note as a fact (`k`) with its number, for other languages; `notes` has the English. */
-export type SwipeNote = { k: 'billing' | 'noRate' | 'fxNP' | 'topUpNP' | 'freeSmall' | 'cbNP' | 'capTx' | 'capMonth'; n?: number };
+export type SwipeNote = { k: 'billing' | 'noRate' | 'fxNP' | 'spreadNP' | 'topUpNP' | 'freeSmall' | 'cbNP' | 'capTx' | 'capMonth'; n?: number };
 
 export type SwipeResult = {
   /** The currency the shop charged in. */
@@ -51,6 +51,8 @@ export type SwipeResult = {
   mode: 'live' | 'cleared' | 'total' | 'rate';
   /** Shop currency per 1 unit of the base currency, as used (implied when matched to a real app). */
   impliedRate: number | null;
+  /** How far the card's rate sat above the mid-market rate on this purchase, in % (0 = none shown). */
+  spreadPct: number;
   notes: string[];
   noteParts: SwipeNote[];
 };
@@ -172,22 +174,41 @@ export function swipeReceipt(
   } else {
     const pay = rateOf(currency);
     priceB = pay ? (amount / pay) * baseRate : amount;
+    // A measured exchange-rate spread: the card's own rate sits this far above the market rate (before its FX fee).
+    if (foreign && pay && card.fees.fxSpreadPct) priceB *= 1 + card.fees.fxSpreadPct / 100;
   }
   priceB = Math.max(priceB, 0);
+  // The price at the mid-market rate, and the exchange-rate spread: what the card's rate (measured by G2M, or worked
+  // back from the user's app) adds on top of it before the FX fee. Shown as its own line so the hidden cost is visible.
+  const payRate = rateOf(currency);
+  const midB = foreign && payRate ? (amount / payRate) * baseRate : null;
+  let spreadB = midB != null ? priceB - midB : 0;
+  if (!(midB && spreadB > midB * 0.0005)) spreadB = 0;
+  const spreadPct = spreadB > 0 ? Math.round((spreadB / midB!) * 10000) / 100 : 0;
+  if (foreign && mode === 'live' && payRate && card.fees.fxSpreadPct == null) {
+    note("The card's own exchange rate often adds 0.2 to 0.6% more: match your app above to see it", { k: 'spreadNP' });
+  }
   const impliedRate = mode === 'live' ? (rateOf(currency) && rateOf(base) ? rateOf(currency)! / baseRate : null) : priceB > 0 ? amount / priceB : null;
 
   // Base currency -> receipt currency. Shown in the shop's currency, the price is exactly what the shop charged.
   const perBase =
-    display === base ? 1 : display === currency && impliedRate ? impliedRate : (rateOf(display) ?? baseRate) / baseRate;
+    display === base
+      ? 1
+      : display === currency && impliedRate
+        ? spreadB > 0
+          ? amount / midB!
+          : impliedRate
+        : (rateOf(display) ?? baseRate) / baseRate;
   const d = minorUnits(display);
   const r = (x: number) => Math.round(x * 10 ** d) / 10 ** d;
   const inDisplay = (xB: number) => xB * perBase;
 
-  const price = display === currency ? r(amount) : r(inDisplay(priceB));
+  const price = display === currency ? r(amount) : r(inDisplay(spreadB > 0 ? midB! : priceB));
+  const spread = spreadB > 0 ? r(inDisplay(spreadB)) : 0;
   const clearedB = mode === 'cleared' ? opts.cleared! : priceB * (1 + fxp);
   const clearedRaw = mode === 'cleared' && display === base ? opts.cleared! : inDisplay(clearedB);
-  let cleared = fxp > 0 ? Math.max(r(clearedRaw), price) : price;
-  let fx = r(cleared - price);
+  let cleared = fxp > 0 ? Math.max(r(clearedRaw), r(price + spread)) : r(price + spread);
+  let fx = r(cleared - price - spread);
   const tx = r(inDisplay(txB(priceB)));
   const atMin = minB > 0 && priceB * txp < minB;
   const flat = r(inDisplay(flatB));
@@ -213,6 +234,16 @@ export function swipeReceipt(
       vars: { asPaid: display === currency, amount, currency }
     }
   ];
+  if (spread > 0) {
+    const src = mode === 'live' ? 'g2m' : 'app';
+    lines.push({
+      key: 'spread',
+      label: `Exchange-rate spread (${spreadPct}%, ${src === 'app' ? 'from your app' : 'measured by G2M'})`,
+      amount: spread,
+      kind: 'fee',
+      vars: { pct: spreadPct, src }
+    });
+  }
   if (fx > 0) {
     lines.push({
       key: 'fx',
@@ -287,6 +318,7 @@ export function swipeReceipt(
     clearedBase: Math.round(clearedB * 10 ** minorUnits(base)) / 10 ** minorUnits(base),
     mode,
     impliedRate,
+    spreadPct,
     notes,
     noteParts
   };
