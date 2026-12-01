@@ -1370,12 +1370,12 @@
     "custody": "custodial",
     "summary": "A stablecoin Visa card from the DogPay app, with a personal USD bank account. 1% + $0.30 on every purchase (1.5% + $0.30 at non-US merchants) and no cashback.",
     "cashback": { "basePct": null, "maxPct": null, "payout": null, "note": "No cashback published." },
-    "fees": { "annualUsd": 0, "fxPct": 0.5, "fxNote": "No currency conversion fee, but purchases at non-US merchants cost 1.5% + $0.30 instead of 1% + $0.30; shown here as a 0.5% FX fee. Billed in US dollars.", "fxByCurrency": { "USD": 0 }, "topUpPct": 1, "txPct": 1, "txFlatUsd": 0.3, "cardFeeUsd": 10, "atm": "Physical card at supported ATMs; fee not published", "other": ["Purchase fees from the DogPay app (not published on the website): US merchants 1% + $0.30, others 1.5% + $0.30", "Refund 2%; chargeback $0.50", "Virtual card $10 each; paid plans include 1 to 3 free", "Card top-up 1% (0.8%, 0.5% or 0.3% on paid plans)", "Bank account opening $100 (Basic), $80 (Premium), $50 (Platinum), free (Ultra)", "Bank deposit $35, withdrawal $15 (the website lists $35 for withdrawals)", "Swap fee 1% (lower on paid plans)"] },
+    "fees": { "annualUsd": 0, "fxPct": 0.5, "fxNote": "No currency conversion fee, but purchases at non-US merchants cost 1.5% + $0.30 instead of 1% + $0.30; shown here as a 0.5% FX fee. Billed in US dollars.", "fxByCurrency": { "USD": 0 }, "topUpPct": 0, "txPct": 1, "txFlatUsd": 0.3, "cardFeeUsd": 10, "atm": "Physical card at supported ATMs; fee not published", "other": ["Purchase fees from the DogPay app (not published on the website): US merchants 1% + $0.30, others 1.5% + $0.30", "Refund 2%; chargeback $0.50", "Virtual card $10 each; paid plans include 1 to 3 free", "Card top-up free on every plan (from 1 Dec 2026)", "Moving money from the card to a bank or wallet 1% (0.8%, 0.6% or 0.5% on paid plans)", "Bank account opening $100 (Basic), $80 (Premium), $50 (Platinum), free (Ultra)", "Bank deposit $35, withdrawal $15 (the website lists $35 for withdrawals)", "USD to USDT/USDC and back 1% (0.8%, 0.6% or 0.5% on paid plans)"] },
     "tiers": [
-      { "name": "Basic", "feeUsdYear": 0, "cashbackPct": null, "perks": ["Card top-up fee 1%", "$10 per virtual card", "Up to 2 cards", "Bank account opening $100"] },
-      { "name": "Premium", "feeUsdYear": 58.8, "feeNote": "$4.90 a month", "cashbackPct": null, "perks": ["Card top-up fee 0.8%", "First virtual card free, then $10", "Up to 5 cards", "Bank account opening $80", "Priority access and event perks"] },
-      { "name": "Platinum", "feeUsdYear": 118.8, "feeNote": "$9.90 a month", "cashbackPct": null, "perks": ["Card top-up fee 0.5%", "Two virtual cards free, then $10", "Up to 10 cards", "Bank account opening $50", "Holiday card designs", "VIP concierge"] },
-      { "name": "Ultra", "feeUsdYear": 358.8, "feeNote": "$29.90 a month", "cashbackPct": null, "perks": ["Card top-up fee 0.3%", "Three virtual cards free, then $10", "Up to 20 cards", "Free bank account opening", "Custom card design", "24/7 premium support"] }
+      { "name": "Basic", "feeUsdYear": 0, "cashbackPct": null, "perks": ["Free card top-ups", "$10 per virtual card", "Up to 2 cards", "Bank account opening $100"] },
+      { "name": "Premium", "feeUsdYear": 58.8, "feeNote": "$4.90 a month (10% less paid yearly)", "cashbackPct": null, "perks": ["Free card top-ups", "First virtual card free, then $10", "Up to 5 cards", "Bank account opening $80", "Card to bank or wallet 0.8%"] },
+      { "name": "Platinum", "feeUsdYear": 118.8, "feeNote": "$9.90 a month (10% less paid yearly)", "cashbackPct": null, "perks": ["Free card top-ups", "Two virtual cards free, then $10", "Up to 10 cards", "Bank account opening $50", "Card to bank or wallet 0.6%", "Holiday card designs", "VIP support"] },
+      { "name": "Ultra", "feeUsdYear": 357.6, "feeNote": "$29.80 a month (10% less paid yearly)", "cashbackPct": null, "perks": ["Free card top-ups", "Three virtual cards free, then $10", "Up to 20 cards", "Free bank account opening", "Card to bank or wallet 0.5%", "Holiday card designs", "24/7 premium support"] }
     ],
     "coverage": { "countries": null, "scope": "Worldwide except 28 restricted countries, including Cyprus, Russia and Vietnam (DogPay card terms); final approval depends on identity checks", "examples": [], "markets": { "IN": "yes", "AE": "yes", "US": "yes", "GB": "yes", "EU": "yes" }, "countryList": { "yes": [], "no": ["AF", "AL", "BA", "BY", "CF", "CU", "CY", "ER", "HT", "IQ", "IR", "KP", "LB", "LR", "LY", "MD", "ME", "MK", "RS", "RU", "SO", "SY", "UA", "VE", "VN", "XK", "YE", "ZW"], "unclear": ["CD", "CG"], "others": "yes" } },
     "ecosystem": { "iban": "named", "payoutCorridors": 1, "ramps": "off", "credit": null, "yield": true },
@@ -1384,7 +1384,7 @@
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["USDT"],
     "perks": ["Personal USD account (ACH, Fedwire, SWIFT)", "6% a year on stablecoins (Earn)"],
-    "pros": ["Personal USD bank account", "Virtual and physical cards", "No monthly fee on the Basic plan"],
+    "pros": ["1% + $0.30 on every purchase (1.5% + $0.30 outside the US)", "No cashback", "1% fee to move money off the card on the free plan"],
     "cons": ["1% + $0.30 on every purchase (1.5% + $0.30 outside the US)", "No cashback", "1% top-up fee on the free plan"],
     "links": { "official": "https://dogpay.com/us/cards", "affiliate": "https://dogpay.com/us/register?reffercode=22288949" },
     "sources": [
@@ -1395,9 +1395,10 @@
       { "label": "DogPay app: Member Center plan benefits and Supported Apps (screens from Akash)", "url": "https://dogpay.com/us/pricing/personal", "verified": "2026-10-28" },
       { "label": "DogPay app: Virtual Card fees (create-card screen, from Akash)", "url": "https://dogpay.com/us/cards", "verified": "2026-10-28" },
       { "label": "DogPay Card Program Terms: jurisdictions where the card is not available (updated 15 Jul 2025)", "url": "https://dogpay.com/us/card-program-terms", "verified": "2026-11-15" },
-      { "label": "DogPay: personal pricing (re-checked)", "url": "https://dogpay.com/us/pricing/personal", "verified": "2026-11-19" }
+      { "label": "DogPay: personal pricing (re-checked)", "url": "https://dogpay.com/us/pricing/personal", "verified": "2026-11-19" },
+      { "label": "DogPay personal pricing: card top-up free on every plan, Ultra $29.80 a month", "url": "https://dogpay.com/us/pricing/personal", "verified": "2026-12-01" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-01",
     "addedOn": "2026-10-28",
     "metal": "gold",
     "image": { "source": "https://g2m.life/card-originals/dogpay.webp", "file": "/card-images/dogpay-c4c811ef.webp" }
