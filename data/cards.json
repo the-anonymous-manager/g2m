@@ -1514,10 +1514,10 @@
     "forms": ["virtual"],
     "custody": "self-custodial",
     "summary": "A prepaid USD Visa from the Kite wallet app, for nine Asia-Pacific countries: free card, free to load, 1.8% on non-USD spending.",
-    "cashback": { "basePct": 0, "maxPct": 5, "payout": "USD", "note": "No cashback on everyday spending. Until 30 Nov 2026: 5% back on Grab, Travala travel bookings, Starlink, and one monthly charge per service for Netflix, YouTube Premium, Prime Video, Spotify, eligible AI tools (e.g. ChatGPT Plus, Claude Pro) and Figma, LinkedIn, X or Telegram Premium, with no cap; and 10% back on GTA VI (17 to 30 Nov, up to $50). Paid in USD to the card once the 30-day pending period has passed." },
+    "cashback": { "basePct": 0, "maxPct": null, "payout": "USD", "note": "No standing cashback: Kite's 5% offers on Grab, Travala travel bookings, streaming, AI and creator subscriptions and Starlink ended on 30 Nov 2026. Kite runs short, time-limited offers listed on its offers page, paid in USD to the card after a 30-day pending period." },
     "fees": { "annualUsd": 0, "fxPct": 1.8, "fxNote": "Spending in USD is free; 1.8% on other currencies. Money on the card is held in USD.", "fxByCurrency": { "USD": 0 }, "topUpPct": 0, "cardFeeUsd": 0, "atm": "Coming soon", "other": ["Card replacement free", "Limits: $50,000 or 50 purchases a day; $990,000 a year"] },
     "tiers": [
-      { "name": "Kite Card", "feeUsdYear": 0, "cashbackPct": 0, "perks": ["5% back on Grab, Travala, streaming, AI and creator subscriptions and Starlink until 30 Nov 2026 (no cap)"] }
+      { "name": "Kite Card", "feeUsdYear": 0, "cashbackPct": 0 }
     ],
     "coverage": { "countries": 9, "scope": "Nine countries in Asia-Pacific", "examples": ["Singapore", "Japan", "Australia", "Philippines"], "markets": { "IN": "no", "AE": "no", "US": "no", "GB": "no", "EU": "no" }, "countryList": { "yes": ["AU", "JP", "KR", "MY", "PH", "SG", "TH", "TW", "VN"], "others": "no" } },
     "ecosystem": { "iban": "named", "payoutCorridors": 17, "ramps": "both", "credit": null, "yield": null },
@@ -1526,8 +1526,8 @@
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["USDC", "USDT"],
     "perks": ["Non-custodial Kite wallet", "USD account to receive ACH and wires", "Cash out to banks in 17 countries"],
-    "pros": ["No card fees, free to load with USDT or USDC, free US-dollar spending", "5% back on Grab, travel, streaming and AI subscriptions until 30 Nov 2026", "Apple Pay and Google Pay", "Non-custodial wallet with local cash-out"],
-    "cons": ["1.8% on non-USD spending", "No cashback on everyday spending; the 5% offers end 30 Nov 2026", "Only nine countries; money on the card is a prepaid USD balance"],
+    "pros": ["No card fees, free to load with USDT or USDC, free US-dollar spending", "Apple Pay and Google Pay", "Non-custodial wallet with local cash-out"],
+    "cons": ["1.8% on non-USD spending", "No standing cashback, only short-term offers", "Only nine countries; money on the card is a prepaid USD balance"],
     "links": { "official": "https://www.kiteapp.xyz/spend", "affiliate": "https://kiteapp.onelink.me/gtNZ?pid=user_referral&c=referral_program&deep_link_value=signup&deep_link_sub2=NF656X" },
     "sources": [
       { "label": "Kite: Spend (fees and countries)", "url": "https://www.kiteapp.xyz/spend", "verified": "2026-11-03" },
@@ -1543,9 +1543,10 @@
       { "label": "Kite: offers (5% offers until 30 Nov 2026; iShopChangi and event-ticket offers ended)", "url": "https://www.kiteapp.xyz/offers", "verified": "2026-11-19" },
       { "label": "Kite offer: 10% back on GTA VI, up to $50 (17 to 30 Nov 2026)", "url": "https://www.kiteapp.xyz/offers/gta-6", "verified": "2026-11-19" },
       { "label": "Kite Help: Kite Card fees & limits (re-checked)", "url": "https://www.kiteapp.xyz/help/kite-card-fees-limits", "verified": "2026-11-19" },
-      { "label": "Kite: referral program ($5 to the referrer only; until 30 Nov 2026)", "url": "https://www.kiteapp.xyz/referral-program", "verified": "2026-11-19" }
+      { "label": "Kite: referral program ($5 to the referrer only; until 30 Nov 2026)", "url": "https://www.kiteapp.xyz/referral-program", "verified": "2026-11-19" },
+      { "label": "Kite: offers page (5% offers valid through 30 Nov 2026, not extended)", "url": "https://www.kiteapp.xyz/offers", "verified": "2026-12-01" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-01",
     "addedOn": "2026-10-29",
     "metal": "silver",
     "image": { "source": "https://g2m.life/card-originals/kite.png", "file": "/card-images/kite-d251244c.webp" }
