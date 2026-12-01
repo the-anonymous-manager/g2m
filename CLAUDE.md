@@ -58,6 +58,11 @@ and confirm what changed on the site (not which files moved).
   (`fees.smallPurchase.freePerMonth`); "Minimum fee per purchase $" (`fees.txMinUsd`): the least the "Fee on every
   purchase %" can be, e.g. Oobit 1% with a $0.25 minimum (each purchase pays the larger). Scores, calculator and receipt
   all use them.
+- "Exchange-rate spread % (measured)" (`fees.fxSpreadPct`, last Cards column): how far the card's own rate on foreign
+  purchases sits above the mid-market rate before its FX fee, measured from real app receipts (e.g. Solid 0.6, Akash's
+  INR purchases, 29 Nov 2026) or an issuer's own statement, with a source row. The swipe receipt shows it as its own
+  line ("measured by G2M"); "Match a real swipe" works it out from the user's app ("from your app"); without a value the
+  receipt notes that the card's rate often adds 0.2 to 0.6%. Never used in scores (Akash, 1 Dec 2026).
 - Welcome rates ("Intro cashback %" and "Intro offer days", `cashback.intro`): only short published welcome offers on
   the entry tier; the calculator's Year 1 uses them, scores never do.
 - Lounges: a perk that mentions a lounge counts as lounge access (rankings filter, finder, wallet, lounge guide), unless it
