@@ -2015,26 +2015,28 @@
     "name": "Pintopay Card",
     "brand": "Pintopay",
     "issuer": null,
-    "network": "Visa",
+    "network": "Visa / Mastercard",
     "type": "prepaid",
     "forms": ["virtual", "physical"],
     "custody": "custodial",
-    "summary": "Visa card you order and manage in the Pintopay Telegram bot: top up with USDT for a 2.5% fee, then pay online, in shops, with Apple Pay or at ATMs. The card costs $35.",
-    "cashback": { "basePct": null, "maxPct": null, "payout": null, "note": "No ongoing cashback rate is published. Pintopay says you get $10 back on your first purchase after you buy the $35 card." },
-    "fees": { "annualUsd": null, "fxPct": null, "fxNote": "Pintopay shows its card fees, including any currency conversion fee, only inside its Telegram app; its website publishes no FX fee.", "topUpPct": 2.5, "cardFeeUsd": 35, "atm": "ATM withdrawals work; fee not published on the website", "other": ["The card costs $35 to get (the website does not say whether this is the virtual or the physical card)", "Other card fees and limits are shown only in the Telegram app"] },
+    "summary": "Card you order and manage in the Pintopay Telegram bot: a 15 USDT Digital card for online subscriptions, or a 35 USDT Everyday card for Apple Pay and Google Pay in shops. 2.5% to top up, $0.25 per purchase, 0.5% on other currencies.",
+    "cashback": { "basePct": null, "maxPct": null, "payout": null, "note": "No cashback rate is published. Pintopay's app says it credits $10 to your balance after you activate the Digital card; its website says the 35 USDT card gives $10 back on your first purchase." },
+    "fees": { "annualUsd": 0, "fxPct": 0.5, "fxNote": "The card balance is in US dollars. 0.5% FX fee on purchases in other currencies, on top of the $0.25 fee on every purchase.", "fxByCurrency": { "USD": 0 }, "topUpPct": 2.5, "txFlatUsd": 0.25, "cardFeeUsd": 15, "atm": "ATM withdrawals work; fee not published on the website", "other": ["Digital card: 15 USDT to issue (online purchases and subscriptions)", "Everyday (Freeman) card: 35 USDT to issue (shops with Apple Pay or Google Pay, and online)", "$0.25 on every card purchase", "ATM fees and card limits are shown only in the Telegram app"] },
     "tiers": [
-      { "name": "Standard", "feeUsdYear": null, "feeNote": "$35 to get the card (one-off); yearly or monthly fees not published", "cashbackPct": null, "requirement": "Every user" }
+      { "name": "Digital Card", "feeUsdYear": 0, "feeNote": "15 USDT one-off to issue; online purchases and subscriptions", "cashbackPct": null, "requirement": "Every user" },
+      { "name": "Everyday (Freeman)", "feeUsdYear": 0, "feeNote": "35 USDT one-off to issue; shops with Apple Pay or Google Pay, and online", "cashbackPct": null, "requirement": "Every user" }
     ],
     "coverage": { "countries": null, "scope": "Everywhere except Hong Kong and sanctioned countries, per Pintopay's terms; no full country list is published", "examples": [], "markets": { "IN": "unknown", "AE": "unknown", "US": "unknown", "GB": "unknown", "EU": "unknown" }, "countryList": { "yes": [], "no": ["HK"], "others": "unknown" } },
-    "wallets": { "applePay": true, "googlePay": null },
+    "wallets": { "applePay": true, "googlePay": true },
     "assets": ["USDT"],
-    "perks": ["$10 back on your first purchase", "Send money to other Telegram users", "eSIM mobile data for travel, paid from the same wallet", "QR code payments"],
-    "pros": ["Get a card in about 2 minutes from Telegram", "Works with Apple Pay and at ATMs", "Virtual and physical cards"],
-    "cons": ["$35 to get the card", "2.5% fee on every crypto top-up", "FX, ATM and other card fees are not published outside the app", "Custodial: Pintopay's partners hold your balance", "Not available in Hong Kong"],
+    "perks": ["$10 credited to your balance after you activate the card", "Send money to other Telegram users", "eSIM mobile data for travel, paid from the same wallet", "QR code payments"],
+    "pros": ["No monthly or yearly card fee", "Only 0.5% on purchases in other currencies", "Apple Pay and Google Pay; card issued in about 2 minutes from Telegram"],
+    "cons": ["2.5% fee on every top-up and $0.25 on every purchase", "15 USDT (Digital) or 35 USDT (Everyday) to get the card", "Custodial: Pintopay's partners hold your balance", "Not available in Hong Kong"],
     "links": { "official": "https://pintopay.me/en", "affiliate": "https://telegram.me/pintopaybot?start=p_6b0b23a23ae2fe6ceb837815" },
     "sources": [
       { "label": "Pintopay: home page ($35 card, $10 back on your first purchase, 2.5% top-up fee, Apple Pay, ATMs, virtual and physical cards)", "url": "https://pintopay.me/en", "verified": "2026-12-02" },
-      { "label": "Pintopay terms and conditions, 16 Oct 2026 (custodial wallet, cards from third-party issuers, fees shown in the app, not for Hong Kong)", "url": "https://pintopay.me/en/terms-and-conditions", "verified": "2026-12-02" }
+      { "label": "Pintopay terms and conditions, 16 Oct 2026 (custodial wallet, cards from third-party issuers, fees shown in the app, not for Hong Kong)", "url": "https://pintopay.me/en/terms-and-conditions", "verified": "2026-12-02" },
+      { "label": "Pintopay app: Digital Card and Everyday (Freeman) issuance terms (15 and 35 USDT, 2.5% top-up, $0.25 per purchase, 0.5% FX, free card service, Apple Pay and Google Pay, Mastercard; screens from Akash)", "url": "https://t.me/pintopaybot", "verified": "2026-12-02" }
     ],
     "lastChecked": "2026-12-02",
     "addedOn": "2026-12-02",

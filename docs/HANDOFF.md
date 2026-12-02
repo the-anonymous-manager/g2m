@@ -60,9 +60,8 @@ Kolo ambassador dashboard). Everything from the cloud chat is in this file, `CLA
   (28 Nov, Type Bonus) explains the deal and why Solid, with comparisons from G2M's own data.
 - MiniPay (added 26 Nov): no referral link yet; card picture is the one Akash sent (ask if it came from MiniPay).
 - Pintopay (added 2 Dec): referral link is Akash's Telegram bot link; card picture is the one Akash sent (ask if it
-  came from Pintopay). Ask whether joining through his link gives anything beyond the $10 first-purchase cashback
-  everyone gets (if so, fill "Sign-up bonus"). Its fees are only shown inside the Telegram app; screenshots from it
-  would let us fill FX, ATM and annual fee.
+  came from Pintopay: it shows Visa, while the app's Everyday card is Mastercard). Ask whether joining through his link
+  gives anything beyond the $10 everyone gets (if so, fill "Sign-up bonus"). ATM fee and limits still unknown.
 - Later from Akash: Bing rescan result; a Search Console Performance screenshot 2 to 4 weeks after 26 Nov.
 
 **How Claude works on G2M (habits from the cloud chat)**
@@ -766,12 +765,15 @@ Not posting about a card is not a reason to leave it out; the directory aims to 
   because that link only works once deployed. No referral link yet. Score 56.
 - Pintopay Card added (2 Dec 2026, Akash sent the card picture and his referral link). Telegram-bot Visa card, virtual and
   physical, custodial (terms: wallet held by third-party custodians; cards from unnamed third-party issuers). Sources:
-  pintopay.me/en ($35 card, $10 back on the first purchase for everyone, 2.5% crypto top-up fee, Apple Pay, ATMs) and the
-  terms of 16 Oct 2026 (not for Hong Kong residents or citizens; fees published only in the app). No FX, annual, ATM or
-  per-purchase fee and no country list on the website, so those are empty; Hong Kong is the only "no" (Country lists).
-  The $10 is not a sign-up bonus through G2M's link, so it sits in perks and the cashback note. Picture stored as
-  `public/card-originals/pintopay.png`, card-images made locally (same as MiniPay). Score 11, last of 41, because
-  almost nothing is published.
+  pintopay.me/en ($35 card, $10 back on the first purchase for everyone, 2.5% crypto top-up fee, Apple Pay, ATMs), the
+  terms of 16 Oct 2026 (not for Hong Kong residents or citizens; fees published only in the app) and Akash's screens of
+  the app's issue pages (same day): Digital Card 15 USDT (online and subscriptions, $10 credited after activation) and
+  Everyday (Freeman) 35 USDT (Mastercard, shops with Apple Pay or Google Pay), both 2.5% top-up, $0.25 per purchase,
+  0.5% FX on cross-currency purchases, free card service. Network "Visa / Mastercard"; Card activation fee 15 (the
+  cheaper card); "USD 0" because the app shows the balance in dollars. No country list, so Hong Kong is the only "no"
+  (Country lists). The $10 is not a sign-up bonus through G2M's link, so it sits in perks and the cashback note.
+  Picture stored as `public/card-originals/pintopay.png`, card-images made locally (same as MiniPay). Score 27, last of
+  41 (no cashback published, no confirmed countries).
 - Footer social links as icons (2 Dec 2026, Akash: "use twitter icon than saying X"). `socialLinks()` in `lib/site.ts`
   now carries an icon name; `components/Footer.tsx` draws X, YouTube and Telegram marks (one SVG path each, text
   colour) under the G2M description, with the name as the link's label for screen readers. Same footer in every language.
