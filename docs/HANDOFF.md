@@ -1449,3 +1449,7 @@ and calculator with FX at home, phone-friendly tiers and Compare tables, live US
   (`fees.fxSpreadMaxPct` holds the high end); the receipt shows "0.1 to 0.2%" and works out the cost at 0.15%.
 - KAST cashback rounding (open): on the ₹1,407 purchase KAST paid $0.22; the receipt says $0.23 (1.5% of price + FX).
   Either KAST pays on the price before the FX fee or rounds down. A rupee purchase of about ₹4,000+ would tell which.
+- KAST countries (2 Dec 2026): the full list from KAST's sign-up menu, which Akash copied (KAST Concierge says that menu
+  is the list): 211 countries and territories, everything else "no". Not on it: India, Canada, Singapore, Indonesia,
+  Vietnam, Nigeria, Türkiye, Israel, China, Russia, Ukraine and the sanctioned countries. Markets: India no; UAE, US, UK
+  and EU yes. KAST's computed score went 66 -> 76 (rank 11 -> 5) because its coverage is no longer unknown.
