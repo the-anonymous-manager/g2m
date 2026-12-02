@@ -1174,7 +1174,25 @@ body::before {
 .footer-links a:hover {
   color: var(--text);
 }
-
+.footer-social {
+  display: flex;
+  gap: 4px;
+  margin-inline-start: -10px;
+}
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  color: var(--muted);
+  transition: color 0.15s, background-color 0.15s;
+}
+.footer-social a:hover {
+  color: var(--text);
+  background: var(--surface-2);
+}
 .notice {
   display: flex;
   gap: 10px;

@@ -17,12 +17,13 @@ export const site = {
 } as const;
 
 /** G2M's own profiles elsewhere (footer links and the home page's sameAs for search engines). Empty settings drop out. */
-export const socialLinks = (): { label: string; href: string }[] =>
+export type SocialLink = { label: string; href: string; icon: 'x' | 'youtube' | 'telegram' };
+export const socialLinks = (): SocialLink[] =>
   [
-    site.twitter ? { label: 'X', href: `https://x.com/${site.twitter.replace(/^@/, '')}` } : null,
-    site.youtube ? { label: 'YouTube', href: site.youtube } : null,
-    site.telegram ? { label: 'Telegram', href: `https://t.me/${site.telegram.replace(/^@/, '')}` } : null
-  ].filter((l): l is { label: string; href: string } => l != null);
+    site.twitter ? { label: 'X', href: `https://x.com/${site.twitter.replace(/^@/, '')}`, icon: 'x' as const } : null,
+    site.youtube ? { label: 'YouTube', href: site.youtube, icon: 'youtube' as const } : null,
+    site.telegram ? { label: 'Telegram', href: `https://t.me/${site.telegram.replace(/^@/, '')}`, icon: 'telegram' as const } : null
+  ].filter((l): l is SocialLink => l != null);
 
 export const absoluteUrl = (path = '/') => `${site.url}${path.startsWith('/') ? path : `/${path}`}`;
 
