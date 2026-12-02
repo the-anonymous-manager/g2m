@@ -70,6 +70,9 @@ export type SwipeOptions = {
   rate?: number | null;
 };
 
+/** The measured spread to work with: one figure, or the middle of a measured range. */
+const spreadMid = (card: CardRow) =>
+  card.fees.fxSpreadMaxPct != null ? (card.fees.fxSpreadPct! + card.fees.fxSpreadMaxPct) / 2 : card.fees.fxSpreadPct!;
 const tierRate = (t: Tier) => t.cashbackPct ?? t.bands?.[0]?.pct ?? null;
 
 /**
@@ -175,7 +178,8 @@ export function swipeReceipt(
     const pay = rateOf(currency);
     priceB = pay ? (amount / pay) * baseRate : amount;
     // A measured exchange-rate spread: the card's own rate sits this far above the market rate (before its FX fee).
-    if (foreign && pay && card.fees.fxSpreadPct) priceB *= 1 + card.fees.fxSpreadPct / 100;
+    // A measured range ("0.1 to 0.2") counts at its middle.
+    if (foreign && pay && card.fees.fxSpreadPct) priceB *= 1 + spreadMid(card) / 100;
   }
   priceB = Math.max(priceB, 0);
   // The price at the mid-market rate, and the exchange-rate spread: what the card's rate (measured by G2M, or worked
@@ -236,12 +240,14 @@ export function swipeReceipt(
   ];
   if (spread > 0) {
     const src = mode === 'live' ? 'g2m' : 'app';
+    // G2M's measurement as a range: show the range, not the middle the amount was worked out at.
+    const range = src === 'g2m' && card.fees.fxSpreadMaxPct != null ? { lo: card.fees.fxSpreadPct!, hi: card.fees.fxSpreadMaxPct } : null;
     lines.push({
       key: 'spread',
-      label: `Exchange-rate spread (${spreadPct}%, ${src === 'app' ? 'from your app' : 'measured by G2M'})`,
+      label: `Exchange-rate spread (${range ? `${range.lo} to ${range.hi}` : spreadPct}%, ${src === 'app' ? 'from your app' : 'measured by G2M'})`,
       amount: spread,
       kind: 'fee',
-      vars: { pct: spreadPct, src }
+      vars: { pct: spreadPct, src, lo: range?.lo ?? null, hi: range?.hi ?? null }
     });
   }
   if (fx > 0) {

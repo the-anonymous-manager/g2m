@@ -39,6 +39,17 @@ function num(v) {
   if (!Number.isFinite(n)) throw new CellError(`"${str(v)}" is not a number`);
   return n;
 }
+// The measured exchange-rate spread: one figure ("0.6") or a range ("0.1 to 0.2", "0.1-0.2").
+function spreadRange(v) {
+  const s = str(v).replace(/[%\s]/g, ' ').trim();
+  if (!s) return null;
+  const m = s.match(/^(\d+(?:\.\d+)?)\s*(?:to|-|–)\s*(\d+(?:\.\d+)?)$/i);
+  if (m) {
+    const [lo, hi] = [Number(m[1]), Number(m[2])].sort((a, b) => a - b);
+    return lo === hi ? { lo } : { lo, hi };
+  }
+  return { lo: num(v) };
+}
 function bool(v) {
   const s = str(v).toLowerCase();
   if (!s) return null;
@@ -203,7 +214,7 @@ const CARD_COLUMNS = [
   ['Limited-time bonus', (c) => c.limitedBonus?.text ?? ''],
   ['Limited-time bonus ends', (c) => c.limitedBonus?.ends ?? ''],
   ['Closed on', (c) => c.closed ?? ''],
-  ['Exchange-rate spread % (measured)', (c) => showNum(c.fees.fxSpreadPct)]
+  ['Exchange-rate spread % (measured)', (c) => (c.fees.fxSpreadMaxPct != null ? `${c.fees.fxSpreadPct} to ${c.fees.fxSpreadMaxPct}` : showNum(c.fees.fxSpreadPct))]
 ];
 
 const TIER_COLUMNS = [
@@ -399,6 +410,7 @@ export function tablesToCards(tables, previous = null, today = null) {
   const cards = cardRows.map((r) => {
     const slug = str(r.get('Card ID'));
     const n = (col) => cell('Cards', r, col, num);
+    const spread = cell('Cards', r, 'Exchange-rate spread % (measured)', spreadRange);
     const b = (col) => cell('Cards', r, col, bool);
     const market = (col) => str(r.get(col)).toLowerCase();
     const smallFee = n('Small-purchase fee $');
@@ -432,7 +444,8 @@ export function tablesToCards(tables, previous = null, today = null) {
         txPct: n('Fee on every purchase %') || undefined,
         txFlatUsd: n('Fee on every purchase $') || undefined,
         txMinUsd: n('Minimum fee per purchase $') || undefined,
-        fxSpreadPct: n('Exchange-rate spread % (measured)') || undefined,
+        fxSpreadPct: spread?.lo || undefined,
+        fxSpreadMaxPct: spread?.hi || undefined,
         smallPurchase:
           smallFee != null || smallUnder != null
             ? {

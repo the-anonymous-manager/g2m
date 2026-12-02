@@ -52,6 +52,7 @@ export const receiptZhHk: typeof receiptEn = {
   lSpread: "匯率差價（{p}，{src}）",
   spreadApp: "按你的應用程式計算",
   spreadG2M: "G2M 實測",
+  spreadRange: "{a} 至 {b}",
   lTx: '每筆交易費（{p}）',
   minFee: "最低 {x}",
   lFlat: '每筆固定費用（{x}）',

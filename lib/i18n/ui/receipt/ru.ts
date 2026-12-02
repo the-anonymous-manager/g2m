@@ -52,6 +52,7 @@ export const receiptRu: typeof receiptEn = {
   lSpread: "Курсовая наценка ({p}, {src})",
   spreadApp: "по данным вашего приложения",
   spreadG2M: "измерено G2M",
+  spreadRange: "{a}–{b}",
   lTx: 'Комиссия за покупку ({p})',
   minFee: "мин. {x}",
   lFlat: 'Фиксированная комиссия за покупку ({x})',

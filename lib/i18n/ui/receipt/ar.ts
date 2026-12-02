@@ -52,6 +52,7 @@ export const receiptAr: typeof receiptEn = {
   lSpread: "فرق سعر الصرف ({p}، {src})",
   spreadApp: "من تطبيقك",
   spreadG2M: "قاسته G2M",
+  spreadRange: "{a}–{b}",
   lTx: 'رسوم على كل عملية شراء ({p})',
   minFee: "بحد أدنى {x}",
   lFlat: 'رسوم ثابتة لكل عملية شراء ({x})',

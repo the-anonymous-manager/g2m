@@ -58,6 +58,7 @@ export const receiptEn = {
   lSpread: "Exchange-rate spread ({p}, {src})",
   spreadApp: "from your app",
   spreadG2M: "measured by G2M",
+  spreadRange: "{a} to {b}",
   lTx: 'Per-purchase fee ({p})',
   minFee: "min {x}",
   lFlat: 'Flat fee per purchase ({x})',

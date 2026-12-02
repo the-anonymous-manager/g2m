@@ -206,7 +206,7 @@
     "custody": "both",
     "summary": "Stablecoin card built for global spenders, with USD cashback on every tier: 1.5% on the free Standard card, up to 3% on Private.",
     "cashback": { "basePct": 1.5, "maxPct": 3, "payout": "USD", "note": "Standard pays 1.5% on the first $2,000 each month, Premium 2% on the first $10,000 and Private 3% on the first $40,000, in USD. KAST Points (an extra 1% on Premium, 2% on Private) stop on 30 Nov 2026; eligible points convert into KAST Pioneer Units in December." },
-    "fees": { "annualUsd": 0, "fxPct": 1.75, "fxNote": "Billed in US dollars. 0.5% to 1.75% on non-USD purchases, depending on your country and the card program; the app shows it before you confirm.", "fxByCurrency": { "USD": 0 }, "topUpPct": 0, "smallPurchase": { "feeUsd": 0.1, "underUsd": 25, "foreignOnly": true }, "cardFeeUsd": 0, "physicalCardFeeUsd": 40, "atm": "$3 + 2% per withdrawal (plus the FX fee outside USD); up to $500 per withdrawal, 3 withdrawals or $1,500 a day", "other": ["Standard card shipping $40", "Extra virtual cards $2 each", "$0.50 for a purchase declined for lack of balance"] },
+    "fees": { "annualUsd": 0, "fxPct": 1.75, "fxNote": "Billed in US dollars. 0.5% to 1.75% on non-USD purchases, depending on your country and the card program; the app shows it before you confirm.", "fxByCurrency": { "USD": 0 }, "topUpPct": 0, "fxSpreadPct": 0.1, "fxSpreadMaxPct": 0.2, "smallPurchase": { "feeUsd": 0.1, "underUsd": 25, "foreignOnly": true }, "cardFeeUsd": 0, "physicalCardFeeUsd": 40, "atm": "$3 + 2% per withdrawal (plus the FX fee outside USD); up to $500 per withdrawal, 3 withdrawals or $1,500 a day", "other": ["Standard card shipping $40", "Extra virtual cards $2 each", "$0.50 for a purchase declined for lack of balance"] },
     "tiers": [
       { "name": "Standard", "feeUsdYear": 0, "cashbackPct": 1.5, "bands": [ { "uptoUsd": 2000, "pct": 1.5 }, { "uptoUsd": null, "pct": 0 } ], "perks": ["Concierge"] },
       { "name": "Premium", "feeUsdYear": 1000, "cashbackPct": 2, "bands": [ { "uptoUsd": 10000, "pct": 2 }, { "uptoUsd": null, "pct": 0 } ], "requirement": "$1,000 a year", "perks": ["Metal Visa Infinite card", "+1% back in KAST Points until 30 Nov 2026", "Concierge"] },
@@ -246,9 +246,10 @@
       { "label": "KAST Concierge: referral program (re-checked; 10% off the first membership)", "url": "https://concierge.kast.xyz/hc/en-us/articles/15974559777679-How-Does-the-KAST-Referral-Program-Work", "verified": "2026-11-19" },
       { "label": "KAST: 5% reward on eligible fiat funding, new users 18 Nov to 9 Dec 2026", "url": "https://www.kast.xyz/en/blog/promotions/earn-a-5-reward-on-eligible-fiat-funding-with-kast", "verified": "2026-11-22" },
       { "label": "KAST: PlayStation Store 10% cashback campaign, up to $10, 17 to 25 Nov 2026", "url": "https://www.kast.xyz/en/blog/promotions/gta6-cashback-campaign", "verified": "2026-11-22" },
-      { "label": "KAST: 40 Days of Xmas, 4% for randomly selected users until 31 Dec 2026", "url": "https://www.kast.xyz/en/blog/promotions/40-days-of-xmas-unlimited-4-usd-cashback", "verified": "2026-11-22" }
+      { "label": "KAST: 40 Days of Xmas, 4% for randomly selected users until 31 Dec 2026", "url": "https://www.kast.xyz/en/blog/promotions/40-days-of-xmas-unlimited-4-usd-cashback", "verified": "2026-11-22" },
+      { "label": "KAST app: two INR purchases on 7 Jul 2026 (₹1,407 at ₹95.25 and ₹1,827 at ₹95.19 per USD) against that day's mid-market ₹95.34: exchange-rate spread 0.10% and 0.16%, measured by G2M (Akash's receipts)", "url": "https://www.kast.xyz", "verified": "2026-12-02" }
     ],
-    "lastChecked": "2026-11-22",
+    "lastChecked": "2026-12-02",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/kast.webp", "file": "/card-images/kast-ea0f8ee9.webp" }
   },
