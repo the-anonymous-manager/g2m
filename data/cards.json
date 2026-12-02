@@ -1562,11 +1562,11 @@
     "type": "prepaid",
     "forms": ["virtual", "physical"],
     "custody": "custodial",
-    "summary": "A prepaid crypto card topped up from 13 networks: a Virtual card with no ID check (5% to load plus $10 per card) or a Platinum card with ID check and no load fee. Cashback only for large SOLC stakers.",
+    "summary": "A prepaid crypto card topped up from 13 networks: a Virtual card with no KYC (5% to load plus $10 per card) or a Platinum card with KYC and no load fee. Cashback only for large SOLC stakers.",
     "cashback": { "basePct": 0, "maxPct": 1.25, "payout": "USDT or USDC", "note": "No cashback on the card itself. Staking SOLC (no lock): 250,000 SOLC (Signature) gives 1% on crypto deposits you then spend, up to $125 a month; 1,000,000 SOLC (Private) gives 1.25% on crypto deposits and 1% on stablecoin deposits you spend, up to $500 a month. Stablecoin deposits earn nothing at Signature. Credited as you spend, claimable after 7 days ($10 minimum), paid in USDT or USDC to your Solana wallet; lost if your stake drops below the tier first. Rewards expire 90 days after they are credited." },
     "fees": { "annualUsd": 0, "fxPct": 2, "fxNote": "1-2% on the Virtual card and 0-1.5% on Platinum when spending in other currencies (SolCard publishes ranges). The card balance is in US dollars, so US-dollar spending has no FX fee.", "fxByCurrency": { "USD": 0 }, "topUpPct": 5, "cardFeeUsd": 10, "atm": null, "other": ["Top-up fee 5% on the Virtual card, 0% on Platinum (charged on the amount you send)", "$10 issuance fee for each new Virtual card; the Platinum card's price is not published", "No monthly or annual fee", "Virtual card spending limit $10,000 a month; Platinum no limit", "Withdrawing the card balance back to crypto is free from 10,000 SOLC staked"] },
     "tiers": [
-      { "name": "Virtual", "feeUsdYear": 0, "cashbackPct": 0, "fxPct": 2, "requirement": "Email sign-up, no ID check", "perks": ["Online only, no Apple Pay or Google Pay", "5% top-up fee plus $10 per new card", "Up to $10,000 a month"] },
+      { "name": "Virtual", "feeUsdYear": 0, "cashbackPct": 0, "fxPct": 2, "requirement": "Email sign-up, no KYC", "perks": ["Online only, no Apple Pay or Google Pay", "5% top-up fee plus $10 per new card", "Up to $10,000 a month"] },
       { "name": "Platinum", "feeUsdYear": 0, "feeNote": "No annual fee; the card's issuance price is shown at checkout, not published", "cashbackPct": 0, "fxPct": 1.5, "requirement": "Identity verification (not available in the US)", "perks": ["Physical card with Apple Pay and Google Pay", "No top-up fee", "No monthly spending limit", "Priority support"], "exceptCountries": ["US"] },
       { "name": "Signature", "feeUsdYear": 0, "feeNote": "No fee; stake 250,000 SOLC, unstake anytime", "cashbackPct": 1, "capMonthlyUsd": 125, "requirement": "Stake 250,000 SOLC (no lock)", "stake": { "token": "SOLC", "amount": 250000, "coingeckoId": "solcard" }, "perks": ["1% on crypto (not stablecoin) deposits you spend, up to $125 a month", "10 free cards a year", "No fee to withdraw to crypto"] },
       { "name": "Private", "feeUsdYear": 0, "feeNote": "No fee; stake 1,000,000 SOLC, unstake anytime", "cashbackPct": 1.25, "capMonthlyUsd": 500, "requirement": "Stake 1,000,000 SOLC (no lock)", "stake": { "token": "SOLC", "amount": 1000000, "coingeckoId": "solcard" }, "perks": ["1.25% on crypto and 1% on stablecoin deposits you spend, up to $500 a month", "Unlimited free cards (15 active)", "Dedicated support"] }
@@ -1578,8 +1578,8 @@
     "referralCode": "gwei2merchant",
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["SOL", "USDC", "USDT", "EURC", "USDG", "ETH", "BTC", "LTC", "BNB", "POL", "AVAX", "HYPE", "JITO", "SOLC"],
-    "perks": ["No ID check needed for the Virtual card", "Physical Platinum card with Apple Pay and Google Pay", "Top up from 13 networks, incl. Bitcoin, Solana and Tron", "SOLC staking: free cards and cashback"],
-    "pros": ["Virtual card with no ID check, works in the US", "Platinum: no top-up fee and no spending limit", "Top up with BTC, SOL, ETH, stablecoins and more"],
+    "perks": ["No KYC needed for the Virtual card", "Physical Platinum card with Apple Pay and Google Pay", "Top up from 13 networks, incl. Bitcoin, Solana and Tron", "SOLC staking: free cards and cashback"],
+    "pros": ["Virtual card with no KYC, works in the US", "Platinum: no top-up fee and no spending limit", "Top up with BTC, SOL, ETH, stablecoins and more"],
     "cons": ["Virtual card: 5% top-up fee plus $10 per card, online only", "Cashback only for large SOLC stakers (250,000+)", "Platinum is not available in the US and its price is not published"],
     "links": { "official": "https://www.solcard.cc/", "affiliate": "https://solcard.cc/r/gwei2merchant" },
     "sources": [
@@ -1606,12 +1606,12 @@
     "type": "prepaid",
     "forms": ["virtual"],
     "custody": "custodial",
-    "summary": "Single-load prepaid Visa cards bought with stablecoins and no ID check: free for US merchants, 3.8% for the card that works worldwide. Cards expire after 6 months.",
+    "summary": "Single-load prepaid Visa cards bought with stablecoins and no KYC: free for US merchants, 3.8% for the card that works worldwide. Cards expire after 6 months.",
     "cashback": { "basePct": 0, "maxPct": null, "payout": null, "note": "No cashback." },
-    "fees": { "annualUsd": 0, "fxPct": 2, "fxNote": "International card: about 2% on purchases in other currencies; US-dollar purchases have no FX fee. The US card is for US merchants only.", "fxByCurrency": { "USD": 0 }, "topUpPct": 3.8, "cardFeeUsd": 0, "atm": null, "other": ["Card purchase fee 3.8% on the international card ($100 to $1,000), 0% on the US card ($5 to $1,000) and the Canadian card", "No monthly, per-purchase or decline fees", "Single-load cards expire 6 months after issue; any balance left is lost", "Reloadable card (ID check): 0% to top up, $5 to $10,000", "Payouts: debit card 4.8% (min $1.50), Venmo or PayPal 4.9% (min $1.50), bank payment 0.25% (min $1.50)"] },
+    "fees": { "annualUsd": 0, "fxPct": 2, "fxNote": "International card: about 2% on purchases in other currencies; US-dollar purchases have no FX fee. The US card is for US merchants only.", "fxByCurrency": { "USD": 0 }, "topUpPct": 3.8, "cardFeeUsd": 0, "atm": null, "other": ["Card purchase fee 3.8% on the international card ($100 to $1,000), 0% on the US card ($5 to $1,000) and the Canadian card", "No monthly, per-purchase or decline fees", "Single-load cards expire 6 months after issue; any balance left is lost", "Reloadable card (KYC): 0% to top up, $5 to $10,000", "Payouts: debit card 4.8% (min $1.50), Venmo or PayPal 4.9% (min $1.50), bank payment 0.25% (min $1.50)"] },
     "tiers": [
-      { "name": "International card", "feeUsdYear": 0, "cashbackPct": 0, "fxPct": 2, "requirement": "No ID check; one load of $100 to $1,000", "perks": ["Works with merchants worldwide", "3.8% card purchase fee", "Expires after 6 months"] },
-      { "name": "US card", "feeUsdYear": 0, "cashbackPct": 0, "fxPct": 0, "requirement": "No ID check; one load of $5 to $1,000; US merchants and US shipping only", "perks": ["No card purchase fee", "Google Pay and Samsung Pay", "Expires after 6 months"] },
+      { "name": "International card", "feeUsdYear": 0, "cashbackPct": 0, "fxPct": 2, "requirement": "No KYC; one load of $100 to $1,000", "perks": ["Works with merchants worldwide", "3.8% card purchase fee", "Expires after 6 months"] },
+      { "name": "US card", "feeUsdYear": 0, "cashbackPct": 0, "fxPct": 0, "requirement": "No KYC; one load of $5 to $1,000; US merchants and US shipping only", "perks": ["No card purchase fee", "Google Pay and Samsung Pay", "Expires after 6 months"] },
       { "name": "Reloadable card", "feeUsdYear": 0, "cashbackPct": 0, "requirement": "Laso identity verification", "perks": ["Top up from $5 to $10,000 with no fee", "Many cards from one balance", "Withdraw unspent balance as USDC on Base"] }
     ],
     "coverage": { "countries": null, "scope": "US card for US merchants; international card for merchants worldwide, no published country list", "examples": ["United States"], "markets": { "IN": "unknown", "AE": "unknown", "US": "yes", "GB": "unknown", "EU": "unknown" } },
@@ -1620,8 +1620,8 @@
     "noIdCheck": "US and international cards",
     "wallets": { "applePay": null, "googlePay": true },
     "assets": ["USDC", "USDT", "DAI"],
-    "perks": ["No ID check for the US and international cards", "Cards issued in seconds", "Gift cards for 3,000+ brands; Venmo, PayPal and debit card payouts", "AI agents can order cards through its API"],
-    "pros": ["No ID check and no bank account needed", "US card has no fees at all", "Pay out to Venmo, PayPal or a debit card"],
+    "perks": ["No KYC for the US and international cards", "Cards issued in seconds", "Gift cards for 3,000+ brands; Venmo, PayPal and debit card payouts", "AI agents can order cards through its API"],
+    "pros": ["No KYC and no bank account needed", "US card has no fees at all", "Pay out to Venmo, PayPal or a debit card"],
     "cons": ["Single-load cards expire after 6 months and leftover balance is lost", "International card: 3.8% to buy plus about 2% FX", "No cashback; Apple Pay not confirmed"],
     "links": { "official": "https://laso.finance/" },
     "sources": [
@@ -1629,7 +1629,7 @@
       { "label": "Laso Finance: live pricing per product (card fees, limits)", "url": "https://laso.finance/get-pricing", "verified": "2026-10-31" },
       { "label": "Laso Finance: where each product can be used", "url": "https://laso.finance/get-supported-countries", "verified": "2026-10-31" },
       { "label": "Laso Finance guide: international prepaid card (expiry, billing)", "url": "https://docs.laso.finance/guides/international-prepaid-card", "verified": "2026-10-31" },
-      { "label": "Laso Finance guide: reloadable card (ID check, top-ups, withdrawals)", "url": "https://docs.laso.finance/guides/reloadable-card", "verified": "2026-10-31" },
+      { "label": "Laso Finance guide: reloadable card (KYC, top-ups, withdrawals)", "url": "https://docs.laso.finance/guides/reloadable-card", "verified": "2026-10-31" },
       { "label": "Laso Finance: home page (Google Pay, FinCEN-registered MSB)", "url": "https://laso.finance/", "verified": "2026-10-31" },
       { "label": "Laso: supported countries by product (bank payments to US accounts by ACH)", "url": "https://laso.finance/get-supported-countries", "verified": "2026-11-15" },
       { "label": "Laso pricing", "url": "https://laso.finance/get-pricing", "verified": "2026-11-19" }

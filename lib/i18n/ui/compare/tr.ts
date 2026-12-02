@@ -75,7 +75,7 @@ export const compareTr: typeof compareEn = {
   rCustody: 'Saklama',
   rBonus: 'Hoş geldin bonusu (G2M bağlantısı)',
   noneBonus: 'Yayımlanmamış',
-  rNoId: 'Kimlik doğrulaması yok',
+  rNoId: "KYC’siz",
   noIdX: 'Evet: {x}',
   idNeeded: 'Kimlik gerekli veya belirtilmemiş',
   rFormats: 'Biçimler',

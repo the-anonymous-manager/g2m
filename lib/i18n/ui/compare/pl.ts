@@ -75,7 +75,7 @@ export const comparePl: typeof compareEn = {
   rCustody: 'Przechowywanie środków',
   rBonus: 'Bonus powitalny (link G2M)',
   noneBonus: 'Brak opublikowanego',
-  rNoId: 'Bez weryfikacji tożsamości',
+  rNoId: "Bez KYC",
   noIdX: 'Tak: {x}',
   idNeeded: 'Wymaga dokumentu lub nie podano',
   rFormats: 'Formaty',

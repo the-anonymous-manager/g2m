@@ -29,7 +29,7 @@ export const ar: Dict = {
   network: 'الشبكة',
   type: 'نوع البطاقة',
   physical: 'بطاقة فعلية',
-  noId: 'بدون التحقق من الهوية (KYC)',
+  noId: "بلا KYC",
   countries: 'الدول المؤكَّدة',
   lastChecked: 'آخر مراجعة',
   rank: 'المرتبة',

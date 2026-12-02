@@ -29,7 +29,7 @@ export const es: Dict = {
   network: 'Red',
   type: 'Tipo de tarjeta',
   physical: 'Tarjeta física',
-  noId: 'Sin verificación de identidad (KYC)',
+  noId: "Sin KYC",
   countries: 'Países confirmados',
   lastChecked: 'Última revisión',
   rank: 'Posición',

@@ -75,7 +75,7 @@ export const compareFr: typeof compareEn = {
   rCustody: 'Garde des fonds',
   rBonus: 'Bonus de bienvenue (lien G2M)',
   noneBonus: 'Aucun publié',
-  rNoId: "Sans vérification d'identité",
+  rNoId: "Sans KYC",
   noIdX: 'Oui : {x}',
   idNeeded: "Pièce d'identité requise ou non précisé",
   rFormats: 'Formats',

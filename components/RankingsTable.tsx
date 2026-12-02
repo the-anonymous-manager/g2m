@@ -410,7 +410,15 @@ export function RankingsTable({ rows, initial, hadMarketParam, allCountries = fa
                         <div className="card-cell">
                           <CardArt card={c} size="sm" />
                           <div className="stack" style={{ gap: 2, minWidth: 0 }}>
-                            <Link href={cardHref(c.slug)}>{c.name}</Link>
+                            <span className="card-name-line">
+                              <Link href={cardHref(c.slug)}>{c.name}</Link>
+                              {c.noIdCheck ? (
+                                // Per the issuer, the card (or the option named) needs no identity verification.
+                                <span className="badge badge-yes badge-tiny" title={c.noIdCheck === 'yes' ? t.noId : `${t.noId}: ${c.noIdCheck}`}>
+                                  {t.noId}
+                                </span>
+                              ) : null}
+                            </span>
                             <span className="faint" style={{ fontSize: 13 }}>
                               {c.network} · {c.forms.includes('metal') ? t.metal : c.forms.includes('physical') ? t.physicalVirtual : t.virtual}
                             </span>

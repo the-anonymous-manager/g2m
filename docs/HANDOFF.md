@@ -1436,3 +1436,10 @@ and calculator with FX at home, phone-friendly tiers and Compare tables, live US
 - SEO: "X vs Y" pages and guides are done (see above). Next: Google Search Console, and more explainers if wanted.
 - A changelog of fee and cashback changes per card, which also feeds his X posts.
 - Email sign-up for card updates.
+- "No KYC" instead of "No ID check" (2 Dec 2026, Akash: "Use No KYC than No ID Check everywhere"): every visitor-facing
+  label, the guide ("No-KYC crypto cards"), and the SolCard and Laso Finance sheet text (summary, perks, pros, tier
+  requirements, a source label) now say KYC, in all nine languages. The sheet column is still named "No ID check". The
+  nomad "ID check for people living abroad" wording is a different thing and stays. Rankings list: a green "No KYC" badge
+  next to the card name (hover shows which option, e.g. "No KYC: Virtual card").
+- Pintopay and KYC (2 Dec 2026): Akash says it is a no-KYC card, but pintopay.me says "Secured with AML/KYC" and its
+  terms let it ask for ID at any time, so it is not marked yet; waiting on Akash (see the open question).

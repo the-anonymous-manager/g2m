@@ -75,7 +75,7 @@ export const compareRu: typeof compareEn = {
   rCustody: 'Хранение средств',
   rBonus: 'Приветственный бонус (ссылка G2M)',
   noneBonus: 'Не опубликован',
-  rNoId: 'Без проверки личности',
+  rNoId: "Без KYC",
   noIdX: 'Да: {x}',
   idNeeded: 'Нужен документ или не указано',
   rFormats: 'Форматы',

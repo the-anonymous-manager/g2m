@@ -29,7 +29,7 @@ export const tr: Dict = {
   network: 'Ağ',
   type: 'Kart türü',
   physical: 'Fiziksel kart',
-  noId: 'Kimlik doğrulaması yok (KYC)',
+  noId: "KYC’siz",
   countries: 'Onaylanan ülkeler',
   lastChecked: 'Son kontrol',
   rank: 'Sıra',

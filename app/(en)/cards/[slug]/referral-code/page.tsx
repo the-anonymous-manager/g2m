@@ -64,7 +64,7 @@ export default async function ReferralCodePage({ params }: Props) {
   const steps = [
     `Press "Get the ${card.name}" on this page. It opens ${card.brand} through G2M's referral link${code ? ', which carries the code where the issuer supports that' : ''}.`,
     card.noIdCheck
-      ? `Create your ${card.brand} account. ${card.noIdCheck === 'yes' ? 'The issuer says no ID check is needed.' : `The issuer says no ID check is needed for: ${card.noIdCheck}.`}`
+      ? `Create your ${card.brand} account. ${card.noIdCheck === 'yes' ? 'The issuer says no KYC is needed.' : `The issuer says no KYC is needed for: ${card.noIdCheck}.`}`
       : `Create your ${card.brand} account and complete the identity check if the issuer asks for one.`,
     code
       ? `If the sign-up form or the app asks for a referral or invite code, enter ${code}. Do it at sign-up: most issuers do not accept a code later.`

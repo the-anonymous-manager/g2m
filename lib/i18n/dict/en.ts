@@ -109,7 +109,7 @@ export const en = {
   network: 'Network',
   type: 'Card type',
   physical: 'Physical card',
-  noId: 'No ID check (KYC)',
+  noId: 'No KYC',
   countries: 'Countries confirmed',
   lastChecked: 'Last checked',
   rank: 'Rank',

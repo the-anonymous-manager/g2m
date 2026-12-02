@@ -73,7 +73,7 @@ export const compareZhHK: typeof compareEn = {
   rCustody: '資金託管',
   rBonus: '迎新獎賞（G2M 連結）',
   noneBonus: '未有公佈',
-  rNoId: '毋須身份核實',
+  rNoId: "免 KYC",
   noIdX: '是：{x}',
   idNeeded: '需要身份證明或未有說明',
   rFormats: '形式',

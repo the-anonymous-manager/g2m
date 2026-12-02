@@ -349,7 +349,7 @@ export async function CardReview({ card, locale }: { card: Card; locale?: Locale
               <span className={`badge ${card.custody === 'self-custodial' || card.custody === 'both' ? 'badge-accent' : 'badge-unknown'}`}>{custodyLabel}</span>
               {card.noIdCheck ? (
                 <span className="badge badge-accent" title={t.noIdTitle}>
-                  {card.noIdCheck.toLowerCase() === 'yes' ? t.noId : english ? `No ID check: ${card.noIdCheck}` : fill(t.noIdWhat, { x: c.tx(card.noIdCheck) })}
+                  {card.noIdCheck.toLowerCase() === 'yes' ? t.noId : english ? `No KYC: ${card.noIdCheck}` : fill(t.noIdWhat, { x: c.tx(card.noIdCheck) })}
                 </span>
               ) : null}
             </div>

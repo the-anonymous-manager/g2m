@@ -75,7 +75,7 @@ export const compareDe: typeof compareEn = {
   rCustody: 'Verwahrung',
   rBonus: 'Willkommensbonus (G2M-Link)',
   noneBonus: 'Keiner veröffentlicht',
-  rNoId: 'Ohne Identitätsprüfung',
+  rNoId: "Ohne KYC",
   noIdX: 'Ja: {x}',
   idNeeded: 'Ausweis nötig oder nicht angegeben',
   rFormats: 'Formate',

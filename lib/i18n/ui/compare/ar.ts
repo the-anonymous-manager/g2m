@@ -75,7 +75,7 @@ export const compareAr: typeof compareEn = {
   rCustody: 'حفظ الأموال',
   rBonus: 'مكافأة التسجيل (رابط G2M)',
   noneBonus: 'لا مكافأة منشورة',
-  rNoId: 'بلا تحقق من الهوية',
+  rNoId: "بلا KYC",
   noIdX: 'نعم: {x}',
   idNeeded: 'يلزم إثبات هوية أو غير مذكور',
   rFormats: 'الأشكال',
