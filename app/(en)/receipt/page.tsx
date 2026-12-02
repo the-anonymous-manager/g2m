@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { metaDescription, metaTitle, shareMeta } from '@/lib/site';
 import { getCard, getCards } from '@/lib/cards';
 import { toRow } from '@/lib/types';
-import { fiatPerUsd } from '@/lib/prices';
+import { fiatPerUsd, fiatPerUsdOn } from '@/lib/prices';
 import { parseReceiptParams, receiptQuery } from '@/lib/receipt-params';
 import { SwipeReceipt } from '@/components/SwipeReceipt';
 import { Eyebrow } from '@/components/bits';
@@ -29,6 +29,8 @@ export default async function ReceiptPage({ searchParams }: Props) {
   const p = parseReceiptParams(await searchParams);
   const rows = getCards().map(toRow);
   const perUsd = await fiatPerUsd();
+  // A shared receipt with a purchase date opens with that day's rates.
+  const dated = p.date ? { date: p.date, perUsd: await fiatPerUsdOn(p.date) } : null;
   const initial = p.card && rows.some((r) => r.slug === p.card) ? p : { ...p, card: rows[0]?.slug ?? null };
   return (
     <div className="wrap section stack" style={{ gap: 28 }}>
@@ -41,12 +43,13 @@ export default async function ReceiptPage({ searchParams }: Props) {
         </p>
       </div>
       <div className="panel panel-pad">
-        <SwipeReceipt cards={rows} initial={initial} perUsd={perUsd} syncUrl />
+        <SwipeReceipt cards={rows} initial={initial} perUsd={perUsd} dated={dated} syncUrl />
       </div>
       <p className="faint" style={{ fontSize: 13, maxWidth: '90ch' }}>
         Fees come from each card&apos;s published fee list: per-purchase and flat fees, small-purchase fees (limits in US dollars),
         the FX fee when the card does not bill in your currency, and the top-up fee on what you load. Cashback is the tier&apos;s
-        ongoing rate; monthly caps are noted. Exchange rates are live and refreshed every hour.
+        ongoing rate; monthly caps are noted. Exchange rates are live and refreshed every hour. Pick a purchase date to use
+        that day&apos;s rates instead.
       </p>
     </div>
   );

@@ -7,7 +7,7 @@ import { COUNTRY_CURRENCY, currencyOf } from '@/lib/currencies.mjs';
 import { useRegion } from '@/components/RegionContext';
 import { track } from '@/lib/analytics';
 import { site } from '@/lib/site';
-import { receiptQuery, type ReceiptParams } from '@/lib/receipt-params';
+import { RATES_FROM, receiptQuery, type ReceiptParams } from '@/lib/receipt-params';
 import { tierPrice } from '@/lib/tierpick';
 import { calcText } from '@/components/calcText';
 import { fillText } from '@/lib/i18n/clientFormat';
@@ -23,6 +23,8 @@ type Props = {
   syncUrl?: boolean;
   /** Units of each currency per 1 US dollar. null = live rates unavailable (US dollars only). */
   perUsd: Record<string, number> | null;
+  /** A shared link's purchase date and that day's rates (null = the day is not available), fetched on the server. */
+  dated?: { date: string; perUsd: Record<string, number> | null } | null;
   /** Another language (English when left out): its words, language tag, address prefix (/de) and the sheet text the
    *  receipt shows ("paid in"), English → translation. */
   ui?: Ui;
@@ -116,7 +118,7 @@ function noteText(n: SwipeNote, w: W, usd: (n: number) => string, count: (n: num
 }
 
 // One purchase on one card, as a receipt: price, every fee, the cashback, and what it really cost.
-export function SwipeReceipt({ cards, initial, perUsd, syncUrl = false, ui, tag, prefix = '', sheet }: Props) {
+export function SwipeReceipt({ cards, initial, perUsd: livePerUsd, dated = null, syncUrl = false, ui, tag, prefix = '', sheet }: Props) {
   const english = !ui || !tag;
   const w: W = english ? receiptEn : ui.receipt;
   const L = useMemo(() => (english ? calcText() : calcText(ui, tag)), [english, ui, tag]);
@@ -132,6 +134,31 @@ export function SwipeReceipt({ cards, initial, perUsd, syncUrl = false, ui, tag,
 
   const { country } = useRegion();
   const home = currencyOf(country);
+
+  // The purchase date (empty = today): a past day's receipt uses that day's mid-market rates, from /api/rates.
+  const today = new Date().toISOString().slice(0, 10);
+  const [date, setDate] = useState(initial?.date ?? '');
+  const [dayRates, setDayRates] = useState(dated);
+  const validDate = /^\d{4}-\d{2}-\d{2}$/.test(date) && date >= RATES_FROM && date <= today ? date : '';
+  useEffect(() => {
+    if (!validDate || dayRates?.date === validDate) return;
+    let stale = false;
+    fetch(`/api/rates?date=${validDate}`)
+      .then((res) => (res.ok ? res.json() : null))
+      .catch(() => null)
+      .then((d: { perUsd?: Record<string, number> } | null) => {
+        if (!stale) setDayRates({ date: validDate, perUsd: d?.perUsd ?? null });
+      });
+    return () => {
+      stale = true;
+    };
+  }, [validDate, dayRates?.date]);
+  const ratesLoading = Boolean(validDate) && dayRates?.date !== validDate;
+  const dayPerUsd = validDate && dayRates?.date === validDate ? dayRates.perUsd : null;
+  const perUsd = dayPerUsd ?? livePerUsd;
+  const dayText = validDate
+    ? new Intl.DateTimeFormat(english ? 'en-GB' : tag, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${validDate}T00:00:00Z`))
+    : '';
   // The common currencies first (and the visitor's own), then every other currency with a live rate, A to Z.
   const currencyGroups = useMemo(() => {
     const ok = (c: string) => c === 'USD' || Boolean(perUsd?.[c]);
@@ -213,7 +240,8 @@ export function SwipeReceipt({ cards, initial, perUsd, syncUrl = false, ui, tag,
     cleared: matchMode === 'cleared' ? matchValue : null,
     total: matchMode === 'total' ? matchValue : null,
     rate: matchMode === 'rate' ? matchValue : null,
-    home: home ?? null
+    home: home ?? null,
+    date: validDate || null
   };
   const query = receiptQuery(params);
   // The receipt page; its share preview is the receipt picture.
@@ -311,6 +339,38 @@ export function SwipeReceipt({ cards, initial, perUsd, syncUrl = false, ui, tag,
                 setLabel('Purchase');
               }}
             />
+          </div>
+          <div className="field">
+            <label className="field-label" htmlFor="sw-date">
+              {w.dateLabel}
+            </label>
+            <div className="swipe-date">
+              <input
+                id="sw-date"
+                type="date"
+                className="input num"
+                min={RATES_FROM}
+                max={today}
+                value={date}
+                onChange={(e) => setDate(e.target.value)}
+              />
+              {date ? (
+                <button type="button" className="chip" onClick={() => setDate('')}>
+                  {w.dateClear}
+                </button>
+              ) : null}
+            </div>
+            <span className="faint" style={{ fontSize: 12 }} aria-live="polite">
+              {ratesLoading
+                ? fillText(w.ratesLoading, { date: dayText })
+                : validDate && !dayPerUsd
+                  ? fillText(w.ratesMissing, { date: dayText })
+                  : date && !validDate
+                    ? fillText(w.dateRange, {
+                        from: new Intl.DateTimeFormat(english ? 'en-GB' : tag, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${RATES_FROM}T00:00:00Z`))
+                      })
+                    : w.dateHelp}
+            </span>
           </div>
         </div>
         <div className="swipe-currencies">
@@ -427,6 +487,7 @@ export function SwipeReceipt({ cards, initial, perUsd, syncUrl = false, ui, tag,
         </div>
         <p className="slip-sub">
           {fillText(w.slipSub, { what, tier: tier.name, base: r.base, cur: currency })}
+          {dayPerUsd ? ` · ${dayText}` : ''}
           {currency !== 'USD' ? fillText(w.approx, { x: english ? `$${r.usd.toFixed(2)}` : L.cash(r.usd) }) : ''}
         </p>
         <dl className="slip-lines">
@@ -473,7 +534,7 @@ export function SwipeReceipt({ cards, initial, perUsd, syncUrl = false, ui, tag,
             {r.impliedRate ? fillText(w.matchedRate, { base: r.base, x: fmt(r.impliedRate, currency) }) : ''}
           </p>
         ) : r.foreign ? (
-          <p className="slip-note">{w.liveRate}</p>
+          <p className="slip-note">{dayPerUsd ? fillText(w.rateOn, { date: dayText }) : w.liveRate}</p>
         ) : null}
         {notes.length ? <p className="slip-note">{notes.join(' · ')}</p> : null}
         <div className="slip-actions">

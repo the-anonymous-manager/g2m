@@ -59,6 +59,9 @@ Kolo ambassador dashboard). Everything from the cloud chat is in this file, `CLA
   `0AKASH0X` (Akash, 29 Nov 2026: the code gives the same 50% off; the old code GEK07 is gone). A featured Updates post
   (28 Nov, Type Bonus) explains the deal and why Solid, with comparisons from G2M's own data.
 - MiniPay (added 26 Nov): no referral link yet; card picture is the one Akash sent (ask if it came from MiniPay).
+- Pintopay (added 2 Dec): referral link is Akash's Telegram bot link; card picture came from Pintopay (Akash, 2 Dec).
+  ATM fee and limits still unknown. Physical card "coming soon" (Akash): when it launches, set Forms back to
+  "virtual, physical" with its price.
 - Later from Akash: Bing rescan result; a Search Console Performance screenshot 2 to 4 weeks after 26 Nov.
 
 **How Claude works on G2M (habits from the cloud chat)**
@@ -760,6 +763,29 @@ Not posting about a card is not a reason to leave it out; the directory aims to 
   MiniPay publishes only "46 countries" (EEA yes, UK no; India, UAE, US not confirmed) and no FX fee amount. Picture stored as
   `public/card-originals/minipay.jpg` (sheet link g2m.life/card-originals/minipay.jpg); the card-images files were made locally
   because that link only works once deployed. No referral link yet. Score 56.
+- Pintopay Card added (2 Dec 2026, Akash sent the card picture and his referral link). Telegram-bot Visa card, virtual and
+  physical, custodial (terms: wallet held by third-party custodians; cards from unnamed third-party issuers). Sources:
+  pintopay.me/en ($35 card, $10 back on the first purchase for everyone, 2.5% crypto top-up fee, Apple Pay, ATMs), the
+  terms of 16 Oct 2026 (not for Hong Kong residents or citizens; fees published only in the app) and Akash's screens of
+  the app's issue pages (same day): Digital Card 15 USDT (online and subscriptions, $10 credited after activation) and
+  Everyday (Freeman) 35 USDT (Mastercard, shops with Apple Pay or Google Pay), both 2.5% top-up, $0.25 per purchase,
+  0.5% FX on cross-currency purchases, free card service. Network "Visa / Mastercard"; Card activation fee 15 (the
+  cheaper card); "USD 0" because the app shows the balance in dollars. No country list, so Hong Kong is the only "no"
+  (Country lists). Sign-up bonus "$10 credited to your balance after you activate your card" (Akash, 2 Dec: "add the 10
+  as sign up bonus"), although the app shows it to every new cardholder. Forms "virtual" only: Akash checked in the app,
+  no physical card yet, coming soon (the website's "Virtual and Physical Cards" is ahead of the app).
+  Picture (from Pintopay) stored as `public/card-originals/pintopay.png`, card-images made locally (same as MiniPay).
+  Score 24, last of 41 (no cashback published, no confirmed countries, no physical card).
+- Swipe receipt: purchase date (2 Dec 2026, Akash: "I want to compare a receipt of 7th of july"). A "Purchase date"
+  box under the amount (`components/SwipeReceipt.tsx`); empty = today's live rates. A past day uses that day's
+  mid-market rates from the free currency-api archive (jsDelivr, mirror on currency-api.pages.dev; daily, 340 codes,
+  from 2 Mar 2024 = `RATES_FROM` in `lib/receipt-params.ts`), through `fiatPerUsdOn()` in `lib/prices.ts` and
+  `/api/rates?date=YYYY-MM-DD` for the browser. The date rides in the link (`&date=2026-07-07`), shows on the slip
+  and the receipt picture, and the rate note says "Mid-market rate on 7 Jul 2026". Words dateLabel, dateHelp,
+  dateClear, dateRange, ratesLoading, ratesMissing, rateOn in every receipt pack (Claude's translations).
+- Footer social links as icons (2 Dec 2026, Akash: "use twitter icon than saying X"). `socialLinks()` in `lib/site.ts`
+  now carries an icon name; `components/Footer.tsx` draws X, YouTube and Telegram marks (one SVG path each, text
+  colour) under the G2M description, with the name as the link's label for screen readers. Same footer in every language.
 - Closed cards (25 Nov 2026, Akash: "keep mexc with closed"). New Cards column "Closed on" (`closed`, set for MEXC to
   2026-11-18). `lib/cards.ts` ranks and lists open cards only; `getCardPage()` also finds closed ones for their own page
   (both languages' card pages, share image, Updates posts). The card page shows a "Closed" badge in place of the rank,

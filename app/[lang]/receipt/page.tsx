@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getCard, getCards } from '@/lib/cards';
 import { toRow } from '@/lib/types';
-import { fiatPerUsd } from '@/lib/prices';
+import { fiatPerUsd, fiatPerUsdOn } from '@/lib/prices';
 import { parseReceiptParams, receiptQuery } from '@/lib/receipt-params';
 import { SwipeReceipt } from '@/components/SwipeReceipt';
 import { Eyebrow } from '@/components/bits';
@@ -45,6 +45,8 @@ export default async function IntlReceiptPage({ params, searchParams }: Props) {
   const cards = getCards();
   const rows = cards.map(toRow);
   const perUsd = await fiatPerUsd();
+  // A shared receipt with a purchase date opens with that day's rates.
+  const dated = p.date ? { date: p.date, perUsd: await fiatPerUsdOn(p.date) } : null;
   const initial = p.card && rows.some((r) => r.slug === p.card) ? p : { ...p, card: rows[0]?.slug ?? null };
   // "Rewards paid in" from the sheet, translated where data/i18n has it.
   const sheet = Object.fromEntries(
@@ -61,7 +63,7 @@ export default async function IntlReceiptPage({ params, searchParams }: Props) {
         <p className="lead">{w.lead}</p>
       </div>
       <div className="panel panel-pad">
-        <SwipeReceipt cards={rows} initial={initial} perUsd={perUsd} syncUrl ui={ui} tag={locale.tag} prefix={`/${locale.code}`} sheet={sheet} />
+        <SwipeReceipt cards={rows} initial={initial} perUsd={perUsd} dated={dated} syncUrl ui={ui} tag={locale.tag} prefix={`/${locale.code}`} sheet={sheet} />
       </div>
       <p className="faint" style={{ fontSize: 13, maxWidth: '90ch' }}>
         {w.foot}

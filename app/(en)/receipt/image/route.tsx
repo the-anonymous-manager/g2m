@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og';
 import { getCard } from '@/lib/cards';
 import { toRow } from '@/lib/types';
 import { swipeReceipt } from '@/lib/swipe';
-import { fiatPerUsd } from '@/lib/prices';
+import { fiatPerUsd, fiatPerUsdOn } from '@/lib/prices';
 import { parseReceiptParams } from '@/lib/receipt-params';
 import { OG_SIZE, OgLogo, ROSE, ogFontsRuntime } from '@/lib/og';
 import { site } from '@/lib/site';
@@ -35,7 +35,10 @@ export async function GET(req: Request) {
   }
   const row = toRow(card);
   const tier = row.tiers[Math.min(p.tier, row.tiers.length - 1)];
-  const perUsd = (await fiatPerUsd()) ?? {};
+  // A dated receipt uses that day's rates (today's when the day is not available).
+  const dayRates = p.date ? await fiatPerUsdOn(p.date) : null;
+  const perUsd = dayRates ?? (await fiatPerUsd()) ?? {};
+  if (!dayRates) p.date = null;
   const cur = p.cur === 'USD' || perUsd[p.cur] ? p.cur : 'USD';
   const show = p.show && (p.show === 'USD' || perUsd[p.show]) ? p.show : cur;
   const r = swipeReceipt(row, tier, p.amt, cur, perUsd, { base: p.base, display: show, homeCurrency: p.home, cleared: p.cleared, total: p.total, rate: p.rate });
@@ -190,10 +193,11 @@ function tallReceipt({ card, tier, r, p, cur, show, handle, domain, fonts }: Tal
   const good = r.net >= 0;
   const price = r.lines[0]?.amount ?? p.amt;
   const fees = r.lines.filter((l) => l.kind === 'fee').reduce((s, l) => s + l.amount, 0);
-  const today = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date());
+  const dayFmt = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const today = p.date ? dayFmt.format(new Date(`${p.date}T00:00:00Z`)) : dayFmt.format(new Date());
   const notes = [
     r.headlinePct != null ? `Advertised: up to ${r.headlinePct}% back` : null,
-    r.mode !== 'live' ? `Matched to your app${r.impliedRate ? ` · 1 ${r.base} = ${fmt(r.impliedRate, cur)} before FX` : ''}` : r.foreign ? 'Live mid-market rate; your card\'s rate on the day can differ by a few cents' : null,
+    r.mode !== 'live' ? `Matched to your app${r.impliedRate ? ` · 1 ${r.base} = ${fmt(r.impliedRate, cur)} before FX` : ''}` : r.foreign ? (p.date ? `Mid-market rate on ${today}; your card's rate can differ by a few cents` : 'Live mid-market rate; your card\'s rate on the day can differ by a few cents') : null,
     ...r.notes
   ].filter(Boolean) as string[];
   const line = (key: string, label: string, amount: string, color: string, size = 29, bold = false) => (
