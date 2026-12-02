@@ -59,6 +59,10 @@ Kolo ambassador dashboard). Everything from the cloud chat is in this file, `CLA
   `0AKASH0X` (Akash, 29 Nov 2026: the code gives the same 50% off; the old code GEK07 is gone). A featured Updates post
   (28 Nov, Type Bonus) explains the deal and why Solid, with comparisons from G2M's own data.
 - MiniPay (added 26 Nov): no referral link yet; card picture is the one Akash sent (ask if it came from MiniPay).
+- Pintopay (added 2 Dec): referral link is Akash's Telegram bot link; card picture is the one Akash sent (ask if it
+  came from Pintopay). Ask whether joining through his link gives anything beyond the $10 first-purchase cashback
+  everyone gets (if so, fill "Sign-up bonus"). Its fees are only shown inside the Telegram app; screenshots from it
+  would let us fill FX, ATM and annual fee.
 - Later from Akash: Bing rescan result; a Search Console Performance screenshot 2 to 4 weeks after 26 Nov.
 
 **How Claude works on G2M (habits from the cloud chat)**
@@ -760,6 +764,17 @@ Not posting about a card is not a reason to leave it out; the directory aims to 
   MiniPay publishes only "46 countries" (EEA yes, UK no; India, UAE, US not confirmed) and no FX fee amount. Picture stored as
   `public/card-originals/minipay.jpg` (sheet link g2m.life/card-originals/minipay.jpg); the card-images files were made locally
   because that link only works once deployed. No referral link yet. Score 56.
+- Pintopay Card added (2 Dec 2026, Akash sent the card picture and his referral link). Telegram-bot Visa card, virtual and
+  physical, custodial (terms: wallet held by third-party custodians; cards from unnamed third-party issuers). Sources:
+  pintopay.me/en ($35 card, $10 back on the first purchase for everyone, 2.5% crypto top-up fee, Apple Pay, ATMs) and the
+  terms of 16 Oct 2026 (not for Hong Kong residents or citizens; fees published only in the app). No FX, annual, ATM or
+  per-purchase fee and no country list on the website, so those are empty; Hong Kong is the only "no" (Country lists).
+  The $10 is not a sign-up bonus through G2M's link, so it sits in perks and the cashback note. Picture stored as
+  `public/card-originals/pintopay.png`, card-images made locally (same as MiniPay). Score 11, last of 41, because
+  almost nothing is published.
+- Footer social links as icons (2 Dec 2026, Akash: "use twitter icon than saying X"). `socialLinks()` in `lib/site.ts`
+  now carries an icon name; `components/Footer.tsx` draws X, YouTube and Telegram marks (one SVG path each, text
+  colour) under the G2M description, with the name as the link's label for screen readers. Same footer in every language.
 - Closed cards (25 Nov 2026, Akash: "keep mexc with closed"). New Cards column "Closed on" (`closed`, set for MEXC to
   2026-11-18). `lib/cards.ts` ranks and lists open cards only; `getCardPage()` also finds closed ones for their own page
   (both languages' card pages, share image, Updates posts). The card page shows a "Closed" badge in place of the rank,
