@@ -2009,5 +2009,36 @@
     "addedOn": "2026-11-26",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/minipay.jpg", "file": "/card-images/minipay-1ebb3282.webp" }
+  },
+  {
+    "slug": "pintopay",
+    "name": "Pintopay Card",
+    "brand": "Pintopay",
+    "issuer": null,
+    "network": "Visa",
+    "type": "prepaid",
+    "forms": ["virtual", "physical"],
+    "custody": "custodial",
+    "summary": "Visa card you order and manage in the Pintopay Telegram bot: top up with USDT for a 2.5% fee, then pay online, in shops, with Apple Pay or at ATMs. The card costs $35.",
+    "cashback": { "basePct": null, "maxPct": null, "payout": null, "note": "No ongoing cashback rate is published. Pintopay says you get $10 back on your first purchase after you buy the $35 card." },
+    "fees": { "annualUsd": null, "fxPct": null, "fxNote": "Pintopay shows its card fees, including any currency conversion fee, only inside its Telegram app; its website publishes no FX fee.", "topUpPct": 2.5, "cardFeeUsd": 35, "atm": "ATM withdrawals work; fee not published on the website", "other": ["The card costs $35 to get (the website does not say whether this is the virtual or the physical card)", "Other card fees and limits are shown only in the Telegram app"] },
+    "tiers": [
+      { "name": "Standard", "feeUsdYear": null, "feeNote": "$35 to get the card (one-off); yearly or monthly fees not published", "cashbackPct": null, "requirement": "Every user" }
+    ],
+    "coverage": { "countries": null, "scope": "Everywhere except Hong Kong and sanctioned countries, per Pintopay's terms; no full country list is published", "examples": [], "markets": { "IN": "unknown", "AE": "unknown", "US": "unknown", "GB": "unknown", "EU": "unknown" }, "countryList": { "yes": [], "no": ["HK"], "others": "unknown" } },
+    "wallets": { "applePay": true, "googlePay": null },
+    "assets": ["USDT"],
+    "perks": ["$10 back on your first purchase", "Send money to other Telegram users", "eSIM mobile data for travel, paid from the same wallet", "QR code payments"],
+    "pros": ["Get a card in about 2 minutes from Telegram", "Works with Apple Pay and at ATMs", "Virtual and physical cards"],
+    "cons": ["$35 to get the card", "2.5% fee on every crypto top-up", "FX, ATM and other card fees are not published outside the app", "Custodial: Pintopay's partners hold your balance", "Not available in Hong Kong"],
+    "links": { "official": "https://pintopay.me/en", "affiliate": "https://telegram.me/pintopaybot?start=p_6b0b23a23ae2fe6ceb837815" },
+    "sources": [
+      { "label": "Pintopay: home page ($35 card, $10 back on your first purchase, 2.5% top-up fee, Apple Pay, ATMs, virtual and physical cards)", "url": "https://pintopay.me/en", "verified": "2026-12-02" },
+      { "label": "Pintopay terms and conditions, 16 Oct 2026 (custodial wallet, cards from third-party issuers, fees shown in the app, not for Hong Kong)", "url": "https://pintopay.me/en/terms-and-conditions", "verified": "2026-12-02" }
+    ],
+    "lastChecked": "2026-12-02",
+    "addedOn": "2026-12-02",
+    "metal": "silver",
+    "image": { "source": "https://g2m.life/card-originals/pintopay.png", "file": "/card-images/pintopay-f10b7dbb.webp" }
   }
 ]
