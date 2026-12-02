@@ -6,7 +6,7 @@ export const receiptEn = {
   eyebrow: 'one purchase',
   title: 'Real swipe receipt',
   lead: 'A card says “up to 4% back”. Here is what one purchase really costs: every fee it adds, the cashback, and the result. Pick a card, a purchase and a currency, then post the receipt picture on X.',
-  foot: "Fees come from each card's published fee list: per-purchase and flat fees, small-purchase fees (limits in US dollars), the FX fee when the card does not bill in your currency, and the top-up fee on what you load. Cashback is the tier's ongoing rate; monthly caps are noted. Exchange rates are live and refreshed every hour.",
+  foot: "Fees come from each card's published fee list: per-purchase and flat fees, small-purchase fees (limits in US dollars), the FX fee when the card does not bill in your currency, and the top-up fee on what you load. Cashback is the tier's ongoing rate; monthly caps are noted. Exchange rates are live and refreshed every hour. Pick a purchase date to use that day's rates instead.",
 
   // Purchases (the link keeps the English name; each language shows its own)
   Coffee: 'Coffee',
@@ -78,6 +78,13 @@ export const receiptEn = {
   matched: 'Matched to your app',
   matchedRate: ' · 1 {base} = {x} before FX',
   liveRate: "Live mid-market rate. Your card's rate on the day can differ by a few cents: match your app above.",
+  dateLabel: "Purchase date",
+  dateHelp: "For a past purchase, pick its day: the receipt then uses that day's exchange rates. Empty = today's live rates.",
+  dateClear: "Use today's rates",
+  dateRange: "Pick a day from {from} to today.",
+  ratesLoading: "Loading the exchange rates for {date}…",
+  ratesMissing: "No exchange rates for {date}, so today's live rates are used.",
+  rateOn: "Mid-market rate on {date}. Your card's rate can differ by a few cents: match your app above.",
   nBilling: 'Billing currency not published, so US dollars are assumed',
   nNoRate: 'No live exchange rate for one of these currencies, so amounts are not converted',
   nFxNP: 'FX fee not published, counted as 0',

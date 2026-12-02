@@ -776,6 +776,13 @@ Not posting about a card is not a reason to leave it out; the directory aims to 
   no physical card yet, coming soon (the website's "Virtual and Physical Cards" is ahead of the app).
   Picture (from Pintopay) stored as `public/card-originals/pintopay.png`, card-images made locally (same as MiniPay).
   Score 24, last of 41 (no cashback published, no confirmed countries, no physical card).
+- Swipe receipt: purchase date (2 Dec 2026, Akash: "I want to compare a receipt of 7th of july"). A "Purchase date"
+  box under the amount (`components/SwipeReceipt.tsx`); empty = today's live rates. A past day uses that day's
+  mid-market rates from the free currency-api archive (jsDelivr, mirror on currency-api.pages.dev; daily, 340 codes,
+  from 2 Mar 2024 = `RATES_FROM` in `lib/receipt-params.ts`), through `fiatPerUsdOn()` in `lib/prices.ts` and
+  `/api/rates?date=YYYY-MM-DD` for the browser. The date rides in the link (`&date=2026-07-07`), shows on the slip
+  and the receipt picture, and the rate note says "Mid-market rate on 7 Jul 2026". Words dateLabel, dateHelp,
+  dateClear, dateRange, ratesLoading, ratesMissing, rateOn in every receipt pack (Claude's translations).
 - Footer social links as icons (2 Dec 2026, Akash: "use twitter icon than saying X"). `socialLinks()` in `lib/site.ts`
   now carries an icon name; `components/Footer.tsx` draws X, YouTube and Telegram marks (one SVG path each, text
   colour) under the G2M description, with the name as the link's label for screen readers. Same footer in every language.

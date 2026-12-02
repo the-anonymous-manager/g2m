@@ -1879,6 +1879,15 @@ body::before {
   grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
+.swipe-date {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.swipe-date .input {
+  flex: 1;
+  min-width: 0;
+}
 .slip {
   margin: 0;
   padding: 20px 22px 18px;

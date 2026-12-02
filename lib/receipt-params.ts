@@ -30,6 +30,12 @@ export const ReceiptParamsSchema = z.object({
   cleared: z.coerce.number().finite().positive().max(10_000_000).nullable().catch(null),
   total: z.coerce.number().finite().positive().max(10_000_000).nullable().catch(null),
   rate: z.coerce.number().finite().positive().max(10_000_000).nullable().catch(null),
+  // The day of the purchase (YYYY-MM-DD): the receipt then uses that day's exchange rates. Empty = today's live rates.
+  date: z
+    .string()
+    .regex(/^\d{4}-\d{2}-\d{2}$/)
+    .nullable()
+    .catch(null),
   // The sharer's own currency, for cards billed in it.
   home: z
     .string()
@@ -38,9 +44,12 @@ export const ReceiptParamsSchema = z.object({
     .nullable()
     .catch(null)
 });
+/** The first purchase date the receipt has past exchange rates for (the daily rate archive starts here). */
+export const RATES_FROM = '2024-03-02';
+
 export type ReceiptParams = z.infer<typeof ReceiptParamsSchema>;
 
-const DEFAULTS = { card: null, tier: 0, amt: 10, cur: 'USD', what: 'Coffee', base: null, show: null, cleared: null, total: null, rate: null, home: null };
+const DEFAULTS = { card: null, tier: 0, amt: 10, cur: 'USD', what: 'Coffee', base: null, show: null, cleared: null, total: null, rate: null, home: null, date: null };
 
 export function parseReceiptParams(raw: Record<string, string | string[] | undefined>): ReceiptParams {
   const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
@@ -65,5 +74,6 @@ export function receiptQuery(p: ReceiptParams): string {
   else if (p.total) q.set('total', String(p.total));
   else if (p.rate) q.set('rate', String(p.rate));
   if (p.home) q.set('home', p.home);
+  if (p.date) q.set('date', p.date);
   return q.toString();
 }

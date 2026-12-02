@@ -5,6 +5,8 @@
 // The cache is our own (memory, plus Cloudflare's edge cache when running there), not Next's fetch cache: on
 // Cloudflare Workers there is no storage behind Next's cache, and requests that relied on it quietly returned nothing.
 
+import { RATES_FROM } from '@/lib/receipt-params';
+
 const TTL_MS = 60 * 60 * 1000;
 const memory = new Map<string, { at: number; data: unknown }>();
 
@@ -101,4 +103,27 @@ export async function fiatPerUsd(): Promise<Record<string, number> | null> {
     if (r.type === 'fiat' && r.value > 0) out[code.toUpperCase()] = r.value / usd;
   }
   return out;
+}
+
+
+/**
+ * Fiat currencies per 1 US dollar on a past day (YYYY-MM-DD), e.g. for a receipt from 7 Jul 2026. Daily rates from
+ * the free currency-api archive (jsDelivr, with its own mirror as a backup). null when that day is not available.
+ */
+export async function fiatPerUsdOn(date: string): Promise<Record<string, number> | null> {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date < RATES_FROM) return null;
+  const urls = [
+    `https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@${date}/v1/currencies/usd.min.json`,
+    `https://${date}.currency-api.pages.dev/v1/currencies/usd.min.json`
+  ];
+  for (const url of urls) {
+    const data = (await getJson(url)) as { date?: string; usd?: Record<string, number> } | null;
+    if (!data?.usd?.eur) continue;
+    const out: Record<string, number> = { USD: 1 };
+    for (const [code, v] of Object.entries(data.usd)) {
+      if (/^[a-z]{3}$/.test(code) && typeof v === 'number' && v > 0) out[code.toUpperCase()] = v;
+    }
+    return out;
+  }
+  return null;
 }
