@@ -1441,5 +1441,6 @@ and calculator with FX at home, phone-friendly tiers and Compare tables, live US
   requirements, a source label) now say KYC, in all nine languages. The sheet column is still named "No ID check". The
   nomad "ID check for people living abroad" wording is a different thing and stays. Rankings list: a green "No KYC" badge
   next to the card name (hover shows which option, e.g. "No KYC: Virtual card").
-- Pintopay and KYC (2 Dec 2026): Akash says it is a no-KYC card, but pintopay.me says "Secured with AML/KYC" and its
-  terms let it ask for ID at any time, so it is not marked yet; waiting on Akash (see the open question).
+- Pintopay and KYC (2 Dec 2026): marked "No KYC" (`noIdCheck` yes) from Akash's own sign-up in the Telegram bot, at
+  his call, with a source row saying so. pintopay.me says "Secured with AML/KYC" and its terms let it ask for ID later;
+  if Pintopay starts asking for ID at sign-up, clear the sheet's "No ID check" cell.
