@@ -805,6 +805,16 @@ body::before {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.card-name-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+.badge-tiny {
+  padding: 1px 7px;
+  font-size: 11px;
+}
 .rank {
   font-family: var(--font-mono);
   font-weight: 600;

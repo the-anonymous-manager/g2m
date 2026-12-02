@@ -484,7 +484,7 @@ function needOf(clause: string): Need {
   const c = clause.trim().replace(/^(or|then|and)\s+/i, '');
   if (!c) return { kind: 'ok' };
   // Not money held: an ID check, a one-off load, where it can be used, a rule about cashback.
-  if (/identity verification|no id check|no minimum|one load of|merchants|shipping|cashback only/i.test(c)) return { kind: 'ok' };
+  if (/identity verification|no id check|no kyc|no minimum|one load of|merchants|shipping|cashback only/i.test(c)) return { kind: 'ok' };
   if (/not published|amount shown/i.test(c)) return { kind: 'other' };
   if (/^(US)?(\$|€|£)[\d,.]+\s*(k\b)?\s*(a year|a month|\/\s*(year|month)|per (year|month)|the first year)/i.test(c)) return { kind: 'fee' };
   if (/trading volume|referral|invite|points|\bVIP\b|membership|credit approval/i.test(c)) return { kind: 'other' };
@@ -493,7 +493,7 @@ function needOf(clause: string): Need {
   if (usd != null && /balance|portfolio|assets|\bhold\b|\block\b|liquid|deposit|staked|average|\bin (USD|ENA)\b|\bof [A-Z]{2,}/i.test(c)) return { kind: 'hold', usd };
   if (/% of it in/i.test(c)) return { kind: 'ok' };
   if (/\b(stake|staked|lock|hold)\b|token/i.test(c)) return { kind: 'other' };
-  if (/^(free|every|all members|anyone|no subscription|no id check|email|identity verification|new users|card purchases funded with usdt)|residents|kyc/i.test(c)) return { kind: 'ok' };
+  if (/^(free|every|all members|anyone|no subscription|no id check|no kyc|email|identity verification|new users|card purchases funded with usdt)|residents|kyc/i.test(c)) return { kind: 'ok' };
   return { kind: 'other' };
 }
 

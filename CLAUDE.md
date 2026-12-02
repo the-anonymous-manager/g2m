@@ -52,7 +52,8 @@ and confirm what changed on the site (not which files moved).
   Issuer sources only. `/cards` and `/finder` use them with "My passport" + "Where I live" (`lib/nomad.ts`).
 - "No ID check" (`noIdCheck`, last column): what you can get with no identity verification at all, per the issuer:
   `yes` = the whole card, else the option's name (e.g. SolCard `Virtual card`); empty = ID needed or not stated.
-  Shows a badge on the card page, a "No ID check" rankings filter and a compare row. Never changes the score.
+  Shown to visitors as "No KYC" (Akash, 2 Dec 2026; the sheet column keeps its name): a badge on the card page and next to
+  the name in the rankings list, a "No KYC" rankings filter and a compare row. Never changes the score.
 - Per-purchase limits: "Max cashback per purchase $" (`cashback.maxPerTxUsd`, e.g. Kolo 1); "Small purchase limit
   included" (`fees.smallPurchase.inclusive`: yes = "$1.00 or less", empty = "under $1"); "Free small purchases a month"
   (`fees.smallPurchase.freePerMonth`); "Minimum fee per purchase $" (`fees.txMinUsd`): the least the "Fee on every

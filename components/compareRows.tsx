@@ -165,7 +165,7 @@ export const ROWS: Row[] = [
   { label: 'Custody', render: (c) => CUSTODY_LABEL[c.custody] },
   { label: 'Sign-up bonus (G2M link)', render: (c) => c.signupBonus ?? 'None published' },
   {
-    label: 'No ID check',
+    label: 'No KYC',
     render: (c) => (c.noIdCheck ? (c.noIdCheck.toLowerCase() === 'yes' ? 'Yes' : `Yes: ${c.noIdCheck}`) : 'ID needed or not stated')
   },
   { label: 'Formats', render: (c) => <span style={{ textTransform: 'capitalize' }}>{c.forms.join(', ')}</span> },

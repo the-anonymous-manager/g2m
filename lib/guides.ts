@@ -156,15 +156,15 @@ export const TOPICS: Topic[] = [
   },
   {
     slug: 'no-kyc-crypto-cards',
-    title: 'No-KYC crypto cards (no ID check)',
+    title: 'No-KYC crypto cards',
     description: 'Crypto cards you can get without an identity check (KYC), or with a card option that needs none, ranked by the G2M score.',
     intro: [
       'Most crypto cards ask for an identity check (KYC) before you can use them: a photo of your ID and sometimes a selfie or proof of address. A few let you get a card, or one card option, with only an email or a wallet.',
-      'Cards without an ID check usually cost more to load, have lower spending limits or expire after a while. They are listed here only when the issuer itself says no ID check is needed.'
+      'Cards with no KYC usually cost more to load, have lower spending limits or expire after a while. They are listed here only when the issuer itself says no KYC is needed.'
     ],
     match: (c) => Boolean(c.noIdCheck),
     tips: [
-      'Check which card option needs no ID check: often only a virtual card or a lower-limit tier.',
+      'Check which card option needs no KYC: often only a virtual card or a lower-limit tier.',
       'Look at the loading fee and the spending limit, which are often higher and lower than on verified cards.',
       'The issuer can still ask for ID later, for example above a limit or when you withdraw.'
     ],

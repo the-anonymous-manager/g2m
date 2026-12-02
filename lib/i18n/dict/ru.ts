@@ -29,7 +29,7 @@ export const ru: Dict = {
   network: 'Платёжная система',
   type: 'Тип карты',
   physical: 'Физическая карта',
-  noId: 'Без проверки личности (KYC)',
+  noId: "Без KYC",
   countries: 'Подтверждённые страны',
   lastChecked: 'Последняя проверка',
   rank: 'Место',

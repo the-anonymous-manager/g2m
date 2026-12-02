@@ -74,7 +74,7 @@ export const compareEn = {
   rCustody: 'Custody',
   rBonus: 'Sign-up bonus (G2M link)',
   noneBonus: 'None published',
-  rNoId: 'No ID check',
+  rNoId: 'No KYC',
   noIdX: 'Yes: {x}',
   idNeeded: 'ID needed or not stated',
   rFormats: 'Formats',

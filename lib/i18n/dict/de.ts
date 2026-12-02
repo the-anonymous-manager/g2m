@@ -29,7 +29,7 @@ export const de: Dict = {
   network: 'Netzwerk',
   type: 'Kartentyp',
   physical: 'Physische Karte',
-  noId: 'Ohne Identitätsprüfung (KYC)',
+  noId: "Ohne KYC",
   countries: 'Bestätigte Länder',
   lastChecked: 'Zuletzt geprüft',
   rank: 'Platz',

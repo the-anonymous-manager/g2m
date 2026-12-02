@@ -28,7 +28,7 @@ export const zhHK: Dict = {
   network: '支付網絡',
   type: '卡類型',
   physical: '實體卡',
-  noId: '毋須身份驗證（KYC）',
+  noId: "免 KYC",
   countries: '已確認國家及地區數目',
   lastChecked: '最後查核日期',
   rank: '排名',
