@@ -59,9 +59,9 @@ Kolo ambassador dashboard). Everything from the cloud chat is in this file, `CLA
   `0AKASH0X` (Akash, 29 Nov 2026: the code gives the same 50% off; the old code GEK07 is gone). A featured Updates post
   (28 Nov, Type Bonus) explains the deal and why Solid, with comparisons from G2M's own data.
 - MiniPay (added 26 Nov): no referral link yet; card picture is the one Akash sent (ask if it came from MiniPay).
-- Pintopay (added 2 Dec): referral link is Akash's Telegram bot link; card picture is the one Akash sent (ask if it
-  came from Pintopay: it shows Visa, while the app's Everyday card is Mastercard). Ask whether joining through his link
-  gives anything beyond the $10 everyone gets (if so, fill "Sign-up bonus"). ATM fee and limits still unknown.
+- Pintopay (added 2 Dec): referral link is Akash's Telegram bot link; card picture came from Pintopay (Akash, 2 Dec).
+  ATM fee and limits still unknown. Physical card "coming soon" (Akash): when it launches, set Forms back to
+  "virtual, physical" with its price.
 - Later from Akash: Bing rescan result; a Search Console Performance screenshot 2 to 4 weeks after 26 Nov.
 
 **How Claude works on G2M (habits from the cloud chat)**
@@ -771,9 +771,11 @@ Not posting about a card is not a reason to leave it out; the directory aims to 
   Everyday (Freeman) 35 USDT (Mastercard, shops with Apple Pay or Google Pay), both 2.5% top-up, $0.25 per purchase,
   0.5% FX on cross-currency purchases, free card service. Network "Visa / Mastercard"; Card activation fee 15 (the
   cheaper card); "USD 0" because the app shows the balance in dollars. No country list, so Hong Kong is the only "no"
-  (Country lists). The $10 is not a sign-up bonus through G2M's link, so it sits in perks and the cashback note.
-  Picture stored as `public/card-originals/pintopay.png`, card-images made locally (same as MiniPay). Score 27, last of
-  41 (no cashback published, no confirmed countries).
+  (Country lists). Sign-up bonus "$10 credited to your balance after you activate your card" (Akash, 2 Dec: "add the 10
+  as sign up bonus"), although the app shows it to every new cardholder. Forms "virtual" only: Akash checked in the app,
+  no physical card yet, coming soon (the website's "Virtual and Physical Cards" is ahead of the app).
+  Picture (from Pintopay) stored as `public/card-originals/pintopay.png`, card-images made locally (same as MiniPay).
+  Score 24, last of 41 (no cashback published, no confirmed countries, no physical card).
 - Footer social links as icons (2 Dec 2026, Akash: "use twitter icon than saying X"). `socialLinks()` in `lib/site.ts`
   now carries an icon name; `components/Footer.tsx` draws X, YouTube and Telegram marks (one SVG path each, text
   colour) under the G2M description, with the name as the link's label for screen readers. Same footer in every language.
