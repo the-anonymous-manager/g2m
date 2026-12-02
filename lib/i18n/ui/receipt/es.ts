@@ -52,6 +52,7 @@ export const receiptEs: typeof receiptEn = {
   lSpread: "Margen del tipo de cambio ({p}, {src})",
   spreadApp: "según tu app",
   spreadG2M: "medido por G2M",
+  spreadRange: "{a} a {b}",
   lTx: 'Comisión por compra ({p})',
   minFee: "mín. {x}",
   lFlat: 'Comisión fija por compra ({x})',

@@ -52,6 +52,7 @@ export const receiptDe: typeof receiptEn = {
   lSpread: "Wechselkursaufschlag ({p}, {src})",
   spreadApp: "aus deiner App",
   spreadG2M: "von G2M gemessen",
+  spreadRange: "{a} bis {b}",
   lTx: 'Gebühr pro Einkauf ({p})',
   minFee: "mind. {x}",
   lFlat: 'Feste Gebühr pro Einkauf ({x})',

@@ -52,6 +52,7 @@ export const receiptTr: typeof receiptEn = {
   lSpread: "Kur farkı ({p}, {src})",
   spreadApp: "uygulamanızdan",
   spreadG2M: "G2M ölçümü",
+  spreadRange: "{a}–{b}",
   lTx: 'Alışveriş başı ücret ({p})',
   minFee: "en az {x}",
   lFlat: 'Alışveriş başı sabit ücret ({x})',

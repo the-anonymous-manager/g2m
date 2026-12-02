@@ -61,7 +61,8 @@ and confirm what changed on the site (not which files moved).
   all use them.
 - "Exchange-rate spread % (measured)" (`fees.fxSpreadPct`, last Cards column): how far the card's own rate on foreign
   purchases sits above the mid-market rate before its FX fee, measured from real app receipts (e.g. Solid 0.6, Akash's
-  INR purchases, 29 Nov 2026) or an issuer's own statement, with a source row. The swipe receipt shows it as its own
+  INR purchases, 29 Nov 2026; KAST "0.1 to 0.2", a range, from two INR purchases on 7 Jul 2026) or an issuer's own
+  statement, with a source row. A range is shown as a range and worked out at its middle. The swipe receipt shows it as its own
   line ("measured by G2M"); "Match a real swipe" works it out from the user's app ("from your app"); without a value the
   receipt notes that the card's rate often adds 0.2 to 0.6%. Never used in scores (Akash, 1 Dec 2026).
 - Welcome rates ("Intro cashback %" and "Intro offer days", `cashback.intro`): only short published welcome offers on

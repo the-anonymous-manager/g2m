@@ -1444,3 +1444,8 @@ and calculator with FX at home, phone-friendly tiers and Compare tables, live US
 - Pintopay and KYC (2 Dec 2026): marked "No KYC" (`noIdCheck` yes) from Akash's own sign-up in the Telegram bot, at
   his call, with a source row saying so. pintopay.me says "Secured with AML/KYC" and its terms let it ask for ID later;
   if Pintopay starts asking for ID at sign-up, clear the sheet's "No ID check" cell.
+- KAST exchange-rate spread (2 Dec 2026): "0.1 to 0.2" in the sheet, at Akash's call, from his two INR receipts on
+  7 Jul 2026 (0.10% and 0.16% above that day's mid-market ₹95.34). The spread column now takes a range
+  (`fees.fxSpreadMaxPct` holds the high end); the receipt shows "0.1 to 0.2%" and works out the cost at 0.15%.
+- KAST cashback rounding (open): on the ₹1,407 purchase KAST paid $0.22; the receipt says $0.23 (1.5% of price + FX).
+  Either KAST pays on the price before the FX fee or rounds down. A rupee purchase of about ₹4,000+ would tell which.

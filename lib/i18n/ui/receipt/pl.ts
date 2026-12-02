@@ -52,6 +52,7 @@ export const receiptPl: typeof receiptEn = {
   lSpread: "Marża kursowa ({p}, {src})",
   spreadApp: "z twojej aplikacji",
   spreadG2M: "zmierzona przez G2M",
+  spreadRange: "{a}–{b}",
   lTx: 'Opłata od zakupu ({p})',
   minFee: "min. {x}",
   lFlat: 'Stała opłata za zakup ({x})',
