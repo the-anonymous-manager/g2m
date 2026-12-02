@@ -1453,3 +1453,8 @@ and calculator with FX at home, phone-friendly tiers and Compare tables, live US
   is the list): 211 countries and territories, everything else "no". Not on it: India, Canada, Singapore, Indonesia,
   Vietnam, Nigeria, Türkiye, Israel, China, Russia, Ukraine and the sanctioned countries. Markets: India no; UAE, US, UK
   and EU yes. KAST's computed score went 66 -> 76 (rank 11 -> 5) because its coverage is no longer unknown.
+- Broken links from /stats (3 Dec 2026): a cut-off Updates address (e.g. "/updates/coca-card-8-cashback-...-if-you-j"
+  from Google) now forwards to the one post it can start, in any language (`middleware.ts`, at least 12 characters);
+  "/go" alone forwards to the rankings (`app/(en)/go/route.ts`); "/cards/<name>" for a card G2M doesn't list (Bitpanda,
+  Bit2Me) says "G2M doesn't list Bitpanda yet" with "Submit a card" (still a 404). "-card" addresses and "ethena-pa="
+  were already handled by `guessCard`.
