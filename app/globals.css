@@ -281,6 +281,11 @@ textarea {
   letter-spacing: -0.02em;
   margin-top: 18px;
 }
+.prose h3 {
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+  margin-top: 8px;
+}
 .prose ul {
   margin: 0;
   padding-left: 20px;

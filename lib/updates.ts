@@ -40,11 +40,12 @@ export const intlUpdate = (l: Locale, slug: string) => `/${l.code}${updatePath(s
 /** Whether an offer's end date has passed (on the day the site was built). */
 export const hasEnded = (u: Update, today = new Date().toISOString().slice(0, 10)) => u.ends != null && u.ends < today;
 
-export type Block = { kind: 'p'; text: string } | { kind: 'ul'; items: string[] };
+export type Block = { kind: 'p'; text: string } | { kind: 'ul'; items: string[] } | { kind: 'h'; level: 2 | 3; text: string };
 
 /**
  * The full text as paragraphs and lists: a blank line starts a new paragraph, lines starting with "- " (or "• ")
- * make a list, and other line breaks inside a paragraph are kept as spaces.
+ * make a list, lines starting with "## " (or "### ") are headings, and other line breaks inside a paragraph are kept
+ * as spaces. Inside a line, **bold** and [link text](https://...) or [link text](/cards/kast) work (see UpdateText).
  */
 export function bodyBlocks(body: string | null): Block[] {
   if (!body) return [];
@@ -62,6 +63,13 @@ export function bodyBlocks(body: string | null): Block[] {
       list = [];
     };
     for (const line of lines) {
+      const head = line.match(/^(#{2,3})\s+(.*)$/);
+      if (head) {
+        flushPara();
+        flushList();
+        out.push({ kind: 'h', level: head[1].length as 2 | 3, text: head[2] });
+        continue;
+      }
       const item = line.match(/^[-•*]\s+(.*)$/);
       if (item) {
         flushPara();
@@ -81,7 +89,7 @@ export function bodyBlocks(body: string | null): Block[] {
 export const updateTexts = (u: Update): string[] => [
   u.title,
   u.summary,
-  ...bodyBlocks(u.body).flatMap((b) => (b.kind === 'p' ? [b.text] : b.items))
+  ...bodyBlocks(u.body).flatMap((b) => (b.kind === 'ul' ? b.items : [b.text]))
 ];
 
 /**

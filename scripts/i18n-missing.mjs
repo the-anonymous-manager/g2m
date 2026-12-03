@@ -58,7 +58,7 @@ const blocks = (body) =>
       const out = [];
       let para = [];
       for (const line of chunk.split('\n').map((l) => l.trim()).filter(Boolean)) {
-        const item = line.match(/^[-•*]\s+(.*)$/);
+        const item = line.match(/^[-•*]\s+(.*)$/) ?? line.match(/^#{2,3}\s+(.*)$/);
         if (item) {
           if (para.length) out.push(para.join(' '));
           para = [];

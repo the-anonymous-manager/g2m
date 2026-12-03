@@ -1458,3 +1458,10 @@ and calculator with FX at home, phone-friendly tiers and Compare tables, live US
   "/go" alone forwards to the rankings (`app/(en)/go/route.ts`); "/cards/<name>" for a card G2M doesn't list (Bitpanda,
   Bit2Me) says "G2M doesn't list Bitpanda yet" with "Submit a card" (still a 404). "-card" addresses and "ethena-pa="
   were already handled by `guessCard`.
+
+- Quantum article on Updates (3 Dec 2026, Akash: "update my twitter article on our website updates page"; "Translation
+  not required"): his X article https://x.com/0akash0x/status/2128499683534442931 is the post "Which crypto cards survive
+  quantum without you moving your money?" (sheet Updates row 30, News, no Card ID, English only: other languages list it
+  in English). Post full text now takes "## "/"### " headings, **bold** and [text](link) (`bodyBlocks` in
+  `lib/updates.ts`, `UpdateText` in `components/UpdatesView.tsx`); the 12 card names link to their card pages. The
+  article's 4 pictures are not on the site (posts have no pictures).

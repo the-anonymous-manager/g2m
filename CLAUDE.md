@@ -110,7 +110,8 @@ and confirm what changed on the site (not which files moved).
   Sponsored), synced to `data/updates.json` (`lib/updates.ts`, `components/UpdatesView.tsx`), each with its own page
   and an RSS feed (`/updates/feed.xml`). A post with a Card ID shows that card's "Get the card" (`/go/<slug>`, the
   referral link), bonus and code. Paid posts (Sponsored "yes") always show "Sponsored". Posts never change a score or
-  rank. Their text is translated in `data/i18n` like other sheet text (`npm run i18n:missing` lists it, split by
+  rank. "Full text" takes paragraphs (blank line), "- " lists, "## "/"### " headings, **bold** and
+  [link text](https://... or /cards/kast). Their text is translated in `data/i18n` like other sheet text (`npm run i18n:missing` lists it, split by
   paragraph); a post gets its own page in a language once its title and summary are translated, until then that
   language's list shows it in English and links to the English post. Only state facts from the issuer; add a source link.
 - Closed cards (the issuer stopped the card): put the day it stopped in "Closed on" (YYYY-MM-DD, last Cards column,
