@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import type { ReactNode } from 'react';
+import { Fragment, type ReactNode } from 'react';
 import { getCardPage } from '@/lib/cards';
 import { fmtDate } from '@/lib/format';
 import { bodyBlocks, getUpdates, hasEnded, intlUpdate, intlUpdates, isTranslated, updatePath, UPDATES_PATH, type Update } from '@/lib/updates';
@@ -186,6 +186,37 @@ export function UpdatesList({ locale }: { locale?: Locale }) {
   );
 }
 
+/**
+ * A line of a post's full text: **bold** and [link text](address); site addresses stay on the site, others open a
+ * new tab. Other languages show the translation (or the English, marked) as before.
+ */
+function UpdateText({ text, c }: { text: string; c: Ctx }) {
+  if (c.locale) return <>{c.tx(text)}</>;
+  return (
+    <>
+      {text.split(/(\*\*[^*]+\*\*)/).map((part, i) => {
+        const bold = part.match(/^\*\*([^*]+)\*\*$/);
+        return bold ? <strong key={i}>{withLinks(bold[1])}</strong> : <Fragment key={i}>{withLinks(part)}</Fragment>;
+      })}
+    </>
+  );
+}
+
+const withLinks = (text: string) =>
+  text.split(/(\[[^\]]+\]\((?:https?:\/\/|\/)[^)\s]+\))/).map((part, i) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    if (!link) return part;
+    return link[2].startsWith('/') ? (
+      <Link key={i} href={link[2]}>
+        {link[1]}
+      </Link>
+    ) : (
+      <a key={i} href={link[2]} target="_blank" rel="noopener nofollow">
+        {link[1]}
+      </a>
+    );
+  });
+
 /** One post's page: the full text, the card it is about with its referral link, the source and more posts. */
 export function UpdateArticle({ u, locale, jsonLd }: { u: Update; locale?: Locale; jsonLd: object[] }) {
   const c = ctx(locale);
@@ -212,12 +243,24 @@ export function UpdateArticle({ u, locale, jsonLd }: { u: Update; locale?: Local
           {blocks.map((b, i) =>
             b.kind === 'p' ? (
               <p key={i} style={{ margin: 0 }}>
-                {c.tx(b.text)}
+                <UpdateText text={b.text} c={c} />
               </p>
+            ) : b.kind === 'h' ? (
+              b.level === 2 ? (
+                <h2 key={i}>
+                  <UpdateText text={b.text} c={c} />
+                </h2>
+              ) : (
+                <h3 key={i}>
+                  <UpdateText text={b.text} c={c} />
+                </h3>
+              )
             ) : (
               <ul key={i}>
                 {b.items.map((t, j) => (
-                  <li key={j}>{c.tx(t)}</li>
+                  <li key={j}>
+                    <UpdateText text={t} c={c} />
+                  </li>
                 ))}
               </ul>
             )
