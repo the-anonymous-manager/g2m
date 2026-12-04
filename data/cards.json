@@ -2072,7 +2072,7 @@
     "perks": ["Send Savings: earn yield on USDC", "Pay anyone by Sendtag (/name) or a link"],
     "pros": ["No card, annual or monthly fee", "No FX fee on US dollar purchases; 1% on euros and pounds", "Non-custodial Send account with passkey sign-in", "Apple Pay and Google Pay"],
     "cons": ["Virtual only, no physical card", "2 to 3% FX fee on most currencies other than USD, EUR and GBP", "No cashback", "Not for US residents since 6 Nov 2026"],
-    "links": { "official": "https://send.app" },
+    "links": { "official": "https://send.app", "affiliate": "https://send.app?referral=0akash0x" },
     "sources": [
       { "label": "Send Support: Send Card Overview (virtual Visa, no card fees, ID check)", "url": "https://support.send.app/en/articles/16738963-send-card-overview", "verified": "2026-12-04" },
       { "label": "Send Support: Foreign exchange (FX) fees on the Send Card", "url": "https://support.send.app/en/articles/16917545-foreign-exchange-fx-fees-on-the-send-card", "verified": "2026-12-04" },
@@ -2083,10 +2083,12 @@
       { "label": "Send Support: Depositing with Bank Transfer (ACH and wire)", "url": "https://support.send.app/en/articles/13451923-depositing-with-bank-transfer-ach-wire", "verified": "2026-12-04" },
       { "label": "Send Support: Send to Bank Account", "url": "https://support.send.app/en/articles/16636845-send-to-bank-account", "verified": "2026-12-04" },
       { "label": "Send Support: Send Overview (USDC, savings yield)", "url": "https://support.send.app/en/articles/9794805-send-overview", "verified": "2026-12-04" },
-      { "label": "Send: home page (Apple Pay, Google Pay, non-custodial)", "url": "https://send.app", "verified": "2026-12-04" }
+      { "label": "Send: home page (Apple Pay, Google Pay, non-custodial)", "url": "https://send.app", "verified": "2026-12-04" },
+      { "label": "Send app: card screen (picture from Akash, card number hidden)", "url": "https://send.app", "verified": "2026-12-04" }
     ],
     "lastChecked": "2026-12-04",
     "addedOn": "2026-12-04",
-    "metal": "silver"
+    "metal": "silver",
+    "image": { "source": "https://g2m.life/card-originals/send.png", "file": "/card-images/send-c0d50d2d.webp" }
   }
 ]
