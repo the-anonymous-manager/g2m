@@ -2048,5 +2048,45 @@
     "addedOn": "2026-12-02",
     "metal": "silver",
     "image": { "source": "https://g2m.life/card-originals/pintopay.png", "file": "/card-images/pintopay-f10b7dbb.webp" }
+  },
+  {
+    "slug": "send",
+    "name": "Send Card",
+    "brand": "Send",
+    "issuer": null,
+    "network": "Visa",
+    "type": "debit",
+    "forms": ["virtual"],
+    "custody": "self-custodial",
+    "summary": "A virtual Visa card from the Send app, loaded from your non-custodial Send account on Base. No card fees and no FX fee on US dollar purchases; 1% on euros and pounds, 2 to 3% on most other currencies. Not available to US residents since 6 Nov 2026.",
+    "cashback": { "basePct": null, "maxPct": null, "payout": null, "note": "No cashback published." },
+    "fees": { "annualUsd": 0, "fxPct": 3, "fxNote": "Billed in US dollars. No FX fee on US dollar purchases, 1% on euros and pounds, 2 to 3% on most other currencies (shown here as 3%), built into the exchange rate. Payments in Russian and Belarusian rubles, Saudi riyal, Bahraini dinar, Pakistani rupee and Bangladeshi taka are not supported.", "fxByCurrency": { "USD": 0, "EUR": 1, "GBP": 1 }, "topUpPct": 0, "cardFeeUsd": 0, "atm": null, "other": ["Up to 3 card reissues per account (new number, balance carries over)"] },
+    "tiers": [
+      { "name": "Send Card", "feeUsdYear": 0, "cashbackPct": null, "requirement": "Identity verification and residence in a supported country" }
+    ],
+    "coverage": { "countries": 76, "scope": "76 countries in Europe, Latin America, Asia-Pacific, the Middle East and Africa (Send's list); not the US, Indonesia, Turkey or Vietnam since 6 Nov 2026", "examples": ["United Kingdom", "Germany", "UAE", "Brazil", "Japan"], "markets": { "IN": "no", "AE": "yes", "US": "no", "GB": "yes", "EU": "yes" }, "countryList": { "yes": ["AD", "AE", "AR", "AT", "AU", "AZ", "BE", "BG", "BH", "BR", "CH", "CL", "CO", "CY", "CZ", "DE", "DK", "EC", "EE", "ES", "FI", "FR", "GB", "GE", "GG", "GH", "GI", "GR", "HK", "HR", "HU", "IE", "IL", "IM", "IS", "IT", "JE", "JP", "KE", "KR", "KZ", "LI", "LT", "LU", "LV", "MC", "MD", "ME", "MO", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PA", "PE", "PH", "PL", "PT", "RO", "SA", "SE", "SG", "SI", "SK", "SM", "SV", "TH", "TW", "UA", "UG", "UZ", "ZA"], "others": "no" } },
+    "ecosystem": { "iban": null, "payoutCorridors": null, "ramps": "both", "credit": false, "yield": true },
+    "kycRule": "residency_id",
+    "wallets": { "applePay": true, "googlePay": true },
+    "assets": ["USDC"],
+    "perks": ["Send Savings: earn yield on USDC", "Pay anyone by Sendtag (/name) or a link"],
+    "pros": ["No card, annual or monthly fee", "No FX fee on US dollar purchases; 1% on euros and pounds", "Non-custodial Send account with passkey sign-in", "Apple Pay and Google Pay"],
+    "cons": ["Virtual only, no physical card", "2 to 3% FX fee on most currencies other than USD, EUR and GBP", "No cashback", "Not for US residents since 6 Nov 2026"],
+    "links": { "official": "https://send.app" },
+    "sources": [
+      { "label": "Send Support: Send Card Overview (virtual Visa, no card fees, ID check)", "url": "https://support.send.app/en/articles/16738963-send-card-overview", "verified": "2026-12-04" },
+      { "label": "Send Support: Foreign exchange (FX) fees on the Send Card", "url": "https://support.send.app/en/articles/16917545-foreign-exchange-fx-fees-on-the-send-card", "verified": "2026-12-04" },
+      { "label": "Send Support: Send Card Supported Countries", "url": "https://support.send.app/en/articles/16761115-send-card-supported-countries", "verified": "2026-12-04" },
+      { "label": "Send Support: Send Card availability update, 6 November 2026 (US, Indonesia, Turkey, Vietnam)", "url": "https://support.send.app/en/articles/18242271-send-card-availability-update-6-november-2026", "verified": "2026-12-04" },
+      { "label": "Send Support: Getting Your Send Card", "url": "https://support.send.app/en/articles/16738965-getting-your-send-card", "verified": "2026-12-04" },
+      { "label": "Send Support: Funding and Managing Your Card", "url": "https://support.send.app/en/articles/16738973-funding-and-managing-your-card", "verified": "2026-12-04" },
+      { "label": "Send Support: Depositing with Bank Transfer (ACH and wire)", "url": "https://support.send.app/en/articles/13451923-depositing-with-bank-transfer-ach-wire", "verified": "2026-12-04" },
+      { "label": "Send Support: Send to Bank Account", "url": "https://support.send.app/en/articles/16636845-send-to-bank-account", "verified": "2026-12-04" },
+      { "label": "Send Support: Send Overview (USDC, savings yield)", "url": "https://support.send.app/en/articles/9794805-send-overview", "verified": "2026-12-04" },
+      { "label": "Send: home page (Apple Pay, Google Pay, non-custodial)", "url": "https://send.app", "verified": "2026-12-04" }
+    ],
+    "lastChecked": "2026-12-04",
+    "addedOn": "2026-12-04",
+    "metal": "silver"
   }
 ]
