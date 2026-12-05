@@ -1034,14 +1034,14 @@
     "tiers": [
       { "name": "Kolo Card", "feeUsdYear": 0, "cashbackPct": 1, "capMonthlyUsd": 100, "perks": ["2% for the first 30 days"] }
     ],
-    "coverage": { "countries": 60, "scope": "60+ countries incl. Europe, the UK and the UAE", "examples": ["United Kingdom", "United Arab Emirates"], "markets": { "IN": "unknown", "AE": "yes", "US": "unknown", "GB": "yes", "EU": "unknown" }, "countryList": { "yes": ["AE", "AL", "GB"], "no": ["CU", "IR", "KP", "SD", "SY"], "others": "unknown" } },
+    "coverage": { "countries": 60, "scope": "60+ countries incl. Europe, the UK, the UAE and India (Indian residents get the EUR card, verified with an Indian passport; the USD card is not available with Indian documents)", "examples": ["United Kingdom", "United Arab Emirates", "India"], "markets": { "IN": "yes", "AE": "yes", "US": "unknown", "GB": "yes", "EU": "unknown" }, "countryList": { "yes": ["AE", "AL", "GB", "IN"], "no": ["CU", "IR", "KP", "SD", "SY"], "others": "unknown" } },
     "ecosystem": { "iban": "none", "payoutCorridors": 1, "ramps": "off", "credit": false, "yield": false },
     "bankRails": [ { "rail": "EUR_SEPA", "in": false, "out": true, "fee": "out EUR 1" } ],
     "restrictedPassports": ["CU", "IR", "KP", "SD", "SY"],
     "limitedBonus": { "text": "Up to 5% cashback for your first 3 months when you join through G2M's link by 10 Mar 2027: once your purchases reach $500 in a month, the rest earn 5% back, up to $10 a purchase and $50 a month", "ends": "2027-03-10" },
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["BTC", "ETH", "USDT", "USDC", "EURC", "LTC"],
-    "perks": ["Visa Platinum benefits, claimed through Visa", "Send crypto to any SEPA bank account"],
+    "perks": ["No issuance or monthly fee", "Cashback in bitcoin at any merchant, no category limits", "Available in the UAE, the UK and India"],
     "pros": ["No issuance or monthly fee", "Cashback in bitcoin at any merchant, no category limits", "Available in the UAE and the UK"],
     "cons": ["1% conversion fee on every purchase cancels out the 1% cashback", "Cashback drops to 1% after 30 days and is capped at $100 a month", "Virtual only until physical cards arrive (planned for 2027)"],
     "links": { "official": "https://kolo.xyz/", "affiliate": "https://get.kolo.xyz/p742079" },
@@ -1061,9 +1061,10 @@
       { "label": "Kolo cashback program", "url": "https://help.kolo.xyz/en/articles/13623113-cashback-program", "verified": "2026-11-19" },
       { "label": "Kolo fees and pricing", "url": "https://help.kolo.xyz/en/articles/13942206-fees-pricing", "verified": "2026-11-19" },
       { "label": "Kolo: Black Friday 15% back on marketplaces (27 to 30 Nov 2026)", "url": "https://promo.kolo.xyz/black-friday", "verified": "2026-11-27" },
-      { "label": "Kolo: Ambassador Boosted Cashback, offer terms for users (30 Nov 2026 to 10 Mar 2027)", "url": "https://kolo.xyz/blog/ambassador-boosted-cashback-offer-terms-for-users", "verified": "2026-11-30" }
+      { "label": "Kolo: Ambassador Boosted Cashback, offer terms for users (30 Nov 2026 to 10 Mar 2027)", "url": "https://kolo.xyz/blog/ambassador-boosted-cashback-offer-terms-for-users", "verified": "2026-11-30" },
+      { "label": "Kolo in-app support chat: Indian residents can get the EUR Visa card with an Indian passport; USD card not available with Indian documents (screenshot from Akash)", "url": "https://kolo.xyz/", "verified": "2026-12-04" }
     ],
-    "lastChecked": "2026-11-30",
+    "lastChecked": "2026-12-04",
     "metal": "gold",
     "image": { "source": "https://g2m.life/card-originals/kolo.png", "file": "/card-images/kolo-64ab5c7f.webp" }
   },
