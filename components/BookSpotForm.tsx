@@ -43,6 +43,7 @@ export function BookSpotForm({
   const [months, setMonths] = useState(3);
   const [start, setStart] = useState('');
   const [company, setCompany] = useState('');
+  const [site, setSite] = useState('');
   const [name, setName] = useState('');
   const [telegram, setTelegram] = useState('');
   const [email, setEmail] = useState('');
@@ -87,6 +88,7 @@ export function BookSpotForm({
       `Budget: $${budget} a month for ${months} month${months > 1 ? 's' : ''}`,
       `Start: ${start || 'as soon as possible'}`,
       `Company: ${company.trim()}`,
+      `Website: ${site.trim()}`,
       name.trim() ? `Name: ${name.trim()}` : null,
       tg ? `Telegram: @${tg}` : null,
       email.trim() ? `Email: ${email.trim()}` : null,
@@ -105,9 +107,11 @@ export function BookSpotForm({
     if (!cardText) return setError(w.errCard);
     if (!amount || amount < 1) return setError(w.errBudget);
     if (!company.trim()) return setError(w.errCompany);
-    if (!tg && !email.trim()) return setError(w.errContact);
-    if (tg && !/^[A-Za-z0-9_]{5,32}$/.test(tg)) return setError(w.errTelegram);
-    if (email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return setError(w.errEmail);
+    // The company website, Telegram and email are always needed (Akash, 7 Dec 2026).
+    if (!/^https?:\/\/[^\s/]+\.[^\s]+$/i.test(site.trim())) return setError(w.errSite);
+    if (!tg || !email.trim()) return setError(w.errContact);
+    if (!/^[A-Za-z0-9_]{5,32}$/.test(tg)) return setError(w.errTelegram);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return setError(w.errEmail);
     setState('sending');
     try {
       const res = await fetch('/api/book', {
@@ -121,6 +125,7 @@ export function BookSpotForm({
           months,
           start,
           company,
+          site: site.trim(),
           name,
           telegram: tg,
           email,
@@ -260,6 +265,20 @@ export function BookSpotForm({
                 value={company}
                 onChange={(e) => setCompany(e.target.value)}
                 maxLength={100}
+              />
+            )}
+            {field(
+              'b-site',
+              w.site,
+              <input
+                id="b-site"
+                className="input"
+                type="url"
+                placeholder="https://"
+                autoComplete="url"
+                value={site}
+                onChange={(e) => setSite(e.target.value)}
+                maxLength={200}
               />
             )}
             {field(
