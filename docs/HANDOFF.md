@@ -1465,3 +1465,12 @@ and calculator with FX at home, phone-friendly tiers and Compare tables, live US
   in English). Post full text now takes "## "/"### " headings, **bold** and [text](link) (`bodyBlocks` in
   `lib/updates.ts`, `UpdateText` in `components/UpdatesView.tsx`); the 12 card names link to their card pages. The
   article's 4 pictures are not on the site (posts have no pictures).
+
+- Form rules (7 Dec 2026, Akash, after a security test sent 5 junk booking requests and a "Security test" card submission
+  on 7 Dec 02:41 UTC, which were deleted from D1): both forms need a link, an email and a Telegram username, and take 1
+  request a week per person. "Book a spot" (/book) asks for the company website; "Add a card or fix one" (/submit)
+  asks for the new card's official website, or for a fix the issuer's page that shows it ("both require a valid website
+  or link"), plus email and Telegram (the old optional "email or X handle" box is gone). A person = the same connection
+  (its daily one-way code over the last 8 dates), the same email or the same Telegram in the last 7 days; the check and
+  the insert are one SQL statement, so parallel requests can't slip through (`lib/formLimit.ts`). New D1 columns
+  `booking.site` and `submission.telegram` are added by the code on first use. /stats shows them.
