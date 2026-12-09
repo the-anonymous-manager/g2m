@@ -54,7 +54,7 @@
       { "label": "Crypto.com Help: How to set up Google/Samsung Pay in your Google/Samsung Wallet", "url": "https://help.crypto.com/en/articles/13396903-how-to-set-up-google-samsung-pay-in-your-google-samsung-wallet", "verified": "2026-11-15" },
       { "label": "Crypto.com Level Up: plan prices, card rewards and monthly limits", "url": "https://crypto.com/en/levelup", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "gunmetal",
     "image": { "source": "https://g2m.life/card-originals/crypto-com.webp", "file": "/card-images/crypto-com-d9046a8f.webp" }
   },
@@ -100,7 +100,7 @@
       { "label": "Bybit Card page (add it to Apple Pay or Google Pay)", "url": "https://www.bybit.com/en/cards/", "verified": "2026-11-15" },
       { "label": "Bybit Card fees and limits (updated 6 Nov 2026)", "url": "https://www.bybit.com/en/help-center/article/Fees-and-Spending-Limits-Bybit-Card", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/bybit.png", "file": "/card-images/bybit-543ce936.webp" }
   },
@@ -139,7 +139,7 @@
       { "label": "Coinbase One Card page (no annual card fee with Coinbase One, no FX fee, Travel 5%, USDC rewards, secured option)", "url": "https://www.coinbase.com/creditcard", "verified": "2026-11-15" },
       { "label": "Coinbase One Card: rewards and fees", "url": "https://www.coinbase.com/creditcard", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "silver",
     "image": { "source": "https://g2m.life/card-originals/coinbase-one.webp", "file": "/card-images/coinbase-one-01779548.webp" }
   },
@@ -191,7 +191,7 @@
       { "label": "Bitget Wallet blog: card now live in Nigeria", "url": "https://web3.bitget.com/en/blog/articles/bitget-wallet-card-nigeria", "verified": "2026-11-25" },
       { "label": "Bitget: Physical Card 50% off plus a $15 reward", "url": "https://www.bitget.com/support/articles/12560603899047", "verified": "2026-11-25" }
     ],
-    "lastChecked": "2026-11-25",
+    "lastChecked": "2026-12-09",
     "metal": "champagne",
     "image": { "source": "https://g2m.life/card-originals/bitget-wallet.webp", "file": "/card-images/bitget-wallet-2c1c2ddc.webp" }
   },
@@ -307,7 +307,7 @@
       { "label": "RedotPay Help: card fees & limits (re-checked; fee table unchanged since July)", "url": "https://helpcenter.redotpay.com/en/articles/10339271-redotpay-card-fees-limits", "verified": "2026-11-19" },
       { "label": "RedotPay Help: 5 USDs sign-up reward (re-checked)", "url": "https://helpcenter.redotpay.com/en/articles/10339297-how-do-i-use-my-5-usds-sign-up-reward", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "rose",
     "image": { "source": "https://g2m.life/card-originals/redotpay-landscape.png", "file": "/card-images/redotpay-cf3b6834.webp" }
   },
@@ -370,7 +370,7 @@
       { "label": "ether.fi invite page for G2M's code akash0x: up to 3% cashback on everyday purchases", "url": "https://www.ether.fi/app/cash/referral?ref_code=akash0x", "verified": "2026-11-21" },
       { "label": "ether.fi Black Friday Boost terms: 20% on the first $250, 23 to 30 Nov 2026, new members through a participating creator's link", "url": "https://etherfi.gitbook.io/etherfi/events/events/black-friday-boost", "verified": "2026-11-22" }
     ],
-    "lastChecked": "2026-11-22",
+    "lastChecked": "2026-12-09",
     "metal": "silver",
     "image": { "source": "https://g2m.life/card-originals/etherfi.avif", "file": "/card-images/etherfi-771a2daf.webp" }
   },
@@ -410,7 +410,7 @@
       { "label": "MetaMask Help: Get started with MetaMask Card", "url": "https://support.metamask.io/trade/metamask-card/getting-started-with-card/", "verified": "2026-11-15" },
       { "label": "MetaMask Card limits and fees", "url": "https://support.metamask.io/trade/metamask-card/limits-and-fees/", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "gold",
     "image": { "source": "https://g2m.life/card-originals/metamask.png", "file": "/card-images/metamask-9ce45bb0.webp" }
   },
@@ -470,7 +470,7 @@
       { "label": "Nexo: Crypto Card page (re-checked; cashback, FX, ATM unchanged)", "url": "https://nexo.com/crypto-card", "verified": "2026-11-19" },
       { "label": "Nexo on X: 10% back in NEXO on a first PlayStation Store or Microsoft Store purchase, until 31 Dec 2026", "url": "https://x.com/Nexo/status/2120912554134208643", "verified": "2026-11-22" }
     ],
-    "lastChecked": "2026-11-22",
+    "lastChecked": "2026-12-09",
     "metal": "gunmetal",
     "image": { "source": "https://g2m.life/card-originals/nexo.webp", "file": "/card-images/nexo-ee91231a.webp" }
   },
@@ -485,7 +485,7 @@
     "custody": "custodial",
     "summary": "Kraken's debit card for the EEA, UK and US, with no subscription. Cashback up to 2%, set by the average balance you keep in Krak.",
     "cashback": { "basePct": 0.5, "maxPct": 2, "payout": null, "note": "Set by your 30-day average balance in Krak. EEA and UK: 0.5% from €200 (or £200), 1% from €1,000, 1.5% from €10,000, 2% from €50,000. US: 1% from $1,000, 1.5% from $10,000, 1.75% from $75,000, 2% from $150,000. Below that: no cashback." },
-    "fees": { "annualUsd": 0, "fxPct": 1, "fxNote": "Billed in your primary currency: GBP in the UK, EUR in the EEA (no FX markup), USD in the US (1% on foreign-currency purchases and purchases outside the US).", "fxByCurrency": { "USD": 0, "EUR": 0, "GBP": 0 }, "topUpPct": 0, "cardFeeUsd": 0, "physicalCardFeeUsd": 0, "atm": "No Krak fee; the ATM's own fee may apply", "other": [] },
+    "fees": { "annualUsd": 0, "fxPct": 1, "fxNote": "Billed in your primary currency: GBP in the UK, EUR in the EEA (no FX markup), USD in the US (1% on foreign-currency purchases and purchases outside the US).", "fxByCurrency": { "USD": 0, "EUR": 0, "GBP": 0 }, "topUpPct": 0, "cardFeeUsd": 0, "physicalCardFeeUsd": 0, "atm": "No Krak fee; the ATM's own fee may apply", "other": ["US physical card: $5 to order, plastic or metal (replacement $4.99 plastic, $60 metal); expedited delivery $15"] },
     "tiers": [
       { "name": "Lite (EEA, UK)", "feeUsdYear": 0, "cashbackPct": 0.5, "fxPct": 0, "requirement": "€200 (or £200) average balance over 30 days", "countries": ["EEA", "GB"] },
       { "name": "Pro (EEA, UK)", "feeUsdYear": 0, "cashbackPct": 1, "fxPct": 0, "requirement": "€1,000 (or £1,000) average balance over 30 days", "countries": ["EEA", "GB"] },
@@ -524,9 +524,10 @@
       { "label": "Krak Support: US Krak Card FAQs", "url": "https://support.krak.app/articles/us-krak-card-faqs", "verified": "2026-10-25" },
       { "label": "Krak Support: Cryptocurrencies available on Krak", "url": "https://support.krak.app/articles/cryptocurrencies-available-on-krak", "verified": "2026-10-25" },
       { "label": "Krak: Pricing (cashback tiers by 30-day average balance, no Krak ATM fee)", "url": "https://krak.app/pricing", "verified": "2026-11-12" },
-      { "label": "Krak pricing: card fees and cashback tiers", "url": "https://krak.app/pricing", "verified": "2026-11-19" }
+      { "label": "Krak pricing: card fees and cashback tiers", "url": "https://krak.app/pricing", "verified": "2026-11-19" },
+      { "label": "Krak: Pricing, US tab (plastic and metal card $5 to order)", "url": "https://krak.app/pricing", "verified": "2026-12-09" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/krak.png", "file": "/card-images/krak-517ef3c9.webp" }
   },
@@ -625,7 +626,7 @@
       { "label": "Jupiter docs: Rewards & Referrals (re-checked; 2%/4%, $20 for the new user)", "url": "https://docs.jup.ag/user-docs/global/spend/rewards-and-referrals", "verified": "2026-11-19" },
       { "label": "Jupiter docs: Fees and limits (ATM up to $250 per withdrawal, 3 tries a day)", "url": "https://docs.jup.ag/user-docs/global/spend/fees-and-limits", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "rose",
     "image": { "source": "https://g2m.life/card-originals/jupiter.png", "file": "/card-images/jupiter-16f17db8.webp" }
   },
@@ -664,7 +665,7 @@
       { "label": "Avalanche Card: homepage (FX fee 1%, no card or shipping fees)", "url": "https://www.avalanchecard.com/", "verified": "2026-11-12" },
       { "label": "Avalanche Card home page: fees", "url": "https://www.avalanchecard.com/", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "rose",
     "image": { "source": "https://g2m.life/card-originals/avalanche-card.png", "file": "/card-images/avalanche-card-5862e75d.webp" }
   },
@@ -706,7 +707,7 @@
       { "label": "Solayer Pay fee structure", "url": "https://docs.solayer.org/solayer-pay/fee", "verified": "2026-11-19" },
       { "label": "Solayer Pay physical card: shipping and ATM limits", "url": "https://docs.solayer.org/solayer-pay/card", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "gunmetal",
     "image": { "source": "https://g2m.life/card-originals/solayer.png", "file": "/card-images/solayer-287fd11b.webp" }
   },
@@ -770,7 +771,7 @@
       { "label": "Wirex One Help: card limits and fees (re-checked)", "url": "https://wirexone.freshdesk.com/support/solutions/articles/76000088413-card-limits-and-fees", "verified": "2026-11-19" },
       { "label": "Wirex One on Instagram: Black Friday purchase payback (23 to 30 Nov 2026)", "url": "https://www.instagram.com/p/DgF8m2bKp56/", "verified": "2026-11-27" }
     ],
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-12-09",
     "metal": "silver",
     "image": { "source": "https://g2m.life/card-originals/wirex-one.png", "file": "/card-images/wirex-one-2a27e71f.webp" }
   },
@@ -822,7 +823,7 @@
       { "label": "Bleap cashback: withdrawals, rates and limits", "url": "https://help.bleap.finance/en/articles/18329590-bleap-cashback-withdrawals-rates-and-limits", "verified": "2026-11-19" },
       { "label": "Bleap app: sign-up country list, 54 countries; a phone number from the chosen country is required (checked in the app by G2M)", "url": "https://www.bleap.finance/", "verified": "2026-11-22" }
     ],
-    "lastChecked": "2026-11-22",
+    "lastChecked": "2026-12-09",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/bleap-flat.png", "file": "/card-images/bleap-7d0969e3.webp" }
   },
@@ -833,24 +834,23 @@
     "issuer": null,
     "network": "Visa",
     "type": "debit",
-    "forms": ["virtual", "physical", "metal"],
+    "forms": ["virtual", "physical"],
     "custody": "self-custodial",
-    "summary": "Visa card from the Tangem hardware wallet team, with three tiers from free to $999 a year and up to 4% back in USDC.",
-    "cashback": { "basePct": 1, "maxPct": 4, "payout": "USDC", "note": "Basic 1% (cap $100/month), Plus 2% (cap $300), Prestige 4% (cap $1,000, coming soon)." },
-    "fees": { "annualUsd": 0, "fxPct": 1.5, "fxNote": "Billed in US dollars. Visa rate + 1.5% on non-USD purchases.", "fxByCurrency": { "USD": 0 }, "topUpPct": 0, "cardFeeUsd": 0, "physicalCardFeeUsd": 28.82, "atm": "4% on Basic, 2% on Plus, 1% on Prestige", "other": ["Physical Early Birds card for Basic and Plus, limited to the first 5,000 users; delivery from $28.82", "Virtual card replacement $5"] },
+    "summary": "Visa card from the Tangem hardware wallet team, with two tiers, free or $29.99 a month, and up to 2% back in USDC.",
+    "cashback": { "basePct": 1, "maxPct": 2, "payout": "USDC", "note": "Basic 1% (cap $100/month), Plus 2% (cap $300)." },
+    "fees": { "annualUsd": 0, "fxPct": 1, "fxNote": "Billed in US dollars. 1% FX fee on non-USD purchases (Basic and Plus).", "fxByCurrency": { "USD": 0 }, "topUpPct": 0, "cardFeeUsd": 0, "physicalCardFeeUsd": 15.63, "atm": "4% on Basic, 2% on Plus", "other": ["Physical card delivery $17.44 to the US, $15.63 to $63.45 elsewhere; on Plus the first plastic card ships free", "Virtual card replacement $5"] },
     "tiers": [
       { "name": "Basic", "feeUsdYear": 0, "cashbackPct": 1, "capMonthlyUsd": 100 },
-      { "name": "Plus", "feeUsdYear": 359.88, "feeNote": "$29.99/month, free with $4,500 monthly spend or $65,000 in Yield Mode", "cashbackPct": 2, "capMonthlyUsd": 300, "perks": ["2 airport lounge visits a year (coming soon)"] },
-      { "name": "Prestige", "feeUsdYear": 999, "cashbackPct": 4, "capMonthlyUsd": 1000, "perks": ["8 airport lounge visits a year (coming soon)", "Metal card"], "comingSoon": true }
+      { "name": "Plus", "feeUsdYear": 359.88, "feeNote": "$29.99/month, free with $4,500 monthly spend or $65,000 in Yield Mode", "cashbackPct": 2, "capMonthlyUsd": 300, "perks": ["2 airport lounge visits a year (coming soon)"] }
     ],
     "coverage": { "countries": null, "scope": "Select regions worldwide", "examples": ["United States"], "markets": { "IN": "unknown", "AE": "yes", "US": "yes", "GB": "unknown", "EU": "unknown" }, "countryList": { "yes": ["AE", "AG", "AR", "AU", "BB", "BD", "BO", "BR", "BS", "BZ", "CI", "CO", "CR", "DO", "EC", "EG", "GD", "GH", "GT", "GY", "HK", "HN", "JP", "KE", "KN", "KY", "LC", "MA", "MX", "MY", "NZ", "PA", "PE", "PH", "PK", "PR", "PY", "SG", "SN", "SR", "SV", "TC", "TH", "TT", "UG", "US", "UY", "VC", "ZA", "ZM"], "others": "unknown" } },
     "ecosystem": { "iban": "named", "payoutCorridors": 1, "ramps": "both", "credit": false, "yield": false },
     "bankRails": [ { "rail": "USD_ACH", "in": true, "out": true, "fee": "in $1, out $1 on Basic" }, { "rail": "USD_WIRE", "in": true, "out": true, "fee": "in $10-11, out $11 on Basic" } ],
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["USDC", "USDT"],
-    "perks": ["Airport lounge visits on Plus and Prestige (coming soon)"],
+    "perks": ["Airport lounge visits on Plus (coming soon)"],
     "pros": ["Clear, published tier pricing", "Free Basic tier with 1% back"],
-    "cons": ["4% ATM fee on Basic", "Prestige, lounge visits and the welcome cashback are not live yet"],
+    "cons": ["4% ATM fee on Basic", "Lounge visits and the welcome cashback are not live yet"],
     "links": { "official": "https://tangem.com/tangem-pay/" },
     "sources": [
       { "label": "Tangem: Pay tiers explained", "url": "https://tangem.com/en/blog/post/tangem-pay-tiers/", "verified": "2026-11-15" },
@@ -859,9 +859,10 @@
       { "label": "Tangem Help Center: Getting Started & KYC", "url": "https://tangem.com/en/help-center/tangem-pay-getting-started-kyc/", "verified": "2026-10-25" },
       { "label": "Tangem Pay page FAQ (use the card with Apple Pay and Google Pay)", "url": "https://tangem.com/en/tangem-pay/", "verified": "2026-11-15" },
       { "label": "Tangem Pay page: tiers, caps, ATM fees and Plus waiver", "url": "https://tangem.com/en/tangem-pay/", "verified": "2026-11-19" },
-      { "label": "Tangem: Tangem Pay Black Friday cashback boost", "url": "https://promo.tangem.com/en/blackfriday2026/", "verified": "2026-11-25" }
+      { "label": "Tangem: Tangem Pay Black Friday cashback boost", "url": "https://promo.tangem.com/en/blackfriday2026/", "verified": "2026-11-25" },
+      { "label": "Tangem: Pay tiers, Basic and Plus (1% FX, card delivery fees)", "url": "https://tangem.com/en/blog/post/tangem-pay-tiers/", "verified": "2026-12-09" }
     ],
-    "lastChecked": "2026-11-25",
+    "lastChecked": "2026-12-09",
     "metal": "silver",
     "image": { "source": "https://g2m.life/card-originals/tangem-pay.png", "file": "/card-images/tangem-pay-dfc057bf.webp" }
   },
@@ -902,7 +903,7 @@
       { "label": "Ethena Pay pricing (updated 30 Sep 2026)", "url": "https://pay.ethena.fi/pricing", "verified": "2026-11-19" },
       { "label": "Ethena Pay: Promotion Terms (Black Friday Offer)", "url": "https://pay.ethena.fi/promotions", "verified": "2026-11-25" }
     ],
-    "lastChecked": "2026-11-25",
+    "lastChecked": "2026-12-09",
     "metal": "gold",
     "image": { "source": "https://g2m.life/card-originals/ethena-pay-flat.png", "file": "/card-images/ethena-pay-1976e765.webp" }
   },
@@ -954,7 +955,7 @@
       { "label": "Exa Help: Cashback promotion terms, Argentina (1.5%, ended 31 Dec 2025)", "url": "https://help.exactly.app/es/articles/13198483-terminos-y-condiciones-promocion-cashback", "verified": "2026-11-15" },
       { "label": "Exa Card associated fees and costs", "url": "https://help.exactly.app/en/articles/9055779-exa-card-associated-fees-and-costs", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "rose",
     "image": { "source": "https://g2m.life/card-originals/exa.webp", "file": "/card-images/exa-1108d908.webp" }
   },
@@ -969,11 +970,11 @@
     "custody": "self-custodial",
     "summary": "Non-custodial Visa from Plasma that spends USDT, with cashback paid in XPL. The free Standard tier pays 1% on your first $500 a month.",
     "cashback": { "basePct": 1, "maxPct": 3, "payout": "XPL, weekly", "note": "Since 11 Nov 2026. Standard: 1% on the first $500 a month, then 0.1%. Premium: 2% on the first $1,000, 1% on the next $1,000, then 0.25%. Platinum: 3% on the first $3,000, 2% up to $10,000, then 1%. Members who joined earlier keep the old rates until their membership period ends." },
-    "fees": { "annualUsd": 0, "fxPct": 2, "fxNote": "Billed in US dollars. Standard: 1% Plasma markup plus about 1% Visa FX. Premium: no FX fee on the first $3,000 a month. Platinum: no FX fee.", "fxByCurrency": { "USD": 0 }, "topUpPct": 0.15, "cardFeeUsd": 0, "physicalCardFeeUsd": 20, "atm": "$2 + 2% per USD withdrawal; physical card only, up to $1,000 a withdrawal and 3 a day", "other": ["Crypto deposits: 0.15% to 0.75% Plasma fee plus network fees"] },
+    "fees": { "annualUsd": 0, "fxPct": 2, "fxNote": "Billed in US dollars. Standard: 1% Plasma markup plus about 1% Visa FX. Premium: no FX fee on the first $3,000 a month, then 0.5% plus about 1% Visa FX. Platinum: no FX fee.", "fxByCurrency": { "USD": 0 }, "topUpPct": 0.15, "cardFeeUsd": 0, "physicalCardFeeUsd": 20, "atm": "$2 + 2% per USD withdrawal; physical card only, up to $1,000 a withdrawal and 3 a day", "other": ["Crypto deposits: 0.15% to 0.75% Plasma fee plus network fees"] },
     "tiers": [
       { "name": "Standard", "feeUsdYear": 0, "cashbackPct": 1, "bands": [ { "uptoUsd": 500, "pct": 1 }, { "uptoUsd": null, "pct": 0.1 } ], "fxPct": 2, "perks": ["1 free virtual card"] },
-      { "name": "Premium", "feeUsdYear": 600, "feeNote": "Or lock 20,000 XPL for 12 months instead", "cashbackPct": 2, "bands": [ { "uptoUsd": 1000, "pct": 2 }, { "uptoUsd": 2000, "pct": 1 }, { "uptoUsd": null, "pct": 0.25 } ], "fxPct": 0, "requirement": "$600 a year, or lock 20,000 XPL for 12 months", "stake": { "token": "XPL", "amount": 20000, "coingeckoId": "plasma" }, "perks": ["Visa Signature physical card", "No FX fee on the first $3,000 a month", "2 virtual cards", "$200 a year in AI credits", "eSIM mobile data", "ATM up to $3,000 a day"] },
-      { "name": "Platinum", "feeUsdYear": 2500, "feeNote": "Or lock 100,000 XPL for 12 months instead", "cashbackPct": 3, "bands": [ { "uptoUsd": 3000, "pct": 3 }, { "uptoUsd": 10000, "pct": 2 }, { "uptoUsd": null, "pct": 1 } ], "fxPct": 0, "requirement": "$2,500 a year, or lock 100,000 XPL for 12 months", "stake": { "token": "XPL", "amount": 100000, "coingeckoId": "plasma" }, "perks": ["Metal card and 3 virtual cards", "Unlimited airport lounges", "Up to $600 a year back on flights", "$500 a year in AI credits", "Travel insurance and purchase protection", "ATM up to $25,000 a day"] }
+      { "name": "Premium", "feeUsdYear": 600, "feeNote": "Or lock 40,000 XPL for 12 months instead", "cashbackPct": 2, "bands": [ { "uptoUsd": 1000, "pct": 2 }, { "uptoUsd": 2000, "pct": 1 }, { "uptoUsd": null, "pct": 0.25 } ], "fxPct": 0, "requirement": "$600 a year, or lock 40,000 XPL for 12 months", "stake": { "token": "XPL", "amount": 40000, "coingeckoId": "plasma" }, "perks": ["Visa Signature physical card", "No FX fee on the first $3,000 a month", "2 virtual cards", "$200 a year in AI credits", "eSIM mobile data", "ATM up to $3,000 a day"] },
+      { "name": "Platinum", "feeUsdYear": 2500, "feeNote": "Or lock 200,000 XPL for 12 months instead", "cashbackPct": 3, "bands": [ { "uptoUsd": 3000, "pct": 3 }, { "uptoUsd": 10000, "pct": 2 }, { "uptoUsd": null, "pct": 1 } ], "fxPct": 0, "requirement": "$2,500 a year, or lock 200,000 XPL for 12 months", "stake": { "token": "XPL", "amount": 200000, "coingeckoId": "plasma" }, "perks": ["Metal card and 3 virtual cards", "Unlimited airport lounges", "Up to $600 a year back on flights", "$500 a year in AI credits", "Travel insurance and purchase protection", "ATM up to $25,000 a day"] }
     ],
     "coverage": { "countries": null, "scope": "Growing list of countries, full list not published; the US in 31 states", "examples": ["United States"], "markets": { "IN": "unknown", "AE": "unknown", "US": "yes", "GB": "unknown", "EU": "unknown" }, "countryList": { "yes": ["US"], "no": ["CU", "IR", "KP", "RU", "SY", "UA", "VE"], "unclear": ["BY", "CN", "IL", "IN", "IQ", "LK", "MM", "NG", "NI", "NP", "TR", "VN"], "others": "unknown" } },
     "ecosystem": { "iban": "named", "payoutCorridors": 19, "ramps": "both", "credit": false, "yield": true },
@@ -1013,9 +1014,12 @@
       { "label": "Plasma: Compare memberships (Standard $0, Premium $600, Platinum $2,500 a year)", "url": "https://www.plasma.org/compare", "verified": "2026-11-12" },
       { "label": "Plasma Help: Which countries and US states is Plasma One available in? (12 Oct 2026)", "url": "https://intercom.help/plasma-6c43763cd799/en/articles/14703938-which-countries-and-us-states-is-plasma-one-available-in", "verified": "2026-11-15" },
       { "label": "Plasma: compare memberships (re-checked; Premium 0% FX on the first $3,000 a month, then 1.5%)", "url": "https://www.plasma.org/compare", "verified": "2026-11-19" },
-      { "label": "Plasma Help: $10 referral bonus (ongoing, no end date)", "url": "https://intercom.help/plasma-6c43763cd799/en/articles/15926373-how-do-i-get-the-10-referral-bonus", "verified": "2026-11-19" }
+      { "label": "Plasma Help: $10 referral bonus (ongoing, no end date)", "url": "https://intercom.help/plasma-6c43763cd799/en/articles/15926373-how-do-i-get-the-10-referral-bonus", "verified": "2026-11-19" },
+      { "label": "Plasma Help: fees on Plasma One (Premium $600 a year or a 40,000 XPL lock; Platinum $2,500 or a 200,000 XPL lock; Premium FX above $3,000)", "url": "https://intercom.help/plasma-6c43763cd799/en/articles/15506070-what-are-the-fees-on-plasma-one", "verified": "2026-12-09" },
+      { "label": "Plasma: Platinum ($2,500 a year or 200,000 XPL locked for 12 months)", "url": "https://www.plasma.org/personal/platinum", "verified": "2026-12-09" },
+      { "label": "Plasma: Premium ($600 a year or 40,000 XPL locked for 12 months)", "url": "https://www.plasma.org/premium", "verified": "2026-12-09" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "silver",
     "image": { "source": "https://g2m.life/card-originals/plasma-one.png", "file": "/card-images/plasma-one-235674a2.webp" }
   },
@@ -1112,7 +1116,7 @@
       { "label": "Karta Help: fees (re-checked; bank top-up fees added)", "url": "https://intercom.help/karta-personal/en/articles/10511616-are-there-any-fees-for-using-karta-personal", "verified": "2026-11-19" },
       { "label": "Karta Help: physical card pre-order FAQ (re-checked)", "url": "https://intercom.help/karta-personal/en/articles/13915440-faq-preorder-physical-cards", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "gunmetal",
     "image": { "source": "https://g2m.life/card-originals/karta-io.png", "file": "/card-images/karta-io-39be2b64.webp" }
   },
@@ -1167,7 +1171,7 @@
       { "label": "Tria Help: What are Tria Memberships? (prices $20, $109, $250)", "url": "https://help.tria.so/en/articles/13513737-what-are-tria-memberships", "verified": "2026-11-19" },
       { "label": "Tria Help: ATM withdrawals ($1 + 1%, up to $750 per withdrawal, 3 tries a day)", "url": "https://help.tria.so/en/articles/14780504-atm-withdrawals", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/tria.png", "file": "/card-images/tria-c57fc51e.webp" }
   },
@@ -1225,7 +1229,7 @@
       { "label": "COCA blog: Welcome Cashback Drop, 8% on up to $300 across the first 3 purchases (2 to 30 Nov 2026)", "url": "https://www.coca.xyz/post/welcome-cashback-drop-get-8-cashback-on-your-first-3-purchases", "verified": "2026-11-19" },
       { "label": "COCA affiliate offer terms (G2M's affiliate account): the November welcome cashback applies only to sign-ups through an affiliate link", "url": "https://www.coca.xyz/post/welcome-cashback-drop-get-8-cashback-on-your-first-3-purchases", "verified": "2026-11-22" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "rose",
     "image": { "source": "https://drive.google.com/file/d/1uqi5VbEgpKgyJWNG-wKBSDN3KwZGB79k/view", "file": "/card-images/coca-bcba93b5.webp" }
   },
@@ -1276,7 +1280,7 @@
       { "label": "Avici Docs: Virtual Accounts - Blockchains, Currencies and Payment Rails", "url": "https://docs.avici.money/getting-started/virtual-accounts/blockchains-currencies-and-payment-rails", "verified": "2026-10-25" },
       { "label": "Avici fees and limits", "url": "https://docs.avici.money/getting-started/secured-credit-cards/fees-and-limits", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "champagne",
     "image": { "source": "https://g2m.life/card-originals/avici.png", "file": "/card-images/avici-c57f64db.webp" }
   },
@@ -1320,7 +1324,7 @@
       { "label": "Tuyo Help: Add cash with crypto", "url": "https://help.tuyo.com/guides/add-cash-crypto.html", "verified": "2026-10-25" },
       { "label": "Tuyo Guides: Tuyo Card (re-checked)", "url": "https://help.tuyo.com/guides/card.html", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "metal": "champagne",
     "image": { "source": "https://g2m.life/card-originals/tuyo.png", "file": "/card-images/tuyo-324f9f42.webp" }
   },
@@ -1357,7 +1361,7 @@
       { "label": "Pionex Visa Card fees schedule (updated 19 Oct 2026)", "url": "https://help.pionex.com/en/articles/14616381-visa-card-fees-schedule", "verified": "2026-11-19" },
       { "label": "Pionex card cashback programme guidelines", "url": "https://help.pionex.com/en/articles/14616369-pionex-card-global-cashback-program-guidelines", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-10-28",
     "metal": "gunmetal",
     "image": { "source": "https://g2m.life/card-originals/pionex.webp", "file": "/card-images/pionex-e4a16f40.webp" }
@@ -1504,7 +1508,7 @@
       { "label": "How 3-2-1 Cashi cashback works", "url": "https://help.cashi.com/en/articles/15653216-how-3-2-1-cashi-cashback-works", "verified": "2026-11-19" },
       { "label": "Cashi card fees and limits", "url": "https://help.cashi.com/en/articles/14524303-cashi-card-fees-limits", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-10-29",
     "metal": "rose",
     "image": { "source": "https://g2m.life/card-originals/cashi.webp", "file": "/card-images/cashi-e42703b6.webp" }
@@ -1567,10 +1571,10 @@
     "custody": "custodial",
     "summary": "A prepaid crypto card topped up from 13 networks: a Virtual card with no KYC (5% to load plus $10 per card) or a Platinum card with KYC and no load fee. Cashback only for large SOLC stakers.",
     "cashback": { "basePct": 0, "maxPct": 1.25, "payout": "USDT or USDC", "note": "No cashback on the card itself. Staking SOLC (no lock): 250,000 SOLC (Signature) gives 1% on crypto deposits you then spend, up to $125 a month; 1,000,000 SOLC (Private) gives 1.25% on crypto deposits and 1% on stablecoin deposits you spend, up to $500 a month. Stablecoin deposits earn nothing at Signature. Credited as you spend, claimable after 7 days ($10 minimum), paid in USDT or USDC to your Solana wallet; lost if your stake drops below the tier first. Rewards expire 90 days after they are credited." },
-    "fees": { "annualUsd": 0, "fxPct": 2, "fxNote": "1-2% on the Virtual card and 0-1.5% on Platinum when spending in other currencies (SolCard publishes ranges). The card balance is in US dollars, so US-dollar spending has no FX fee.", "fxByCurrency": { "USD": 0 }, "topUpPct": 5, "cardFeeUsd": 10, "atm": null, "other": ["Top-up fee 5% on the Virtual card, 0% on Platinum (charged on the amount you send)", "$10 issuance fee for each new Virtual card; the Platinum card's price is not published", "No monthly or annual fee", "Virtual card spending limit $10,000 a month; Platinum no limit", "Withdrawing the card balance back to crypto is free from 10,000 SOLC staked"] },
+    "fees": { "annualUsd": 0, "fxPct": 3, "fxNote": "Standard Virtual card (Mastercard): 2-3% plus $0.10 a purchase when spending in other currencies. Platinum (Visa): 1-2%. SolCard adds no markup of its own: these are the issuer's and network's costs, and SolCard publishes ranges. The card balance is in US dollars, so US-dollar spending has no FX fee.", "fxByCurrency": { "USD": 0 }, "topUpPct": 5, "cardFeeUsd": 10, "atm": null, "other": ["Top-up fee 5% on the Virtual card, 0% on Platinum (charged on the amount you send)", "$10 issuance fee for each new card, Virtual or Platinum", "Declined payment $0.50; merchant refunds back to the card 2%", "No monthly or annual fee", "Virtual card spending limit $10,000 a month; Platinum no limit", "Withdrawing the card balance back to crypto is free from 10,000 SOLC staked", "Two more virtual Visa cards for AI tools and ads: one with email sign-up only (5% top-up fee, 1-2% FX), one with an ID check, not for US nationals (no top-up fee, 0.5% to 1% back on AI, software and ad payments only)"] },
     "tiers": [
-      { "name": "Virtual", "feeUsdYear": 0, "cashbackPct": 0, "fxPct": 2, "requirement": "Email sign-up, no KYC", "perks": ["Online only, no Apple Pay or Google Pay", "5% top-up fee plus $10 per new card", "Up to $10,000 a month"] },
-      { "name": "Platinum", "feeUsdYear": 0, "feeNote": "No annual fee; the card's issuance price is shown at checkout, not published", "cashbackPct": 0, "fxPct": 1.5, "requirement": "Identity verification (not available in the US)", "perks": ["Physical card with Apple Pay and Google Pay", "No top-up fee", "No monthly spending limit", "Priority support"], "exceptCountries": ["US"] },
+      { "name": "Virtual", "feeUsdYear": 0, "cashbackPct": 0, "fxPct": 3, "requirement": "Email sign-up, no KYC", "perks": ["Online only, no Apple Pay or Google Pay", "5% top-up fee plus $10 per new card", "Up to $10,000 a month"] },
+      { "name": "Platinum", "feeUsdYear": 0, "feeNote": "No annual fee; $10 issuance for each new card", "cashbackPct": 0, "fxPct": 2, "requirement": "Identity verification (not available in the US)", "perks": ["Physical card with Apple Pay and Google Pay", "No top-up fee", "No monthly spending limit", "Priority support"], "exceptCountries": ["US"] },
       { "name": "Signature", "feeUsdYear": 0, "feeNote": "No fee; stake 250,000 SOLC, unstake anytime", "cashbackPct": 1, "capMonthlyUsd": 125, "requirement": "Stake 250,000 SOLC (no lock)", "stake": { "token": "SOLC", "amount": 250000, "coingeckoId": "solcard" }, "perks": ["1% on crypto (not stablecoin) deposits you spend, up to $125 a month", "10 free cards a year", "No fee to withdraw to crypto"] },
       { "name": "Private", "feeUsdYear": 0, "feeNote": "No fee; stake 1,000,000 SOLC, unstake anytime", "cashbackPct": 1.25, "capMonthlyUsd": 500, "requirement": "Stake 1,000,000 SOLC (no lock)", "stake": { "token": "SOLC", "amount": 1000000, "coingeckoId": "solcard" }, "perks": ["1.25% on crypto and 1% on stablecoin deposits you spend, up to $500 a month", "Unlimited free cards (15 active)", "Dedicated support"] }
     ],
@@ -1593,9 +1597,11 @@
       { "label": "SolCard: crypto debit card for the US (Virtual only, Platinum not in the US)", "url": "https://www.solcard.cc/crypto-debit-card-usa", "verified": "2026-10-31" },
       { "label": "SolCard app: referral, $10 off Virtual card issuance (checked in the app by G2M)", "url": "https://www.solcard.cc/", "verified": "2026-11-03" },
       { "label": "SolCard: fee schedule (re-checked; unchanged, 5% + $10 Virtual, 0% Platinum, no monthly fee)", "url": "https://www.solcard.cc/fees", "verified": "2026-11-19" },
-      { "label": "SolCard: Virtual vs Platinum comparison (re-checked)", "url": "https://www.solcard.cc/product", "verified": "2026-11-19" }
+      { "label": "SolCard: Virtual vs Platinum comparison (re-checked)", "url": "https://www.solcard.cc/product", "verified": "2026-11-19" },
+      { "label": "SolCard: fee schedule as of 6 Dec 2026 (FX 2-3% + $0.10 Virtual, 1-2% Platinum; $10 per new card; $0.50 decline; 2% refund fee)", "url": "https://www.solcard.cc/fees", "verified": "2026-12-09" },
+      { "label": "SolCard: Virtual for AI & Ad Spend and AI & Ads Cashback cards", "url": "https://www.solcard.cc/ai-ad-spend-card", "verified": "2026-12-09" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-10-31",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/solcard.webp", "file": "/card-images/solcard-7c9036b7.webp" }
@@ -1637,7 +1643,7 @@
       { "label": "Laso: supported countries by product (bank payments to US accounts by ACH)", "url": "https://laso.finance/get-supported-countries", "verified": "2026-11-15" },
       { "label": "Laso pricing", "url": "https://laso.finance/get-pricing", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-10-31",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/laso.png", "file": "/card-images/laso-555569de.webp" }
@@ -1684,7 +1690,7 @@
       { "label": "Infini Help: Restricted countries and regions for the Infini platform and its products", "url": "https://help.infini.money/en/articles/17731084-restricted-countries-and-regions-for-the-infini-platform-and-its-products", "verified": "2026-11-15" },
       { "label": "Infini Help: level and benefits guide (re-checked)", "url": "https://help.infini.money/en/articles/17340529-level-and-benefits-guide", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-11-04",
     "metal": "rose",
     "image": { "source": "https://g2m.life/card-originals/infini.webp", "file": "/card-images/infini-3b3cbb71.webp" }
@@ -1738,7 +1744,7 @@
       { "label": "Hyperbeat Help: How do I add my Hyperbeat Pay card to Apple Wallet or Google Wallet?", "url": "https://help.hyperbeat.org/en/articles/12674666-how-do-i-add-my-hyperbeat-pay-card-to-apple-wallet-or-google-wallet", "verified": "2026-11-15" },
       { "label": "Hyperbeat Help: rates and fees for consumer cards (re-checked)", "url": "https://help.hyperbeat.org/en/articles/12674592-what-are-the-rates-and-fees-for-consumer-hyperbeat-pay-cards", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-11-04",
     "metal": "gunmetal",
     "image": { "source": "https://g2m.life/card-originals/hyperbeat.png", "file": "/card-images/hyperbeat-016e4a65.webp" }
@@ -1783,7 +1789,7 @@
       { "label": "XPlace docs: cashback rates and monthly caps (re-checked)", "url": "https://docs.x.place/getting-started/cashback", "verified": "2026-11-19" },
       { "label": "XPlace docs: referral program, $5 to $250 each (re-checked)", "url": "https://docs.x.place/getting-started/referral-program", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-11-04",
     "metal": "silver",
     "image": { "source": "https://g2m.life/card-originals/xplace.png", "file": "/card-images/xplace-4127bb21.webp" }
@@ -1825,7 +1831,7 @@
       { "label": "OrbitX Prohibitions List: countries where cards cannot be issued or used (12 Dec 2025)", "url": "https://orbitxpay.com/prohibitions", "verified": "2026-11-15" },
       { "label": "OrbitX card fees: Neo and Lux, metal card included with Lux", "url": "https://orbitxpay.com/card-fees", "verified": "2026-11-19" }
     ],
-    "lastChecked": "2026-11-19",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-11-12",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/orbitx.webp", "file": "/card-images/orbitx-da41de2b.webp" }
@@ -1891,11 +1897,11 @@
     "forms": ["virtual"],
     "custody": "unknown",
     "summary": "A virtual Visa from the Pulsar Money app, issued through Wirex, that spends USD or EUR balances funded 1:1 with stablecoins. Free plan, or Pulsar Pro for more points.",
-    "cashback": { "basePct": 0.5, "maxPct": 2, "payout": "Pulsar Points (USDC refunds)", "note": "Free: 0.5% on the first $500 a month, then 0.25%. Pro ($120 a year or $9.99 a month): 2% standard, up to $150 cashback a month. November 2026 campaign: Free 0.5% on the first $1,000, 1% up to $2,000, 2% up to $3,000, then 0.25%; Pro 4% on the first $3,000, then 0.5%; ULTRA (price not published) 3% to 6% up to $4,000, then 0.5%. Double points (up to 8% on Pro) once a month at each of Bolt, Uber, X, Claude, ChatGPT, Lidl, Aldi, Taobao, Glovo, Rossmann, dm and more listed in the app. Points are credited every Thursday after a weekly review. To use them, pick a card purchase under 30 days old worth $0.50 to $200 and get 25%, 50%, 75% or 100% of it back in USDC: 100 points per $1 for 25% or 50%, 112 for 75%, 125 for 100%. Points expire after 30 days on Free, 60 on Pro, 120 on ULTRA." },
-    "fees": { "annualUsd": 0, "fxPct": 1, "fxNote": "No FX fee when you pay in USD from a USD balance or in EUR from a EUR balance; up to 1% when the card converts.", "fxByCurrency": { "USD": 0, "EUR": 0 }, "topUpPct": 0, "cardFeeUsd": 0, "atm": "Not supported (virtual cards only)", "other": ["Top-up with a credit or debit card 3.5%", "Bank transfers out: free up to $100 and 1 transfer a month on Free ($1,000 and 5 on Pro), then $1 or €1 + 0.20% (0.15% on Pro)", "Stablecoin withdrawals: free up to $100 a month on Free ($1,000 on Pro), then 0.20% (0.15% on Pro)", "USD-EUR exchange in the app: 0.40% on Free, 0.20% on Pro", "Crypto swaps in Invest above the plan's allowance: 1% on Free, 0.5% on Pro", "Card limit $30,000 (can be raised on request)"] },
+    "cashback": { "basePct": 0.5, "maxPct": 2, "payout": "Pulsar Points (USDC refunds)", "note": "Free: 0.5% on the first $500 a month, then 0.25%. Pro ($120 a year or $9.99 a month): 2% standard, up to $150 cashback a month. December 2026 campaign: Free 0.5% on the first $1,000, 1% up to $2,000, 2% up to $3,000, then 0.25%; Pro 4% on the first $1,000, 5% up to $1,500, 1% up to $10,000, then 0.25%; ULTRA (price not published) 5% up to $4,000, 7% up to $6,000, 2% up to $10,000, then 0.25%. Double points at selected merchants listed in the app. Points are credited every Thursday after a weekly review. To use them, pick a card purchase under 30 days old worth $0.50 to $200 and get 25%, 50%, 75% or 100% of it back in USDC: 100 points per $1 for 25% or 50%, 112 for 75%, 125 for 100%. Points expire after 30 days on Free, 60 on Pro, 120 on ULTRA." },
+    "fees": { "annualUsd": 0, "fxPct": 1, "fxNote": "No FX fee when you pay in USD from a USD balance or in EUR from a EUR balance; up to 1% when the card converts.", "fxByCurrency": { "USD": 0, "EUR": 0 }, "topUpPct": 0, "cardFeeUsd": 0, "atm": "Not supported (virtual cards only)", "other": ["Top-up with a credit or debit card 2.25%", "Bank transfers out: 0.15% partner fee on every transfer; no Pulsar fee up to $100 and 1 transfer a month on Free ($1,000 and 5 on Pro), then $1 or €1 + 0.35% in total (0.30% on Pro)", "Stablecoin withdrawals: free up to $100 a month on Free ($1,000 on Pro), then 0.20% (0.15% on Pro)", "USD-EUR exchange in the app: 0.40% on Free, 0.20% on Pro", "Crypto swaps in Invest above the plan's allowance: 1% on Free, 0.5% on Pro", "Card limit $30,000 (can be raised on request)"] },
     "tiers": [
       { "name": "Free", "feeUsdYear": 0, "cashbackPct": 0.5, "bands": [ { "uptoUsd": 500, "pct": 0.5 }, { "uptoUsd": null, "pct": 0.25 } ], "requirement": "Free plan" },
-      { "name": "Pro", "feeUsdYear": 120, "feeNote": "Or $9.99 a month; the monthly plan gives one month's price back in Pulsar Points", "cashbackPct": 2, "bands": [ { "uptoUsd": 3000, "pct": 2 }, { "uptoUsd": null, "pct": 0.5 } ], "capMonthlyUsd": 150, "requirement": "$120 a year or $9.99 a month", "perks": ["4% on the first $3,000 a month in November 2026", "Double points (up to 8%) at Bolt, Uber, X, Claude, ChatGPT, Lidl, Aldi, Taobao, Glovo, Rossmann, dm and more, once a month per brand", "Points last 60 days instead of 30", "Crypto swaps in Invest 0.5% instead of 1%, 500 gas-free swaps a month", "30% off Summ", "Bigger free allowances for bank and stablecoin withdrawals"] }
+      { "name": "Pro", "feeUsdYear": 120, "feeNote": "Or $9.99 a month; the monthly plan gives one month's price back in Pulsar Points", "cashbackPct": 2, "bands": [ { "uptoUsd": 3000, "pct": 2 }, { "uptoUsd": null, "pct": 0.5 } ], "capMonthlyUsd": 150, "requirement": "$120 a year or $9.99 a month", "perks": ["4% on the first $1,000 and 5% up to $1,500 a month in December 2026", "Double points at selected merchants listed in the app", "Points last 60 days instead of 30", "Crypto swaps in Invest 0.5% instead of 1%, 500 gas-free swaps a month", "30% off Summ", "Bigger free allowances for bank and stablecoin withdrawals"] }
     ],
     "coverage": { "countries": 73, "scope": "73 countries in Europe, Asia, the Middle East, the Americas, Africa and Oceania", "examples": ["United Kingdom", "Germany", "United Arab Emirates", "Nigeria", "Brazil"], "markets": { "IN": "no", "AE": "yes", "US": "no", "GB": "yes", "EU": "yes" }, "countryList": { "yes": ["AD", "AE", "AR", "AT", "AU", "AZ", "BE", "BG", "BH", "BR", "CH", "CL", "CO", "CY", "CZ", "DE", "DK", "EC", "EE", "ES", "FI", "FR", "GB", "GE", "GG", "GH", "GI", "GR", "HK", "HR", "HU", "IE", "IM", "IS", "IT", "JE", "JP", "KE", "KR", "KZ", "LI", "LT", "LU", "LV", "MC", "MD", "ME", "MO", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "PA", "PE", "PH", "PL", "PT", "RO", "RS", "SE", "SI", "SK", "SM", "SV", "TH", "TW", "UA", "UG", "UZ", "ZA"], "others": "no" } },
     "ecosystem": { "iban": "named", "payoutCorridors": 2, "ramps": "both", "credit": null, "yield": true },
@@ -1925,9 +1931,10 @@
       { "label": "Pulsar blog: Beyond Friday, double cashback for Pro by weekly brands, 3 to 30 Nov 2026", "url": "https://pulsar.money/en/blog/beyond-friday-double-cashback", "verified": "2026-11-22" },
       { "label": "Pulsar Help Center: Beyond Friday campaign terms (Pro only, 2 purchases per brand)", "url": "https://help.pulsar.money/en/articles/18173906-beyond-friday-campaign-terms", "verified": "2026-11-22" },
       { "label": "Pulsar Help: Pro Black Friday offer terms (27 to 29 Nov 2026)", "url": "https://help.pulsar.money/en/articles/18554315-pulsar-pro-black-friday-offer-campaign-terms", "verified": "2026-11-27" },
-      { "label": "Pulsar Money app, Pro screen: $150 monthly cashback cap, boosted brands, one month back in points on the monthly plan (checked in the app by G2M)", "url": "https://pulsar.money/", "verified": "2026-11-27" }
+      { "label": "Pulsar Money app, Pro screen: $150 monthly cashback cap, boosted brands, one month back in points on the monthly plan (checked in the app by G2M)", "url": "https://pulsar.money/", "verified": "2026-11-27" },
+      { "label": "Pulsar Help: Pricing & Fees (December 2026 cashback campaign, 2.25% card top-up, bank withdrawal fees)", "url": "https://help.pulsar.money/en/articles/16752647-pricing-fees", "verified": "2026-12-09" }
     ],
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-11-13",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/pulsar-money.jpg", "file": "/card-images/pulsar-money-d6ebd82e.webp" }
@@ -1971,7 +1978,7 @@
       { "label": "Oobit Help Center: What does the fee-free benefit include?", "url": "https://support.oobit.com/en/articles/15886346-what-does-the-fee-free-benefit-include", "verified": "2026-11-21" },
       { "label": "Oobit app receipt: a $6.80 purchase charged $6.80 + $0.25 fee = $7.05, 5% cashback $0.34 (checked in the app by G2M)", "url": "https://support.oobit.com/en/articles/17673770-what-are-oobit-s-fees", "verified": "2026-11-25" }
     ],
-    "lastChecked": "2026-11-25",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-11-21",
     "metal": "rose",
     "image": { "source": "https://g2m.life/card-originals/oobit-card.png", "file": "/card-images/oobit-dac4b317.webp" }
@@ -2008,7 +2015,7 @@
       { "label": "Gnosis blog: MiniPay launches its Visa card (regions, FX and ATM fees apply)", "url": "https://www.gnosis.io/blog/minipay-launches-visa-card-powered-by-gnosis-pay", "verified": "2026-11-26" },
       { "label": "MiniPay official Instagram: card not intended for users in the UK", "url": "https://www.instagram.com/get.minipay/", "verified": "2026-11-26" }
     ],
-    "lastChecked": "2026-11-26",
+    "lastChecked": "2026-12-09",
     "addedOn": "2026-11-26",
     "metal": "black",
     "image": { "source": "https://g2m.life/card-originals/minipay.jpg", "file": "/card-images/minipay-1ebb3282.webp" }
