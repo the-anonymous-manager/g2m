@@ -220,7 +220,6 @@
     "restrictedPassports": ["US"],
     "signupBonus": "10% off your first paid membership: $100 off Premium or $1,000 off Private (nothing extra on the free Standard card)",
     "referralCode": "EZRQ0A3I",
-    "limitedBonus": { "text": "When you join through G2M's link by 9 Dec 2026: 5% back on your first incoming bank transfer of $50 or more (up to $15), plus 10% off your first paid membership", "ends": "2026-12-09" },
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["BTC", "ETH", "BNB", "ARB", "ENA", "CRO", "USDC", "USDT"],
     "perks": ["Concierge on every tier"],

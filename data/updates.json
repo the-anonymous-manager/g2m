@@ -1,5 +1,41 @@
 [
   {
+    "slug": "pulsar-money-in-december-4-to-5-back-on-pro-and-up-to-7-on-the-new-ultra-plan",
+    "date": "2026-12-10",
+    "title": "Pulsar Money in December: 4% to 5% back on Pro, and up to 7% on the new ULTRA plan",
+    "card": "pulsar-money",
+    "type": "offer",
+    "summary": "Through December 2026, Pulsar Pro pays 4% back in Pulsar Points on the first $1,000 of card spending and 5% on the next $500. The free plan pays up to 2%, and the new ULTRA plan up to 7%. Topping up with a bank card now costs 2.25%.",
+    "body": "The December rates, in Pulsar's own table, by monthly card spending:\n- Free: 0.5% on the first $1,000, 1% from $1,000 to $2,000, 2% from $2,000 to $3,000, then 0.25%\n- Pro: 4% on the first $1,000, 5% from $1,000 to $1,500, 1% from $1,500 to $10,000, then 0.25%\n- ULTRA: 5% on the first $4,000, 7% from $4,000 to $6,000, 2% from $6,000 to $10,000, then 0.25%\n\nWhat it's worth on Pro: $1,500 of card spending in December earns $65 in points, $40 on the first $1,000 and $25 on the next $500. Pro costs $120 a year or $9.99 a month. Pulsar has not published ULTRA's price.\n\nPoints are not cash. To use them, pick a card purchase under 30 days old worth $0.50 to $200 and get 25% to 100% of it back in USDC. Points expire after 30 days on Free, 60 on Pro and 120 on ULTRA. Some shops listed in the app pay double points.\n\nAlso new on Pulsar's fee page:\n- Topping up with a credit or debit card costs 2.25%\n- Every bank transfer out carries a 0.15% partner fee. Pulsar's own fee is waived up to $100 and 1 transfer a month on Free ($1,000 and 5 on Pro), then it is $1 or €1 + 0.35% in total (0.30% on Pro)\n- The Pulsar card is virtual only, and cash machine withdrawals aren't supported",
+    "ends": "2026-12-31",
+    "source": "https://help.pulsar.money/en/articles/16752647-pricing-fees",
+    "sponsored": false
+  },
+  {
+    "slug": "tangem-pay-drops-its-prestige-tier-and-cuts-its-fx-fee-to-1",
+    "date": "2026-12-10",
+    "title": "Tangem Pay drops its Prestige tier and cuts its FX fee to 1%",
+    "card": "tangem-pay",
+    "type": "news",
+    "summary": "Tangem Pay now has two tiers: Basic, free with 1% back, and Plus, $29.99 a month with 2% back. The planned $999-a-year Prestige tier is gone, and the fee on purchases not in US dollars is now 1% instead of 1.5%.",
+    "body": "The two tiers, in Tangem's own terms:\n- Basic: free, 1% cashback up to $100 a month, Visa Platinum benefits, up to 3 cards, $10,000 a day per card, 4% ATM fee\n- Plus: $29.99 a month, 2% cashback up to $300 a month, Visa Signature benefits, two airport lounge visits a year, up to 5 cards, $50,000 a day per card, 2% ATM fee. Plus has a waitlist for now\n\nWhat changed:\n- Prestige, listed as coming soon at $999 a year with 4% cashback and a metal card, no longer appears\n- The FX fee on purchases not in US dollars is 1% on both tiers, down from 1.5%\n- A physical card costs $17.44 to deliver to the US and $15.63 to $63.45 elsewhere. On Plus, the first plastic card ships free. A new virtual card costs $5\n\nTangem says Plus pays for itself at about $3,000 of card spending a month, where the extra 1% covers the $29.99 fee.\n\nTangem Pay is a Visa card that spends from a smart account on Polygon, unlocked with your Tangem hardware wallet. With the lower FX fee, its G2M score went from 66 to 70.",
+    "ends": null,
+    "source": "https://tangem.com/en/blog/post/tangem-pay-tiers/",
+    "sponsored": false
+  },
+  {
+    "slug": "solcard-s-new-fees-2-to-3-plus-0-10-on-foreign-purchases-with-the-virtual-card",
+    "date": "2026-12-10",
+    "title": "SolCard's new fees: 2% to 3% plus $0.10 on foreign purchases with the Virtual card",
+    "card": "solcard",
+    "type": "news",
+    "summary": "SolCard's fee schedule of 6 December 2026 puts purchases in other currencies at 2% to 3% plus $0.10 on the Virtual card, up from 1% to 2%, and 1% to 2% on Platinum, up from 0% to 1.5%. Every new card now costs $10 to issue.",
+    "body": "The new schedule, in SolCard's own terms:\n- Purchases not in US dollars: 2% to 3% plus $0.10 a purchase on the Standard Virtual card (Mastercard), 1% to 2% on Platinum (Visa). SolCard says it adds no markup of its own: these are issuer and network costs, which it gives as ranges\n- $10 to issue each new card, Virtual or Platinum\n- Top-up fee: 5% on the Virtual card, 0% on Platinum, worked out on the amount you send\n- $0.50 for each declined payment on the Virtual card and Platinum, and 2% on shop refunds back to the card\n- No monthly or annual fee. The Virtual card can spend up to $10,000 a month; Platinum has no limit\n\nWhat it costs: by SolCard's own example, a new Virtual card with a $100 balance needs $115.26 sent, $5.26 top-up fee plus $10 to issue the card. A $50 purchase in euros then costs $1.10 to $1.60 more.\n\nAlso new: two Visa virtual cards for AI tools and ads. One needs only an email, with a 5% top-up fee and 1% to 2% on other currencies. The other needs an ID check, isn't for US nationals, has no top-up fee and pays up to 1% back on AI, software and ad payments.\n\nThe Virtual card needs only an email, with no ID check. Platinum needs one and isn't available in the US. US dollar spending has no FX fee on any SolCard.",
+    "ends": null,
+    "source": "https://www.solcard.cc/fees",
+    "sponsored": false
+  },
+  {
     "slug": "which-crypto-cards-survive-quantum-without-you-moving-your-money",
     "date": "2026-12-03",
     "title": "Which crypto cards survive quantum without you moving your money?",
