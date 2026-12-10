@@ -349,7 +349,7 @@ function Submissions({ rows }: { rows: Submission[] }) {
           <table className="table st-table">
             <thead>
               <tr>
-                {['Received', 'Type', 'Card', 'Website', 'Reply to', 'Details'].map((h) => (
+                {['Received', 'Type', 'Card', 'Website or link', 'Email', 'Telegram', 'Details'].map((h) => (
                   <th key={h} scope="col">
                     {h}
                   </th>
@@ -367,6 +367,7 @@ function Submissions({ rows }: { rows: Submission[] }) {
                   <td>{x.kind === 'fix' ? <Link href={`/cards/${x.card}`}>{getCard(x.card)?.name ?? x.card}</Link> : x.card}</td>
                   <td>{x.site ? <a href={x.site} rel="nofollow noopener noreferrer">{x.site.replace(/^https?:\/\//, '')}</a> : '—'}</td>
                   <td>{x.reply ? (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x.reply) ? <a href={`mailto:${x.reply}`}>{x.reply}</a> : x.reply) : '—'}</td>
+                  <td>{x.telegram ? <a href={`https://t.me/${x.telegram}`}>@{x.telegram}</a> : '—'}</td>
                   <td style={{ whiteSpace: 'pre-wrap', minWidth: 260 }}>{x.details}</td>
                 </tr>
               ))}
@@ -392,7 +393,7 @@ function Bookings({ rows }: { rows: Booking[] }) {
           <table className="table st-table">
             <thead>
               <tr>
-                {['Received', 'Card', 'Spot', 'Per month', 'For', 'Start', 'Company', 'Telegram', 'Email', 'Note'].map((h) => (
+                {['Received', 'Card', 'Spot', 'Per month', 'For', 'Start', 'Company', 'Website', 'Telegram', 'Email', 'Note'].map((h) => (
                   <th key={h} scope="col">
                     {h}
                   </th>
@@ -415,6 +416,7 @@ function Bookings({ rows }: { rows: Booking[] }) {
                     {b.name ? <span className="faint"> · {b.name}</span> : null}
                     {b.lang !== 'en' ? <span className="faint"> · /{b.lang}</span> : null}
                   </td>
+                  <td>{b.site ? <a href={b.site} rel="nofollow noopener noreferrer">{b.site.replace(/^https?:\/\//, '')}</a> : '—'}</td>
                   <td>{b.telegram ? <a href={`https://t.me/${b.telegram}`}>@{b.telegram}</a> : '—'}</td>
                   <td>{b.email ? <a href={`mailto:${b.email}`}>{b.email}</a> : '—'}</td>
                   <td style={{ whiteSpace: 'pre-wrap', minWidth: 200 }}>{b.note || '—'}</td>

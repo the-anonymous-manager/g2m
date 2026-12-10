@@ -100,8 +100,8 @@ and confirm what changed on the site (not which files moved).
 - Our picks (home page, 3 slots): the sheet's Picks tab (Slot 1-3, Card ID, Type "Our pick"/"Featured", Why, Start,
   End; Featured = paid, needs both dates, shows "Sponsored"), synced to `data/picks.json` (`lib/picks.ts`).
   Card issuers ask for a spot on its own page, `/book` (`/de/book` ...; "Book a spot" under the picks and "Book this spot"
-  on the top card, which adds `?spot=top`; `components/BookPage.tsx` + `BookSpotForm.tsx`, words in `lib/i18n/ui/book/`): card, spot, monthly budget, months, start, company, Telegram and/or email. It posts to `/api/book`,
-  is saved in the D1 table `booking` (`lib/bookings.ts`, 5 a day per sender) and listed on `/stats`. A request never
+  on the top card, which adds `?spot=top`; `components/BookPage.tsx` + `BookSpotForm.tsx`, words in `lib/i18n/ui/book/`): card, spot, monthly budget, months, start, company, company website, Telegram and email (all three required). It posts to `/api/book`,
+  is saved in the D1 table `booking` (`lib/bookings.ts`, 1 a week per person: same connection, email or Telegram; `lib/formLimit.ts`) and listed on `/stats`. A request never
   goes live by itself: Akash replies, then adds it to the Picks or Sponsor tab.
   Unbooked slots show cards listed in the last 30 days as "New on G2M", then the automatic picks (top ranked, best no
   annual fee, best non-custodial). Never changes a score or rank.
@@ -170,7 +170,8 @@ and confirm what changed on the site (not which files moved).
   `noteParts` give facts that each language words; the corridor finder's bank rail fee notes are translated in
   data/i18n like other sheet text). The receipt picture (`/receipt/image`) stays English: its font has no Arabic or
   Chinese letters. The submit form's words are in `lib/i18n/ui/submit/<code>.ts`. Every submission is saved
-  (`/api/submit`, D1 table `submission`, `lib/submissions.ts`, 10 a day per sender) and listed on `/stats` under "Card
+  (`/api/submit`, D1 table `submission`, `lib/submissions.ts`; a link (new card's website, or the page that shows a fix), email and
+  Telegram are required, 1 a week per person, `lib/formLimit.ts`) and listed on `/stats` under "Card
   submissions"; the sender also gets the message as an English email they can send or copy. The whole site is now in every language. Translated pages use the English header and footer
   (`components/Header.tsx`, `Footer.tsx` with `words`; filled in `components/IntlFrame.tsx` from `lib/i18n/chrome.ts`): same
   links in the same order, so a new header or footer link needs its word in chrome.ts too. Header link names are

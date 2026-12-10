@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { saveSubmission, type SubmissionInput } from '@/lib/submissions';
-import { senderCode } from '@/lib/bookings';
+import { isEmail, isLink, isTelegram, senderCode, senderCodesThisWeek, telegramName } from '@/lib/formLimit';
 import { isBot } from '@/lib/stats/server';
 import { getCards } from '@/lib/cards';
 
@@ -22,20 +22,23 @@ export async function POST(req: NextRequest) {
   const kind = raw.kind === 'fix' ? 'fix' : 'new';
   const slug = text(raw.card, 60);
   const card = kind === 'fix' ? (getCards().some((c) => c.slug === slug) ? slug : '') : text(raw.name, 80);
-  const site = kind === 'new' ? text(raw.site, 200) : '';
+  // A new card's official website, or for a fix the link that shows it.
+  const site = text(raw.site, 200);
   const s: SubmissionInput = {
     kind,
     card,
-    site: /^https?:\/\/\S+\.\S+/.test(site) ? site : '',
-    reply: text(raw.from, 120),
+    site: isLink(site) ? site : '',
+    reply: text(raw.email, 120),
+    telegram: telegramName(text(raw.telegram, 80)),
     details: typeof raw.details === 'string' ? raw.details.trim().slice(0, 3000) : '',
     lang: text(raw.lang, 8) || 'en'
   };
-  if (!s.card || s.details.length < 10) return json({ ok: false, error: 'invalid' }, 400);
+  // Every submission needs a link, an email and a Telegram username (Akash, 7 Dec 2026).
+  if (!s.card || s.details.length < 10 || !s.site || !isEmail(s.reply) || !isTelegram(s.telegram)) return json({ ok: false, error: 'invalid' }, 400);
 
   const ip = req.headers.get('cf-connecting-ip') ?? req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? '';
   try {
-    const result = await saveSubmission(s, await senderCode(ip));
+    const result = await saveSubmission(s, await senderCode(ip), await senderCodesThisWeek(ip));
     if (result === 'saved') return json({ ok: true });
     if (result === 'limit') return json({ ok: false, error: 'limit' }, 429);
     return json({ ok: false, error: 'offline' }, 503);

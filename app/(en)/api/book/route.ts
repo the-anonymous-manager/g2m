@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { MONTHS, SPOTS, saveBooking, senderCode, type BookingInput, type Spot } from '@/lib/bookings';
+import { MONTHS, SPOTS, saveBooking, type BookingInput, type Spot } from '@/lib/bookings';
+import { isEmail, isLink, isTelegram, senderCode, senderCodesThisWeek, telegramName } from '@/lib/formLimit';
 import { isBot } from '@/lib/stats/server';
 import { getCards } from '@/lib/cards';
 
@@ -27,8 +28,8 @@ export async function POST(req: NextRequest) {
   const months = Number(raw.months);
   const start = /^\d{4}-\d{2}$/.test(String(raw.start)) ? String(raw.start) : '';
   const email = text(raw.email, 120);
-  // "@name", "t.me/name" or "name" all become "name".
-  const telegram = text(raw.telegram, 80).replace(/^(?:https?:\/\/)?(?:t\.me\/|telegram\.me\/)?@?/i, '');
+  const telegram = telegramName(text(raw.telegram, 80));
+  const site = text(raw.site, 200);
 
   const b: BookingInput = {
     card,
@@ -38,21 +39,21 @@ export async function POST(req: NextRequest) {
     months: (MONTHS as readonly number[]).includes(months) ? months : 1,
     start,
     company: text(raw.company, 100),
+    site,
     name: text(raw.name, 80),
     email,
     telegram,
     note: typeof raw.note === 'string' ? raw.note.trim().slice(0, 1500) : '',
     lang: text(raw.lang, 8) || 'en'
   };
-  const okEmail = !email || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  const okTelegram = !telegram || /^[A-Za-z0-9_]{5,32}$/.test(telegram);
-  if (!b.card || !b.company || !(email || telegram) || !okEmail || !okTelegram || !Number.isFinite(budgetUsd) || budgetUsd < 1 || budgetUsd > 10_000_000) {
+  // Every request needs the company website, an email and a Telegram username (Akash, 7 Dec 2026).
+  if (!b.card || !b.company || !isLink(site) || !isEmail(email) || !isTelegram(telegram) || !Number.isFinite(budgetUsd) || budgetUsd < 1 || budgetUsd > 10_000_000) {
     return json({ ok: false, error: 'invalid' }, 400);
   }
 
   const ip = req.headers.get('cf-connecting-ip') ?? req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? '';
   try {
-    const result = await saveBooking(b, await senderCode(ip));
+    const result = await saveBooking(b, await senderCode(ip), await senderCodesThisWeek(ip));
     if (result === 'saved') return json({ ok: true });
     if (result === 'limit') return json({ ok: false, error: 'limit' }, 429);
     return json({ ok: false, error: 'offline' }, 503);
