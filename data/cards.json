@@ -1200,12 +1200,13 @@
     "bankRails": [ { "rail": "EUR_SEPA", "in": true, "out": true, "fee": "residents of 28 European countries" } ],
     "bankForNonResidents": false,
     "kycRule": "residency_id",
+    "signupBonus": "$10 after you get the card and spend $100+ across 3+ payments at different merchants within 30 days",
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["USDT", "USDC", "EURC"],
     "perks": ["5% APY on USD balances at every tier (variable; EUR balances earn none)", "Personal EUR IBAN with SEPA transfers (residents of 28 European countries)", "Fund with USDC, USDT or EURC on 16 networks, by SEPA transfer or by card top-up", "Hotel discounts of up to 50% with COCA Travel"],
     "pros": ["1% with no tokens needed, up to 8% on higher tiers", "5% APY on USD balances", "Personal EUR IBAN for residents of 28 European countries"],
     "cons": ["Higher tiers need you to hold COCA tokens", "You can claim only $15 to $350 of rewards a month by tier (more with boosters)", "Not offered in the US"],
-    "links": { "official": "https://www.coca.xyz/", "affiliate": "https://coca.sjv.io/c/8068794/4117922/47661" },
+    "links": { "official": "https://www.coca.xyz/", "affiliate": "https://coca.go.link/?adj_t=24olejd2&referral_code=6FRCVfKG4YD&adj_fallback=https%3A%2F%2Fwww.coca.xyz%2F&adj_redirect_macos=https%3A%2F%2Fwww.coca.xyz%2F" },
     "sources": [
       { "label": "COCA docs: membership tiers", "url": "https://docs.coca.xyz/coca/membership-and-rewards/membership-you-deserve", "verified": "2026-10-24" },
       { "label": "COCA docs: COCA Card fees and limits", "url": "https://docs.coca.xyz/coca/banking-account/coca-card", "verified": "2026-10-24" },
@@ -1227,9 +1228,10 @@
       { "label": "COCA Help: How claim capacity boosters work", "url": "https://help.coca.xyz/support/solutions/articles/205000072788-how-claim-capacity-boosters-work", "verified": "2026-11-13" },
       { "label": "COCA team, 13 Nov 2026: corrections (no ATM allowance since late October, no EURS) and card art (Google Drive)", "url": "https://drive.google.com/drive/folders/1bu5Vvz4nECKSOeTindikPTrr2fWpckVC", "verified": "2026-11-13" },
       { "label": "COCA blog: Welcome Cashback Drop, 8% on up to $300 across the first 3 purchases (2 to 30 Nov 2026)", "url": "https://www.coca.xyz/post/welcome-cashback-drop-get-8-cashback-on-your-first-3-purchases", "verified": "2026-11-19" },
-      { "label": "COCA affiliate offer terms (G2M's affiliate account): the November welcome cashback applies only to sign-ups through an affiliate link", "url": "https://www.coca.xyz/post/welcome-cashback-drop-get-8-cashback-on-your-first-3-purchases", "verified": "2026-11-22" }
+      { "label": "COCA affiliate offer terms (G2M's affiliate account): the November welcome cashback applies only to sign-ups through an affiliate link", "url": "https://www.coca.xyz/post/welcome-cashback-drop-get-8-cashback-on-your-first-3-purchases", "verified": "2026-11-22" },
+      { "label": "COCA in-app referral invite: $10 after $100+ across 3+ payments at different merchants within 30 days (shared by G2M)", "url": "https://coca.go.link/?adj_t=24olejd2&referral_code=6FRCVfKG4YD&adj_fallback=https%3A%2F%2Fwww.coca.xyz%2F&adj_redirect_macos=https%3A%2F%2Fwww.coca.xyz%2F", "verified": "2026-12-10" }
     ],
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-10",
     "metal": "rose",
     "image": { "source": "https://drive.google.com/file/d/1uqi5VbEgpKgyJWNG-wKBSDN3KwZGB79k/view", "file": "/card-images/coca-bcba93b5.webp" }
   },
