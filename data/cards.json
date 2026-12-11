@@ -1041,7 +1041,8 @@
     "ecosystem": { "iban": "none", "payoutCorridors": 1, "ramps": "off", "credit": false, "yield": false },
     "bankRails": [ { "rail": "EUR_SEPA", "in": false, "out": true, "fee": "out EUR 1" } ],
     "restrictedPassports": ["CU", "IR", "KP", "SD", "SY"],
-    "limitedBonus": { "text": "Up to 5% cashback for your first 3 months when you join through G2M's link by 10 Mar 2027: once your purchases reach $500 in a month, the rest earn 5% back, up to $10 a purchase and $50 a month", "ends": "2027-03-10" },
+    "signupBonus": "Up to 5% cashback for your first 3 months when you join through G2M's link by 10 Mar 2027: once your purchases reach $500 in a month, the rest earn 5% back, up to $10 a purchase and $50 a month",
+    "limitedBonus": { "text": "$20 when you join through G2M's link and spend $100 by 31 Dec 2026 (paid in January), plus 5% back for 3 months on spending above $500 a month, up to $50 a month", "ends": "2026-12-31" },
     "wallets": { "applePay": true, "googlePay": true },
     "assets": ["BTC", "ETH", "USDT", "USDC", "EURC", "LTC"],
     "perks": ["No issuance or monthly fee", "Cashback in bitcoin at any merchant, no category limits", "Available in the UAE, the UK and India"],
@@ -1065,9 +1066,10 @@
       { "label": "Kolo fees and pricing", "url": "https://help.kolo.xyz/en/articles/13942206-fees-pricing", "verified": "2026-11-19" },
       { "label": "Kolo: Black Friday 15% back on marketplaces (27 to 30 Nov 2026)", "url": "https://promo.kolo.xyz/black-friday", "verified": "2026-11-27" },
       { "label": "Kolo: Ambassador Boosted Cashback, offer terms for users (30 Nov 2026 to 10 Mar 2027)", "url": "https://kolo.xyz/blog/ambassador-boosted-cashback-offer-terms-for-users", "verified": "2026-11-30" },
-      { "label": "Kolo in-app support chat: Indian residents can get the EUR Visa card with an Indian passport; USD card not available with Indian documents (screenshot from Akash)", "url": "https://kolo.xyz/", "verified": "2026-12-04" }
+      { "label": "Kolo in-app support chat: Indian residents can get the EUR Visa card with an Indian passport; USD card not available with Indian documents (screenshot from Akash)", "url": "https://kolo.xyz/", "verified": "2026-12-04" },
+      { "label": "Kolo partner brief: $20 New Year bonus for new users who join through a partner link and spend $100 by 31 Dec 2026, paid in January 2027", "url": "https://koloteam.notion.site/Kolo-Card-Content-Brief-20-Bonus-5-Cashback-for-Your-Audience-partners-42f255c3552c81f4b404d5142764f389", "verified": "2026-12-11" }
     ],
-    "lastChecked": "2026-12-04",
+    "lastChecked": "2026-12-11",
     "metal": "gold",
     "image": { "source": "https://g2m.life/card-originals/kolo.png", "file": "/card-images/kolo-64ab5c7f.webp" }
   },
